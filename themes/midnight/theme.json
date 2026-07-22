@@ -1,0 +1,13 @@
+{
+  "name": "Midnight",
+  "author": "xKotelek",
+  "version": "1.0.0",
+  "description": "Deep indigo night with a soft blue glow.",
+  "config": {
+    "hero": "gradient",
+    "columns": 3,
+    "cardStyle": "solid",
+    "glow": true,
+    "animate": true
+  }
+}

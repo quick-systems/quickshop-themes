@@ -1,0 +1,13 @@
+{
+  "name": "Aurora",
+  "author": "xKotelek",
+  "version": "1.0.0",
+  "description": "Dark slate with a fresh teal accent and glass cards.",
+  "config": {
+    "hero": "gradient",
+    "columns": 4,
+    "cardStyle": "glass",
+    "glow": true,
+    "animate": true
+  }
+}

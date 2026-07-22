@@ -1,0 +1,13 @@
+{
+  "name": "Sakura",
+  "author": "xKotelek",
+  "version": "1.0.0",
+  "description": "Soft near-black with a warm rose accent.",
+  "config": {
+    "hero": "minimal",
+    "columns": 3,
+    "cardStyle": "solid",
+    "glow": false,
+    "animate": true
+  }
+}

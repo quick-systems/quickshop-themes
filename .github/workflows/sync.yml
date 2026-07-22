@@ -1,0 +1,16 @@
+name: Sync themes to quickshop
+
+# Pushes to main refresh the themes in the quickshop database.
+on:
+  push:
+    branches: [main]
+    paths: ["themes/**"]
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger quickshop theme sync
+        run: |
+          curl -fsS "${{ secrets.QUICKSHOP_SYNC_URL }}?key=${{ secrets.THEME_SYNC_SECRET }}"

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#070f0d"/>
+  <defs><radialGradient id="g" cx="50%" cy="0%" r="70%"><stop offset="0%" stop-color="#0d9488" stop-opacity="0.5"/><stop offset="70%" stop-color="#0d9488" stop-opacity="0"/></radialGradient></defs><rect x="0" y="0" width="640" height="240" fill="url(#g)"/>
+  <text x="320" y="70" text-anchor="middle" font-family="Arial" font-size="30" font-weight="900" fill="#e8fff8">Aurora</text>
+  <text x="320" y="98" text-anchor="middle" font-family="Arial" font-size="13" fill="#7fa79b">Buy instantly - delivered in-game</text>
+  <rect x="252" y="116" width="60" height="10" rx="5" fill="#0d9488"/>
+  <rect x="320" y="116" width="68" height="10" rx="5" fill="#0e1a17" stroke="#0d9488" stroke-opacity="0.2"/>
+  
+    <rect x="44" y="150" width="176" height="190" rx="16" fill="#0e1a17" stroke="#0d9488" stroke-opacity="0.14"/>
+    <rect x="62" y="168" width="44" height="44" rx="11" fill="#0d9488" fill-opacity="0.22"/>
+    <rect x="62" y="228" width="110" height="11" rx="5" fill="#e8fff8" fill-opacity="0.85"/>
+    <text x="62" y="262" font-family="Arial" font-size="15" font-weight="800" fill="#2dd4bf">$9.99</text>
+    <rect x="62" y="278" width="140" height="38" rx="11" fill="#0d9488"/>
+    <text x="132" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="800" fill="#04110d">Buy</text>
+    <rect x="240" y="150" width="176" height="190" rx="16" fill="#0e1a17" stroke="#0d9488" stroke-opacity="0.14"/>
+    <rect x="258" y="168" width="44" height="44" rx="11" fill="#0d9488" fill-opacity="0.22"/>
+    <rect x="258" y="228" width="110" height="11" rx="5" fill="#e8fff8" fill-opacity="0.85"/>
+    <text x="258" y="262" font-family="Arial" font-size="15" font-weight="800" fill="#2dd4bf">$8.99</text>
+    <rect x="258" y="278" width="140" height="38" rx="11" fill="#0d9488"/>
+    <text x="328" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="800" fill="#04110d">Buy</text>
+    <rect x="436" y="150" width="176" height="190" rx="16" fill="#0e1a17" stroke="#0d9488" stroke-opacity="0.14"/>
+    <rect x="454" y="168" width="44" height="44" rx="11" fill="#0d9488" fill-opacity="0.22"/>
+    <rect x="454" y="228" width="110" height="11" rx="5" fill="#e8fff8" fill-opacity="0.85"/>
+    <text x="454" y="262" font-family="Arial" font-size="15" font-weight="800" fill="#2dd4bf">$7.99</text>
+    <rect x="454" y="278" width="140" height="38" rx="11" fill="#0d9488"/>
+    <text x="524" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="800" fill="#04110d">Buy</text>
+</svg>

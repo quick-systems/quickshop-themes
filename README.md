@@ -1,35 +1,40 @@
 <p align="center">
-  <img alt="quickshop Banner" src="https://raw.githubusercontent.com/quick-systems/quickshop-themes/main/img/banner.png">
-</p>
-
-<p align="center">
-  <img alt="Domains" src="https://img.shields.io/github/directory-file-count/quick-systems/quickshop-themes/themes?color=270f3b&label=themes&style=for-the-badge">
-  <img alt="Open Pull Requests" src="https://img.shields.io/github/issues-raw/quick-systems/quickshop-themes?color=270f3b&label=issues&style=for-the-badge">
-  <img alt="Open Issues" src="https://img.shields.io/github/issues-pr-raw/quick-systems/quickshop-themes?color=270f3b&label=pull%20requests&style=for-the-badge">
-  <br>
+  <img alt="quickshop banner" src="https://raw.githubusercontent.com/quick-systems/quickshop-themes/main/img/banner.png">
 </p>
 
 <h1 align="center">quickshop themes</h1>
+
 <p align="center">
-  <strong>quickshop</strong> is a item-shop maker that currently supports Minecraft
-  This repo allows users to create <strong>quickshop themes</span>!
+  Community <strong>CSS</strong> themes for <a href="https://quickshop.kotelek.dev">quickshop</a> storefronts.
 </p>
 
-## Announcements & Themes Updates
-Please join our [Discord server](https://discord.gg/5Czkubc2rY) for announcements, updates, downtime notifications and themes updates.
+## What a theme is
 
-<a href="https://discord.gg/5Czkubc2rY"><img alt="Discord Server" src="https://invidget.wdh.app/5Czkubc2rY"></a>
+A quickshop storefront renders a fixed HTML structure and exposes a set of CSS
+custom properties. A **theme is just CSS** that overrides those properties (and,
+if you want, adds its own rules). See [SPEC.md](SPEC.md) for the full list of
+variables and classes.
 
-# Adding a theme
-> More visual guide will be available soon
+## Repo layout
 
-- [Fork](https://github.com/quick-systems/quickshop-themes/fork) this repository.
-- Add a new file called `your-custom-theme.theme.json` in the `themes` folder.
-- Copy the [template's values](https://github.com/quick-systems/quickshop-themes/blob/main/themes/template.theme.json)
-- Edit the information
-- Your pull request will be reviewed ad merged. *Make sure to keep an eye on it in case we need to make any changes!*
-- After the pull request is merged, please allow up to 48 hours for us to upload the theme into the themes store
-- Enjoy your new **quickshop** theme! Please consider leaving us a star ⭐ to help support us!
+```
+themes/
+  <your-theme-id>/
+    theme.json    # metadata: name, author, version, description
+    style.css     # your CSS (scope everything under .qs-store)
+    preview.png   # optional preview image
+```
 
-## Updating a theme
-To update a theme you jest need to edit the `your-custom-theme.theme.json` file in the `themes` folder and submit a pull request!
+The app syncs this folder into its database, so a merged theme becomes available
+to every shop.
+
+## Add a theme
+
+1. [Fork](https://github.com/quick-systems/quickshop-themes/fork) this repo.
+2. Create `themes/<your-theme-id>/` with a `theme.json` and a `style.css`
+   (copy an existing theme like `midnight` as a starting point).
+3. Keep every rule scoped under `.qs-store` so it can't leak out.
+4. Open a pull request. Once merged it syncs automatically.
+
+> Premium (Pro-only) themes are curated by the quickshop team and are not part of
+> this public repo.
