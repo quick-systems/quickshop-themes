@@ -1,2 +1,7 @@
 /* Midnight - a free quickshop theme. */
 .qs-store{--qs-bg:#0a0e1a;--qs-fg:#eaf0ff;--qs-muted:#8792ad;--qs-card:#111726;--qs-border:rgba(120,150,255,.14);--qs-accent:#3b5bdb;--qs-accent-2:#748ffc;--qs-accent-fg:#ffffff;--qs-radius:14px}
+
+/* Signature: a deep-space wash and a faint star grid behind the hero. */
+.qs-store{background:radial-gradient(1100px 460px at 50% -160px,rgba(59,91,219,.30),transparent 70%),#0a0e1a}
+.qs-header::after{content:"";position:absolute;inset:-40px 0 auto;height:360px;background-image:radial-gradient(rgba(148,170,255,.30) 1px,transparent 1.4px);background-size:24px 24px;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent);opacity:.35;pointer-events:none;z-index:0}
+.qs-card:hover{box-shadow:0 16px 46px rgba(59,91,219,.28)}

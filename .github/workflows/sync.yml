@@ -12,5 +12,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger quickshop theme sync
+        env:
+          SYNC_URL: ${{ secrets.QUICKSHOP_SYNC_URL }}
+          SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
         run: |
-          curl -fsS "${{ secrets.QUICKSHOP_SYNC_URL }}?key=${{ secrets.THEME_SYNC_SECRET }}"
+          if [ -z "$SYNC_URL" ] || [ -z "$SYNC_SECRET" ]; then
+            echo "::error::Missing secrets. In this repo set QUICKSHOP_SYNC_URL and THEME_SYNC_SECRET under Settings -> Secrets and variables -> Actions."
+            echo "QUICKSHOP_SYNC_URL example: https://quickshop.kotelek.dev/api/themes/sync"
+            echo "THEME_SYNC_SECRET must match the same env var on quickshop (Vercel)."
+            exit 1
+          fi
+          echo "Triggering theme sync at ${SYNC_URL} ..."
+          curl -fsS --get "$SYNC_URL" --data-urlencode "key=${SYNC_SECRET}"
+          echo ""
+          echo "Sync triggered."

@@ -1,8 +1,8 @@
 {
   "name": "Midnight",
   "author": "xKotelek",
-  "version": "1.0.0",
-  "description": "Deep indigo night with a soft blue glow.",
+  "version": "1.1.0",
+  "description": "Deep indigo night with a starfield hero and soft blue glow.",
   "config": {
     "hero": "gradient",
     "columns": 3,

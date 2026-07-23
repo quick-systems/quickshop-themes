@@ -1,2 +1,7 @@
 /* Aurora - a free quickshop theme. */
 .qs-store{--qs-bg:#070f0d;--qs-fg:#e8fff8;--qs-muted:#7fa79b;--qs-card:#0e1a17;--qs-border:rgba(45,212,191,.16);--qs-accent:#0d9488;--qs-accent-2:#2dd4bf;--qs-accent-fg:#04110d;--qs-radius:18px}
+
+/* Signature: twin aurora ribbons behind the hero and a teal title. */
+.qs-store{background:radial-gradient(760px 360px at 12% -120px,rgba(13,148,136,.34),transparent 62%),radial-gradient(760px 360px at 88% -80px,rgba(45,212,191,.24),transparent 62%),#070f0d}
+.qs-store[data-hero="gradient"] .qs-title{background:linear-gradient(92deg,#2dd4bf,#e8fff8 62%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qs-mode-card:hover{box-shadow:0 16px 50px rgba(13,148,136,.32)}
