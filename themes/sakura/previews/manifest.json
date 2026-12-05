@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "sakura",
+  "slug": "sakura",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:38:33.163Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "353a9b3754aa55339906af25faee9dae92df234c87679b819a00e4b38398fa61",
+  "palettes": [
+    "default",
+    "yozakura",
+    "matcha",
+    "aizome"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 60970,
+      "sha256": "2750f3ab26874af2687555c32895a70a071936826b33971b6f15a955b3c4a008"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 66945,
+      "sha256": "583f6588434af2aac937fb703d9ce13a6d886b8127657be450839167621d2b76"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 39284,
+      "sha256": "417a4874e06ca2dc59b747ec2bc93bf8c3fd12e33f9dd068bad4952b270573da"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 50495,
+      "sha256": "821df6bf65e69b3bac6d84b2030dd70204e90ef380eef69dd231069efbae877d"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 71096,
+      "sha256": "e08623c497b16a2b7a419de2d271888df4e43a6f6c3f7a002ab1ce85ad9cf68b"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 117647,
+      "sha256": "c9fa50f1b77e08a02e0ad6eee9ca47e70dd39cce7fb4011aa3be7d50da5487a8"
+    },
+    {
+      "file": "palettes/yozakura.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "yozakura",
+      "width": 1440,
+      "height": 900,
+      "bytes": 67975,
+      "sha256": "6f2ad283630c6753f30092ca8e65a96b8bd1bad03d5943e8039762336ba9db93"
+    },
+    {
+      "file": "palettes/matcha.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "matcha",
+      "width": 1440,
+      "height": 900,
+      "bytes": 66772,
+      "sha256": "9f5aa77c4d0c558126897d67d385e7aec16615e99dacb066551bf35afc434a57"
+    },
+    {
+      "file": "palettes/aizome.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "aizome",
+      "width": 1440,
+      "height": 900,
+      "bytes": 68459,
+      "sha256": "1fae1f2fe813fcf0d2dede137c0055489ed6020fecce27d50f0da523971b8578"
+    }
+  ]
+}

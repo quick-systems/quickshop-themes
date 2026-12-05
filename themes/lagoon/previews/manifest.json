@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "lagoon",
+  "slug": "lagoon",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:36:57.609Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "7cb8a85c06ff66a63d83366731741a5dcb697fe08795ce573a07489815771721",
+  "palettes": [
+    "default",
+    "deep-water",
+    "sunset-pier",
+    "mangrove"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 60461,
+      "sha256": "0b53922a6f4db355d35fbe4df4f06cf9e773fb8cfb38e8a274ba78d9eac78bd7"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 64997,
+      "sha256": "4e6d724adba6c14d4b0c9c77bd9b4e7be2a9a6fba10736748492adde18affe68"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 56502,
+      "sha256": "b6880a7d7e99f7322ef0b03c40c05071ff6e9e3bd83a967a4f281cdfbcd24467"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 72520,
+      "sha256": "1eca402c5ed72ff01bcc7e247b7be766f43e780fea053c1c08e25cba7a4b53ab"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 94819,
+      "sha256": "3fe16f9d462d4f7110e2d512516ebcd874091508e326e79795f89a1028240213"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 96393,
+      "sha256": "b5a70be5d5101b2a4da21160e74bfa73ec61145f99ec62e2e08d62fd134dd839"
+    },
+    {
+      "file": "palettes/deep-water.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "deep-water",
+      "width": 1440,
+      "height": 900,
+      "bytes": 66638,
+      "sha256": "efd2e3cf89ca3b04add4dbffa0fc6a36387833cb60fa2edc909811973714f464"
+    },
+    {
+      "file": "palettes/sunset-pier.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "sunset-pier",
+      "width": 1440,
+      "height": 900,
+      "bytes": 65913,
+      "sha256": "e0519bbadd8cb2e86d5842501ab84ac91861fac358582dbd9a5dd206d82310d6"
+    },
+    {
+      "file": "palettes/mangrove.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "mangrove",
+      "width": 1440,
+      "height": 900,
+      "bytes": 65621,
+      "sha256": "42feb66ad492c2e70a3ef639d897e70e900c3b29e6e03773ca6ccb784c57810e"
+    }
+  ]
+}

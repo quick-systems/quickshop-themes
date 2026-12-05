@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "grove",
+  "slug": "grove",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:36:02.352Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "8553bc62085a0938163e7792c139ceecc43c03957a15184561244dd5f4dec884",
+  "palettes": [
+    "default",
+    "harvest",
+    "lantern",
+    "lavender"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 81102,
+      "sha256": "0de55ff924dd57cdd84a444e3302577f846574669c6c602a420453a490694980"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 94906,
+      "sha256": "9ab0dc1287fb02b990c587de8cf638950b3ffa20c42eed5d04b27198a9d3b38d"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 60800,
+      "sha256": "ddcca6bcfff92c727415e0bf20d2a14346981cd0bb7b862a909e229bf2b70aa0"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 75416,
+      "sha256": "f63c60b91c4cc9bea972b79a373c2fd67c41ccc4df12930d2ee1edf94c0baa13"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 102388,
+      "sha256": "5f2fff19f304b012dd64f009c3ef4109f673aaededfadfd233054e05c5e60014"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 137666,
+      "sha256": "dffe840727e316cc49ef656b729a621d47999fb322e3c8b28b0b93be907e7c89"
+    },
+    {
+      "file": "palettes/harvest.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "harvest",
+      "width": 1440,
+      "height": 900,
+      "bytes": 96178,
+      "sha256": "a28bf45843d7e08eab76cf994158e92dced14df6c3b4a8676db676e011113451"
+    },
+    {
+      "file": "palettes/lantern.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "lantern",
+      "width": 1440,
+      "height": 900,
+      "bytes": 96403,
+      "sha256": "0470910945d5c360532c6523525e2dd3e05097fd32837b91006a67a7e23f93f4"
+    },
+    {
+      "file": "palettes/lavender.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "lavender",
+      "width": 1440,
+      "height": 900,
+      "bytes": 96424,
+      "sha256": "7c218ecb9ac3d64ccd6a5eade76fafd8d4722f042339da1f1efea58a61991f64"
+    }
+  ]
+}
