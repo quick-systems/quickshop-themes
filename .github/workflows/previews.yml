@@ -1,0 +1,179 @@
+name: Theme previews
+
+on:
+  push:
+    branches: [main]
+    paths: ["themes/**", "!themes/*/previews/**"]
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: "Theme slug, empty for every theme whose previews are missing or out of date"
+        required: false
+        default: ""
+      force:
+        description: "Regenerate even when the previews are up to date"
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [regenerate-previews]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: theme-previews
+  cancel-in-progress: false
+
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      PLAYWRIGHT_VERSION: "1.64.1"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check out themes
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Pick themes
+        id: pick
+        env:
+          INPUT_THEME: ${{ github.event.inputs.theme || github.event.client_payload.slug || '' }}
+          INPUT_FORCE: ${{ github.event.inputs.force || github.event.client_payload.force || 'false' }}
+        run: |
+          echo "renderer/" >> .git/info/exclude
+          only=""
+          if [ -n "$INPUT_THEME" ]; then
+            if ! printf '%s' "$INPUT_THEME" | grep -Eq '^[a-z0-9][a-z0-9_-]{0,63}$'; then
+              echo "::error::invalid theme slug"; exit 1
+            fi
+            if [ ! -f "themes/$INPUT_THEME/theme.json" ]; then
+              echo "::error::themes/$INPUT_THEME does not exist"; exit 1
+            fi
+            only="$INPUT_THEME"
+          fi
+          force=""
+          if [ "$INPUT_FORCE" = "true" ]; then force="--force"; fi
+          echo "only=$only" >> "$GITHUB_OUTPUT"
+          echo "force=$force" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the quickshop renderer
+        uses: actions/checkout@v4
+        with:
+          repository: quick-systems/quickshop
+          path: renderer
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+
+      - name: Install the renderer
+        working-directory: renderer
+        run: |
+          npm ci --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund "playwright@${PLAYWRIGHT_VERSION}"
+          npx prisma generate
+          npx playwright install --with-deps chromium
+
+      - name: Start the renderer
+        working-directory: renderer
+        run: |
+          env -i PATH="$PATH" HOME="$HOME" NODE_ENV=development NEXT_TELEMETRY_DISABLED=1 \
+            THEME_PREVIEW_DIR="$GITHUB_WORKSPACE/themes" \
+            DATABASE_URL="postgresql://preview@127.0.0.1:1/none" \
+            NEXTAUTH_URL="http://localhost:3000" NEXTAUTH_SECRET="preview-renderer-not-a-secret" \
+            nohup npx next dev -p 3000 > "$RUNNER_TEMP/renderer.log" 2>&1 &
+          for i in $(seq 1 120); do
+            if curl -fsS -o /dev/null "http://localhost:3000/shop/theme-preview/capture/$(ls "$GITHUB_WORKSPACE/themes" | head -1)"; then exit 0; fi
+            sleep 2
+          done
+          tail -n 50 "$RUNNER_TEMP/renderer.log"
+          exit 1
+
+      - name: Render previews
+        id: render
+        continue-on-error: true
+        run: |
+          only=""
+          if [ -n "${{ steps.pick.outputs.only }}" ]; then only="--only ${{ steps.pick.outputs.only }}"; fi
+          node renderer/scripts/theme-previews.mjs --base http://localhost:3000 --themes themes --pipeline $only ${{ steps.pick.outputs.force }} \
+            --renderer "quickshop@$(git -C renderer rev-parse --short HEAD)" \
+            --report "$RUNNER_TEMP/previews-report.json" \
+            --playwright "$GITHUB_WORKSPACE/renderer/node_modules/playwright/index.mjs"
+
+      - name: Validate themes and previews
+        id: validate
+        if: steps.render.outcome != 'skipped'
+        run: node .github/scripts/validate-themes.mjs
+
+      - name: Push generated previews to a branch
+        id: push
+        if: steps.validate.outcome == 'success'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- 'themes/*/previews')" ]; then
+            echo "branch=" >> "$GITHUB_OUTPUT"
+            echo "No preview changes."
+            exit 0
+          fi
+          if [ -n "$(git status --porcelain | grep -v ' themes/[a-z0-9_-]*/previews/' || true)" ]; then
+            echo "::error::the renderer changed files outside themes/*/previews"; git status --porcelain; exit 1
+          fi
+          branch="previews/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -- 'themes/*/previews'
+          git commit -q -m "Update theme previews" -m "Rendered by the quickshop renderer in run ${GITHUB_RUN_ID}."
+          git push -q "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Report to quickshop
+        if: always() && steps.pick.outcome == 'success'
+        env:
+          SYNC_URL: ${{ secrets.QUICKSHOP_SYNC_URL }}
+          SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
+          BRANCH: ${{ steps.push.outputs.branch }}
+          HEAD_SHA: ${{ steps.push.outputs.sha }}
+          RENDER: ${{ steps.render.outcome }}
+          VALIDATE: ${{ steps.validate.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$SYNC_URL" ] || [ -z "$SYNC_SECRET" ]; then echo "::error::QUICKSHOP_SYNC_URL or THEME_SYNC_SECRET is missing"; exit 1; fi
+          case "$SYNC_URL" in https://*/sync) ;; *) echo "::error::QUICKSHOP_SYNC_URL must be https and end with /sync"; exit 1 ;; esac
+          PIPELINE_URL="${SYNC_URL%/sync}/pipeline"
+          report="$RUNNER_TEMP/previews-report.json"
+          [ -f "$report" ] || echo '{"themes":[]}' > "$report"
+          node -e '
+            const fs = require("fs");
+            const report = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+            const body = {
+              action: "previews_report",
+              branch: process.env.BRANCH || null,
+              headSha: process.env.HEAD_SHA || null,
+              runUrl: process.env.RUN_URL,
+              renderOk: process.env.RENDER === "success",
+              validateOk: process.env.VALIDATE === "success",
+              themes: (report.themes || []).slice(0, 200),
+            };
+            fs.writeFileSync(process.argv[2], JSON.stringify(body));
+          ' "$report" "$RUNNER_TEMP/body.json"
+          status=$(curl -sS -o "$RUNNER_TEMP/response.json" -w "%{http_code}" --retry 3 --retry-delay 10 --retry-all-errors --max-time 120 \
+            -X POST "$PIPELINE_URL" -H "Authorization: Bearer ${SYNC_SECRET}" -H "Content-Type: application/json" --data @"$RUNNER_TEMP/body.json") || status="000"
+          echo "HTTP ${status}"; head -c 2000 "$RUNNER_TEMP/response.json" || true; echo
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then echo "::error::quickshop did not accept the report"; exit 1; fi
+
+      - name: Fail when rendering failed
+        if: steps.render.outcome == 'failure' || steps.validate.outcome == 'failure'
+        run: |
+          tail -n 80 "$RUNNER_TEMP/renderer.log" || true
+          exit 1
