@@ -2,7 +2,6 @@ name: Validate and sync themes
 
 on:
   pull_request:
-    paths: ["themes/**", ".github/scripts/**", ".github/workflows/sync.yml"]
   push:
     branches: [main]
     paths: ["themes/**", ".github/scripts/**", ".github/workflows/sync.yml"]
