@@ -6,7 +6,7 @@
     "version": "1.0.0",
     "description": "",
     "tags": [],
-    "submissionId": "eb971bac55e9b90c2a3d3cbe"
+    "submissionId": "1da6ad0af8e718c4791969b0"
   },
   "tokens": {
     "colors": {
@@ -15,8 +15,8 @@
       "muted": "#9a9aa6",
       "card": "#15151b",
       "border": "rgba(255,255,255,.08)",
-      "accent": "#611aa8",
-      "accent2": "#a855f7",
+      "accent": "#7d5b9f",
+      "accent2": "#410d73",
       "accentFg": "#fff",
       "success": "#22c55e",
       "warning": "#f59e0b",
