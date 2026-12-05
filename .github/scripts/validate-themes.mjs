@@ -3,6 +3,7 @@ import { join } from "node:path";
 
 import { checkCustomCss, legacyThemeCss } from "./vendor/theme-css.mjs";
 import { formatThemeErrors, validateTheme } from "./vendor/theme-schema.mjs";
+import { COVER_FILE, MANIFEST_FILE, checkManifest, describePng, paletteIdsOf, parseManifest, requiredPreviewFiles, themeSourceHash } from "./vendor/theme-preview-manifest.mjs";
 
 const ROOT = new URL("../../themes/", import.meta.url).pathname;
 const SLUG = /^[a-z0-9][a-z0-9_-]{0,63}$/;
@@ -156,7 +157,11 @@ async function checkPreviews(dir, slug, paletteIds = []) {
     if (!svgInfo && !pngInfo) fail(dir, "a theme needs preview.svg, preview.png or a previews folder");
     return;
   }
-  const images = list.filter((name) => !name.startsWith(".") && name !== PALETTE_FOLDER);
+  const images = list.filter((name) => !name.startsWith(".") && name !== PALETTE_FOLDER && name !== COVER_FILE && name !== MANIFEST_FILE);
+  if (list.includes(COVER_FILE)) {
+    const cover = join(previewsDir, COVER_FILE);
+    await checkPng(cover, await stat(cover));
+  }
   for (const name of images) if (!PREVIEW_NAME.test(name)) fail(join(previewsDir, name), "preview files must be named 01.png to 05.png");
   const valid = images.filter((name) => PREVIEW_NAME.test(name)).sort();
   if (valid.length < 3 || valid.length > 5) fail(previewsDir, `a previews folder needs 3 to 5 images, found ${valid.length}`);
@@ -168,7 +173,44 @@ async function checkPreviews(dir, slug, paletteIds = []) {
     await checkPng(file, await stat(file));
   }
   const covers = await checkPaletteCovers(previewsDir, paletteIds);
-  notes.push(`${slug}: ${valid.length} previews${covers ? `, ${covers} palette covers` : ""}`);
+  const manifest = await checkPreviewManifest(dir, slug, list);
+  notes.push(`${slug}: ${valid.length} previews${covers ? `, ${covers} palette covers` : ""}, previews ${manifest}`);
+}
+
+async function readOptional(file) {
+  return readFile(file).catch((error) => (error.code === "ENOENT" ? null : Promise.reject(error)));
+}
+
+async function checkPreviewManifest(dir, slug, list) {
+  const themeJson = await readOptional(join(dir, "theme.json"));
+  if (!themeJson) return "missing";
+  let definition;
+  try {
+    definition = JSON.parse(themeJson.toString("utf8"));
+  } catch {
+    return "missing";
+  }
+  const css = await readOptional(join(dir, "style.css"));
+  const paletteIds = paletteIdsOf(definition);
+  const sourceHash = themeSourceHash({ themeJson: themeJson.toString("utf8"), styleCss: css ? css.toString("utf8") : null });
+  const raw = await readOptional(join(dir, "previews", MANIFEST_FILE));
+  const manifest = raw ? parseManifest(raw.toString("utf8")) : null;
+  if (raw && !manifest) {
+    fail(join(dir, "previews", MANIFEST_FILE), "previews/manifest.json is not valid JSON");
+    return "invalid";
+  }
+  const files = new Map();
+  for (const spec of requiredPreviewFiles(paletteIds)) {
+    const bytes = await readOptional(join(dir, "previews", spec.file));
+    files.set(spec.file, bytes ? describePng(new Uint8Array(bytes)) : null);
+  }
+  const check = checkManifest(manifest, { slug, sourceHash, paletteIds, files, hasLegacyPreviews: list.includes("01.png") });
+  if (check.status === "invalid" || (manifest && check.status === "incomplete")) {
+    for (const problem of check.problems) fail(join(dir, "previews", problem.file ?? MANIFEST_FILE), problem.message);
+  } else if (check.status !== "ready") {
+    notes.push(`${slug}: previews are ${check.status}; the preview workflow regenerates them after the merge`);
+  }
+  return check.status;
 }
 
 async function checkPng(file, info) {

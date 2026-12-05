@@ -68,3 +68,23 @@ jobs:
             exit 1
           fi
           echo "Sync finished."
+
+  advance:
+    needs: validate
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (startsWith(github.head_ref, 'previews/') || startsWith(github.head_ref, 'delete/'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask quickshop to merge the pipeline pull request
+        env:
+          SYNC_URL: ${{ secrets.QUICKSHOP_SYNC_URL }}
+          SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          case "$SYNC_URL" in https://*/sync) ;; *) echo "::error::QUICKSHOP_SYNC_URL must be https and end with /sync"; exit 1 ;; esac
+          status=$(curl -sS -o response.json -w "%{http_code}" --retry 3 --retry-delay 10 --retry-all-errors --max-time 120 \
+            -X POST "${SYNC_URL%/sync}/pipeline" -H "Authorization: Bearer ${SYNC_SECRET}" -H "Content-Type: application/json" \
+            --data "{\"action\":\"advance\",\"pr\":${PR}}") || status="000"
+          echo "HTTP ${status}"; head -c 2000 response.json || true; echo
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then exit 1; fi
+
