@@ -51,13 +51,15 @@ export function saneDimensions(size) {
   return [size.width, size.height].every((n) => Number.isInteger(n) && n >= min && n <= max);
 }
 
+const PIPELINE_FILES = new Set(["cover.png", "manifest.json"]);
+
 export function previewFilesFromTree(tree, slug) {
   if (!Array.isArray(tree) || typeof slug !== "string" || !SLUG_RE.test(slug)) return { files: [], problem: null };
   const prefix = `${previewFolder(slug)}/`;
   const names = tree
     .filter((entry) => entry && entry.type === "blob" && typeof entry.path === "string" && entry.path.startsWith(prefix))
     .map((entry) => entry.path.slice(prefix.length))
-    .filter((name) => !name.startsWith(".") && !name.startsWith(`${PALETTE_FOLDER}/`));
+    .filter((name) => !name.startsWith(".") && !name.startsWith(`${PALETTE_FOLDER}/`) && !PIPELINE_FILES.has(name));
   if (!names.length) return { files: [], problem: null };
   const stray = names.filter((name) => !FILE_RE.test(name));
   if (stray.length) return { files: [], problem: `previews/${stray[0].slice(0, 40)} is not named 01.png to 05.png` };
