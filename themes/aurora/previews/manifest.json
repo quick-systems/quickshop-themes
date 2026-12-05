@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "aurora",
+  "slug": "aurora",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:34:51.328Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "7df36fd3bf99e8ae4c747827b8257dd54038480d0e7ee1ebeb5eea653dcc3bcd",
+  "palettes": [
+    "default",
+    "borealis",
+    "glacier",
+    "midnight-sun"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 152500,
+      "sha256": "7370e89c9e6f9e1018ac1b18a1257439fdfd97f5dd3802356f9bbf088110db21"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 161501,
+      "sha256": "bc0ddca5a158270ff6bb822a8743231278f0d7420ec390cf9c2996e0af96c5b1"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 56033,
+      "sha256": "4ddb3291322fb9e6c44b6cf066a7962d495989a185b309f5e566b1a442402daa"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 56973,
+      "sha256": "b76a5de74e4641c5937dc6e1473e5a14bc8d72d222772ec230925243f9154654"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 96043,
+      "sha256": "e9f3a3c8eed90aa6dc543583cbe195b81b6140065104ed23874b0ba74a3d6b44"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 206624,
+      "sha256": "e7b479a3de7edd361e2ce250831b951ceaa703d6e96c179ede701fc373c0f8b3"
+    },
+    {
+      "file": "palettes/borealis.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "borealis",
+      "width": 1440,
+      "height": 900,
+      "bytes": 166421,
+      "sha256": "f989a7f573758a7e8c44e4c0151883962ff310a21804181898bcad704c5d246d"
+    },
+    {
+      "file": "palettes/glacier.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "glacier",
+      "width": 1440,
+      "height": 900,
+      "bytes": 183552,
+      "sha256": "0de1ee5450235c41fe3e3f64b36f4a9d97d386538677ac87a24dba00509374c4"
+    },
+    {
+      "file": "palettes/midnight-sun.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "midnight-sun",
+      "width": 1440,
+      "height": 900,
+      "bytes": 186032,
+      "sha256": "d88af97ee48745cb6a176e1bb96c37b0f0261728689f60c1e2305b7e7c195ce8"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "kingdom",
+  "slug": "kingdom",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:36:39.766Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "e06925246db92e9024d2a044f9fc3678d270af7c837055dad0091fcd68e31aba",
+  "palettes": [
+    "default",
+    "crimson-hall",
+    "azure-court",
+    "forest-keep"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 93244,
+      "sha256": "861662ee534fda37fc60d84ebc835ac06cd789aa6705185a15341f9edeb5398b"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 134527,
+      "sha256": "f81628426972f5434d32523ce3e6d33a0bbd02094594aa1ef9a6b762d6614dac"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 148770,
+      "sha256": "3ecc19f7f544a98bef701226a9396c952163106d983b7bd0ebe0ec2e84c7c84d"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 150618,
+      "sha256": "674cc8c5f1e53488891ef332fdffac366ead3db4cf2eef04f298e09b830cbb0a"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 91857,
+      "sha256": "40ef307bf7e6e561e6edd2647fbbcd22dc9e01573b24f87df207186d0d5de10b"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 115986,
+      "sha256": "1e317bf7cca511f8cf9b62dc54e95c747bd5b3871371ea3e95e54ef0df591993"
+    },
+    {
+      "file": "palettes/crimson-hall.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "crimson-hall",
+      "width": 1440,
+      "height": 900,
+      "bytes": 136997,
+      "sha256": "4eb3ef2f56548efc0fe2fa0bb4483168e3899f02bbc4f22fc4b40dbb11474046"
+    },
+    {
+      "file": "palettes/azure-court.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "azure-court",
+      "width": 1440,
+      "height": 900,
+      "bytes": 133147,
+      "sha256": "c55cbe519c65ce9d616906e5f2bf44f293c917ab8e01dbe5a5763d3a52b6270e"
+    },
+    {
+      "file": "palettes/forest-keep.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "forest-keep",
+      "width": 1440,
+      "height": 900,
+      "bytes": 140394,
+      "sha256": "da5e727d3038bcf4021d1c3da34c40de76aa792eb627b0b9644593b473dd8a22"
+    }
+  ]
+}

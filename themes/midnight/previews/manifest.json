@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "midnight",
+  "slug": "midnight",
+  "version": "2.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:37:15.338Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "6a4f2923c27060080b0009d83ed264ed3634f219cf50dc1a1cf36c57dd7d9424",
+  "palettes": [
+    "default",
+    "last-train",
+    "sleeper",
+    "platform"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 68210,
+      "sha256": "217a2a0e0b96ca8f8ebdc6bcaf7ca0e48f0218fe82465af01ae41a801221da17"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 76368,
+      "sha256": "531af4a2ec37680f0bb824e203e91373b74586b2afec7e6cd68e6a06136f2ca0"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 67679,
+      "sha256": "01dabb9929fc69e245ab1c9e208946da7db65d3389990170a5d0367113f8313d"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 64597,
+      "sha256": "a253ce2935fd790d0c4145c0b12de3e52ac5f227db0c714e640f8ebc6343787e"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 129055,
+      "sha256": "78c2214ff026cb58b7da9d7daa735044d88e9f8ad85d437912b03055396c30e1"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 111590,
+      "sha256": "a2f489938a7884f46254ca7af1ec011c5a96b536a67e00ffbd30689ac6e1d887"
+    },
+    {
+      "file": "palettes/last-train.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "last-train",
+      "width": 1440,
+      "height": 900,
+      "bytes": 75656,
+      "sha256": "f05c8f2eb0a897c2d34e9a70f4bb95303859e7b865e908e51c37565757ff0dd0"
+    },
+    {
+      "file": "palettes/sleeper.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "sleeper",
+      "width": 1440,
+      "height": 900,
+      "bytes": 76598,
+      "sha256": "7ca12aba0858aaf584bda69e25b9c58ce85d4aa2aa39ef3fc3db18e5ccc6615d"
+    },
+    {
+      "file": "palettes/platform.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "platform",
+      "width": 1440,
+      "height": 900,
+      "bytes": 76105,
+      "sha256": "7254a7579b6c381d4c7f42f849319f8d8ab4ec8dbf28c88160dc7679ea19b0b9"
+    }
+  ]
+}
