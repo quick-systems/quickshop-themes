@@ -142,19 +142,19 @@ jobs:
         env:
           TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain -- 'themes/*/previews')" ]; then
+          if [ -z "$(git status --porcelain --untracked-files=all -- 'themes/*/previews/*')" ]; then
             echo "branch=" >> "$GITHUB_OUTPUT"
             echo "No preview changes."
             exit 0
           fi
-          if [ -n "$(git status --porcelain | grep -v ' themes/[a-z0-9_-]*/previews/' || true)" ]; then
-            echo "::error::the renderer changed files outside themes/*/previews"; git status --porcelain; exit 1
+          if [ -n "$(git status --porcelain --untracked-files=all | grep -v ' themes/[a-z0-9_-]*/previews/' || true)" ]; then
+            echo "::error::the renderer changed files outside themes/*/previews"; git status --porcelain --untracked-files=all; exit 1
           fi
           branch="previews/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add -- 'themes/*/previews'
+          git add -- 'themes/*/previews/*'
           git commit -q -m "Update theme previews" -m "Rendered by the quickshop renderer in run ${GITHUB_RUN_ID}."
           git push -q "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
