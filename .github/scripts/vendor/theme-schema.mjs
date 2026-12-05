@@ -1,4 +1,4 @@
-import { ENUMS, FONT_STACKS, SECTION_IDS } from "./theme-contract.mjs";
+import { DEFAULT_PALETTE_ID, ENUMS, FONT_STACKS, MAX_PALETTES, PALETTE_ID, SECTION_IDS } from "./theme-contract.mjs";
 import { checkCustomCss, legacyThemeCss, safeColor, safeThemeConfig } from "./theme-css.mjs";
 
 export const THEME_SCHEMA_VERSION = 2;
@@ -11,6 +11,8 @@ export const THEME_LIMITS = {
   tags: 8,
   tag: 24,
   color: 64,
+  paletteName: 40,
+  palettes: MAX_PALETTES,
   customCss: 64 * 1024,
 };
 
@@ -20,7 +22,8 @@ const SUBMISSION_ID = /^[a-z0-9]{8,40}$/;
 const HEX = /^#(?:[0-9a-f]{3}|[0-9a-f]{4}|[0-9a-f]{6}|[0-9a-f]{8})$/i;
 const FUNCTIONAL = /^(rgb|rgba|hsl|hsla)\(\s*[0-9.]{1,6}(deg|%)?\s*[,\s]\s*[0-9.]{1,6}%?\s*[,\s]\s*[0-9.]{1,6}%?\s*([,/]\s*[0-9.]{1,6}%?\s*)?\)$/i;
 const NAMED_COLORS = new Set(["transparent", "white", "black", "currentcolor"]);
-const COLOR_KEYS = ["bg", "fg", "muted", "card", "border", "accent", "accent2", "accentFg", "success", "warning", "danger"];
+export const COLOR_KEYS = ["bg", "fg", "muted", "card", "border", "accent", "accent2", "accentFg", "success", "warning", "danger", "elevated", "focus"];
+const DERIVED_COLORS = { elevated: "card", focus: "accent2" };
 
 export const defaults = Object.freeze({
   schemaVersion: 2,
@@ -161,6 +164,39 @@ function object(shape, { required = [] } = {}) {
   };
 }
 
+function colors() {
+  return object(Object.fromEntries(COLOR_KEYS.map((key) => [key, color()])));
+}
+
+function palettes() {
+  const entry = object(
+    {
+      id: text(24, { min: 1, pattern: PALETTE_ID, message: "must be lowercase letters, digits and hyphens, starting with a letter or digit" }),
+      name: text(THEME_LIMITS.paletteName, { min: 1 }),
+      scheme: oneOf(ENUMS.colorScheme),
+      colors: colors(),
+    },
+    { required: ["id", "name", "scheme", "colors"] }
+  );
+  return (value, path, errors) => {
+    if (!Array.isArray(value)) return bad(errors, path, "must be a list");
+    if (value.length < 1 || value.length > MAX_PALETTES) return bad(errors, path, `must have 1 to ${MAX_PALETTES} entries`);
+    const out = [];
+    const seen = new Set();
+    value.forEach((item, index) => {
+      const itemPath = `${path}[${index}]`;
+      const before = errors.length;
+      const checked = entry(item, itemPath, errors);
+      if (errors.length > before || !checked) return;
+      if (checked.id === DEFAULT_PALETTE_ID) return errors.push({ path: `${itemPath}.id`, message: `"${DEFAULT_PALETTE_ID}" is reserved for tokens.colors` });
+      if (seen.has(checked.id)) return errors.push({ path: `${itemPath}.id`, message: "is listed twice" });
+      seen.add(checked.id);
+      out.push(checked);
+    });
+    return out;
+  };
+}
+
 function customCss() {
   return (value, path, errors) => {
     if (typeof value !== "string") return bad(errors, path, "must be a string");
@@ -189,9 +225,11 @@ const SCHEMA = object(
       { required: ["name"] }
     ),
     tokens: object({
-      colors: object(Object.fromEntries(COLOR_KEYS.map((key) => [key, color()]))),
+      colors: colors(),
+      palette: object({ name: text(THEME_LIMITS.paletteName, { min: 1 }), scheme: oneOf(ENUMS.colorScheme) }),
       typography: object({
         family: oneOf(Object.keys(FONT_STACKS)),
+        headingFamily: oneOf(Object.keys(FONT_STACKS)),
         baseSize: integer(12, 20),
         headingWeight: oneOf([400, 500, 600, 700, 800, 900]),
         letterSpacing: decimal(-0.05, 0.1),
@@ -199,12 +237,12 @@ const SCHEMA = object(
       radius: object({ card: integer(0, 40), button: integer(0, 40), input: integer(0, 40) }),
       shadow: object({ card: oneOf(ENUMS.shadow), button: oneOf(ENUMS.buttonShadow) }),
       spacing: object({ scale: oneOf(ENUMS.spacing) }),
-      motion: object({ entrance: boolean() }),
+      motion: object({ entrance: boolean(), level: oneOf(ENUMS.motionLevel) }),
     }),
     layout: object({
       header: object({ style: oneOf(ENUMS.headerStyle), sticky: boolean() }),
       hero: object({ style: oneOf(ENUMS.heroStyle) }),
-      products: object({ columns: oneOf([2, 3, 4]), gap: integer(8, 32), cardStyle: oneOf(ENUMS.cardStyle) }),
+      products: object({ columns: oneOf([2, 3, 4]), gap: integer(8, 32), cardStyle: oneOf(ENUMS.cardStyle), layout: oneOf(ENUMS.productsLayout) }),
       navigation: object({ style: oneOf(ENUMS.navigation) }),
       footer: object({ style: oneOf(ENUMS.footerStyle) }),
       sections: list(oneOf(SECTION_IDS), { min: 1, max: SECTION_IDS.length, unique: true, required: ["products"] }),
@@ -221,6 +259,7 @@ const SCHEMA = object(
       breakpoint: oneOf(ENUMS.breakpoints),
       mobile: object({ columns: oneOf(["auto", ...ENUMS.mobileColumns]), headerStyle: oneOf(["inherit", ...ENUMS.headerStyle]) }),
     }),
+    palettes: palettes(),
     customCss: customCss(),
   },
   { required: ["schemaVersion", "meta"] }
@@ -332,6 +371,88 @@ export function themeFromData(data) {
     return retry.ok ? retry.theme : defaultTheme();
   }
   return convertV1(data).theme;
+}
+
+function baseColors(theme) {
+  const out = { ...defaults.tokens.colors };
+  const own = isPlain(theme?.tokens?.colors) ? theme.tokens.colors : {};
+  for (const key of COLOR_KEYS) if (typeof own[key] === "string" && own[key]) out[key] = own[key];
+  return out;
+}
+
+function resolveColors(base, own = {}) {
+  const out = {};
+  for (const key of COLOR_KEYS) {
+    if (Object.hasOwn(DERIVED_COLORS, key)) continue;
+    out[key] = typeof own[key] === "string" && own[key] ? own[key] : base[key];
+  }
+  for (const [key, from] of Object.entries(DERIVED_COLORS)) {
+    if (typeof own[key] === "string" && own[key]) out[key] = own[key];
+    else if (typeof own[from] === "string" && own[from]) out[key] = out[from];
+    else out[key] = base[key] ?? out[from];
+  }
+  return out;
+}
+
+function raised(base, own) {
+  if (typeof own.elevated === "string" && own.elevated) return true;
+  return !(typeof own.card === "string" && own.card) && typeof base.elevated === "string" && Boolean(base.elevated);
+}
+
+export function themePalettes(theme) {
+  const base = baseColors(theme);
+  const meta = isPlain(theme?.tokens?.palette) ? theme.tokens.palette : {};
+  const list = [
+    {
+      id: DEFAULT_PALETTE_ID,
+      name: typeof meta.name === "string" && meta.name ? meta.name : "Default",
+      scheme: ENUMS.colorScheme.includes(meta.scheme) ? meta.scheme : null,
+      colors: resolveColors(base),
+      raised: raised(base, {}),
+    },
+  ];
+  const extra = Array.isArray(theme?.palettes) ? theme.palettes : [];
+  for (const palette of extra.slice(0, MAX_PALETTES)) {
+    if (!isPlain(palette) || typeof palette.id !== "string" || !PALETTE_ID.test(palette.id) || palette.id === DEFAULT_PALETTE_ID) continue;
+    if (list.some((item) => item.id === palette.id)) continue;
+    list.push({
+      id: palette.id,
+      name: typeof palette.name === "string" && palette.name ? palette.name : palette.id,
+      scheme: ENUMS.colorScheme.includes(palette.scheme) ? palette.scheme : null,
+      colors: resolveColors(base, isPlain(palette.colors) ? palette.colors : {}),
+      raised: raised(base, isPlain(palette.colors) ? palette.colors : {}),
+    });
+  }
+  return list;
+}
+
+export function hasPalette(theme, id) {
+  return typeof id === "string" && id !== DEFAULT_PALETTE_ID && themePalettes(theme).some((palette) => palette.id === id);
+}
+
+export function resolvePalette(theme, id) {
+  const list = themePalettes(theme);
+  return list.find((palette) => palette.id === id) ?? list[0];
+}
+
+export function applyPalette(theme, id) {
+  if (!isPlain(theme) || !Array.isArray(theme.palettes) || !theme.palettes.length) return theme;
+  const palette = resolvePalette(theme, id);
+  const out = clone(theme);
+  if (palette.id !== DEFAULT_PALETTE_ID) out.tokens = { ...out.tokens, colors: { ...palette.colors } };
+  out.activePalette = { id: palette.id, name: palette.name, scheme: palette.scheme, raised: palette.raised };
+  return out;
+}
+
+const SWATCH_KEYS = ["bg", "card", "fg", "accent", "accent2"];
+
+export function paletteSummary(theme) {
+  return themePalettes(theme).map((palette) => ({
+    id: palette.id,
+    name: palette.name,
+    scheme: palette.scheme,
+    swatch: Object.fromEntries(SWATCH_KEYS.map((key) => [key, palette.colors[key]])),
+  }));
 }
 
 export function storedThemeData(theme, extra = {}) {

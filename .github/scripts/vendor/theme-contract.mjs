@@ -3,8 +3,11 @@ export const SECTION_IDS = ["motd", "categories", "products", "topBuyers", "netw
 export const MOTD_TONES = ["info", "success", "warning", "danger"];
 
 export const ENUMS = {
-  headerStyle: ["classic", "centered", "minimal"],
-  heroStyle: ["gradient", "minimal", "banner", "split"],
+  headerStyle: ["classic", "centered", "minimal", "bar"],
+  heroStyle: ["gradient", "minimal", "banner", "split", "poster", "none"],
+  productsLayout: ["grid", "list", "feature"],
+  colorScheme: ["dark", "light"],
+  motionLevel: ["none", "subtle", "lively"],
   cardStyle: ["solid", "glass", "outline", "flat"],
   navigation: ["cards", "tabs", "pills", "sidebar"],
   footerStyle: ["simple", "columns", "minimal"],
@@ -30,7 +33,17 @@ export const FONT_STACKS = {
   serif: 'ui-serif,Georgia,Cambria,"Times New Roman",serif',
   mono: 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace',
   geist: 'var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif',
+  editorial: '"QS Fraunces",ui-serif,Georgia,Cambria,serif',
+  grotesk: '"QS Space Grotesk",ui-sans-serif,system-ui,sans-serif',
+  condensed: '"QS Oswald","Arial Narrow",ui-sans-serif,system-ui,sans-serif',
+  slab: '"QS Roboto Slab",Rockwell,ui-serif,Georgia,serif',
+  technical: '"QS JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace',
+  pixel: '"QS Pixelify Sans",ui-monospace,SFMono-Regular,Menlo,monospace',
 };
+
+export const PALETTE_ID = /^[a-z0-9][a-z0-9-]{0,23}$/;
+export const DEFAULT_PALETTE_ID = "default";
+export const MAX_PALETTES = 6;
 
 export const STORE_CLASSES = [
   "qs-store", "qs-wrap", "qs-glow", "qs-anim",
@@ -64,6 +77,7 @@ export const DATA_ATTRIBUTES = {
   "data-header": ENUMS.headerStyle,
   "data-sticky": ["true", "false"],
   "data-hero": ENUMS.heroStyle,
+  "data-products": ENUMS.productsLayout,
   "data-cols": ["2", "3", "4"],
   "data-cards": ENUMS.cardStyle,
   "data-nav": ENUMS.navigation,
@@ -81,6 +95,12 @@ export const DATA_ATTRIBUTES = {
   "data-m-header": ENUMS.headerStyle,
   "data-section": SECTION_IDS,
   "data-tone": MOTD_TONES,
+  "data-scheme": ENUMS.colorScheme,
+  "data-motion": ENUMS.motionLevel,
+};
+
+export const DATA_ATTRIBUTE_PATTERNS = {
+  "data-palette": PALETTE_ID,
 };
 
 export const DOM_CONTRACT = {
@@ -90,5 +110,6 @@ export const DOM_CONTRACT = {
   protected: PROTECTED_CLASSES,
   elements: SELECTOR_ELEMENTS,
   dataAttributes: DATA_ATTRIBUTES,
+  dataAttributePatterns: DATA_ATTRIBUTE_PATTERNS,
   sections: SECTION_IDS,
 };

@@ -3,34 +3,41 @@
   "meta": {
     "name": "Cyberline",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Sci fi terminal with cyan scanlines, a radar split hero and sharp corners.",
+    "version": "2.0.0",
+    "description": "Ops terminal: a sticky status bar, a file tree of categories and the catalog as dense monospace rows on a measured grid.",
     "tags": [
       "dark",
-      "sci-fi",
-      "cyber",
-      "cyan"
+      "terminal",
+      "mono",
+      "technical"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#03090d",
-      "fg": "#d9fbff",
-      "muted": "#7fa6ad",
-      "card": "#071419",
-      "border": "rgba(0,229,255,.22)",
-      "accent": "#00e5ff",
-      "accent2": "#f4ff52",
-      "accentFg": "#001419",
-      "success": "#3dff9e",
-      "warning": "#ffb547",
-      "danger": "#ff5470"
+      "bg": "#070b0e",
+      "fg": "#d8f3fb",
+      "muted": "#86a6b2",
+      "card": "#0b1318",
+      "border": "#1d3541",
+      "accent": "#22d3ee",
+      "accent2": "#67e8f9",
+      "accentFg": "#03161b",
+      "success": "#4ade80",
+      "warning": "#facc15",
+      "danger": "#fb7185",
+      "elevated": "#0f1a20",
+      "focus": "#fde047"
+    },
+    "palette": {
+      "name": "Signal",
+      "scheme": "dark"
     },
     "typography": {
-      "family": "mono",
-      "baseSize": 15,
+      "family": "technical",
+      "headingFamily": "technical",
+      "baseSize": 14,
       "headingWeight": 700,
-      "letterSpacing": 0.06
+      "letterSpacing": -0.01
     },
     "radius": {
       "card": 2,
@@ -45,24 +52,26 @@
       "scale": "compact"
     },
     "motion": {
-      "entrance": false
+      "entrance": false,
+      "level": "subtle"
     }
   },
   "layout": {
     "header": {
-      "style": "classic",
-      "sticky": false
+      "style": "bar",
+      "sticky": true
     },
     "hero": {
-      "style": "split"
+      "style": "none"
     },
     "products": {
+      "layout": "list",
       "columns": 3,
-      "gap": 12,
-      "cardStyle": "flat"
+      "gap": 8,
+      "cardStyle": "outline"
     },
     "navigation": {
-      "style": "tabs"
+      "style": "sidebar"
     },
     "footer": {
       "style": "columns"
@@ -71,8 +80,8 @@
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
     ],
     "banners": {
@@ -81,14 +90,14 @@
   },
   "components": {
     "button": {
-      "variant": "ghost",
+      "variant": "outline",
       "shape": "square"
     },
     "input": {
       "style": "outline"
     },
     "productCard": {
-      "variant": "compact",
+      "variant": "minimal",
       "showPriceBadge": false
     },
     "badge": {
@@ -99,10 +108,72 @@
     }
   },
   "responsive": {
-    "breakpoint": 900,
+    "breakpoint": 768,
     "mobile": {
       "columns": 1,
-      "headerStyle": "centered"
+      "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "phosphor",
+      "name": "Phosphor",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#050a05",
+        "fg": "#c8f7c1",
+        "muted": "#78ab72",
+        "card": "#081108",
+        "border": "#1b3a1d",
+        "accent": "#3fdc6a",
+        "accent2": "#8dff9f",
+        "accentFg": "#021006",
+        "success": "#7cf29a",
+        "warning": "#ecd468",
+        "danger": "#ff8270",
+        "elevated": "#0c180c",
+        "focus": "#e8ff73"
+      }
+    },
+    {
+      "id": "amber",
+      "name": "Amber Tube",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0d0904",
+        "fg": "#ffe4b3",
+        "muted": "#bd9866",
+        "card": "#140e06",
+        "border": "#3d2c13",
+        "accent": "#ffb000",
+        "accent2": "#ffc94d",
+        "accentFg": "#1a1000",
+        "success": "#a3e635",
+        "warning": "#ffd166",
+        "danger": "#ff7a59",
+        "elevated": "#1b1409",
+        "focus": "#fff3cf"
+      }
+    },
+    {
+      "id": "paper-tape",
+      "name": "Paper Tape",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eef1f3",
+        "fg": "#0b1620",
+        "muted": "#475866",
+        "card": "#f8fafb",
+        "border": "#bccad3",
+        "accent": "#0a5a73",
+        "accent2": "#08566e",
+        "accentFg": "#ffffff",
+        "success": "#157a3b",
+        "warning": "#8a5a05",
+        "danger": "#b42318",
+        "elevated": "#ffffff",
+        "focus": "#c2410c"
+      }
+    }
+  ]
 }

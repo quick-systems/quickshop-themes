@@ -3,49 +3,57 @@
   "meta": {
     "name": "Kingdom",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Warm medieval hall: parchment text, gilded frames and a serif crest.",
+    "version": "2.0.0",
+    "description": "Royal charter on parchment: a shield crest, engraved capitals between double rules, framed plates and a wax seal red.",
     "tags": [
-      "dark",
-      "fantasy",
+      "light",
       "medieval",
-      "gold"
+      "serif",
+      "fantasy"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#17100a",
-      "fg": "#f5e6c8",
-      "muted": "#c4ab82",
-      "card": "#22170e",
-      "border": "rgba(214,170,92,.30)",
-      "accent": "#c8962e",
-      "accent2": "#e9c46a",
-      "accentFg": "#1a1006",
-      "success": "#8fcf6b",
-      "warning": "#f0b44c",
-      "danger": "#ff7b6b"
+      "bg": "#eee3c9",
+      "fg": "#2a1a10",
+      "muted": "#5c442f",
+      "card": "#f6eedb",
+      "border": "#b59a68",
+      "accent": "#7c1d26",
+      "accent2": "#7c1d26",
+      "accentFg": "#fbf3e2",
+      "success": "#2e6a2a",
+      "warning": "#7a5100",
+      "danger": "#9b1c1c",
+      "elevated": "#fbf6e8",
+      "focus": "#1d3a6b"
+    },
+    "palette": {
+      "name": "Parchment",
+      "scheme": "light"
     },
     "typography": {
       "family": "serif",
+      "headingFamily": "editorial",
       "baseSize": 17,
       "headingWeight": 700,
-      "letterSpacing": 0.01
+      "letterSpacing": 0.06
     },
     "radius": {
-      "card": 6,
-      "button": 4,
-      "input": 4
+      "card": 3,
+      "button": 2,
+      "input": 2
     },
     "shadow": {
-      "card": "md",
-      "button": "sm"
+      "card": "none",
+      "button": "none"
     },
     "spacing": {
       "scale": "relaxed"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "subtle"
     }
   },
   "layout": {
@@ -54,9 +62,10 @@
       "sticky": false
     },
     "hero": {
-      "style": "gradient"
+      "style": "minimal"
     },
     "products": {
+      "layout": "grid",
       "columns": 3,
       "gap": 22,
       "cardStyle": "solid"
@@ -71,9 +80,9 @@
       "info",
       "network",
       "motd",
+      "topBuyers",
       "categories",
-      "products",
-      "topBuyers"
+      "products"
     ],
     "banners": {
       "style": "inline"
@@ -92,7 +101,7 @@
       "showPriceBadge": false
     },
     "badge": {
-      "style": "soft"
+      "style": "outline"
     },
     "notice": {
       "variant": "outline"
@@ -101,8 +110,70 @@
   "responsive": {
     "breakpoint": 640,
     "mobile": {
-      "columns": "auto",
+      "columns": 1,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "crimson-hall",
+      "name": "Crimson Hall",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#1a0d10",
+        "fg": "#f4e9d4",
+        "muted": "#c4ab8d",
+        "card": "#24131a",
+        "border": "#6e4c2c",
+        "accent": "#c9a24a",
+        "accent2": "#e7c46c",
+        "accentFg": "#1a0d10",
+        "success": "#86c981",
+        "warning": "#e9b949",
+        "danger": "#ff917f",
+        "elevated": "#2e1820",
+        "focus": "#f6dc92"
+      }
+    },
+    {
+      "id": "azure-court",
+      "name": "Azure Court",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0d1328",
+        "fg": "#eef0f8",
+        "muted": "#a9b2cc",
+        "card": "#141c38",
+        "border": "#46558a",
+        "accent": "#d8b45a",
+        "accent2": "#e8cc84",
+        "accentFg": "#0d1328",
+        "success": "#84d3a2",
+        "warning": "#f0c75e",
+        "danger": "#ff9393",
+        "elevated": "#1a2344",
+        "focus": "#f3e2b0"
+      }
+    },
+    {
+      "id": "forest-keep",
+      "name": "Forest Keep",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0d1712",
+        "fg": "#efe8d2",
+        "muted": "#abb59c",
+        "card": "#13211a",
+        "border": "#566b42",
+        "accent": "#d2ac3c",
+        "accent2": "#e8cc72",
+        "accentFg": "#0d1712",
+        "success": "#8fd18a",
+        "warning": "#e9c46a",
+        "danger": "#ff9584",
+        "elevated": "#182a21",
+        "focus": "#f2e3a5"
+      }
+    }
+  ]
 }

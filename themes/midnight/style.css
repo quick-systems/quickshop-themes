@@ -1,7 +1,57 @@
-/* Midnight, a free quickshop theme. The variables repeat theme.json tokens for older loaders. */
-.qs-store{--qs-bg:#0a0e1a;--qs-fg:#eaf0ff;--qs-muted:#8792ad;--qs-card:#111726;--qs-border:rgba(120,150,255,.14);--qs-accent:#3b5bdb;--qs-accent-2:#748ffc;--qs-accent-fg:#ffffff;--qs-radius:14px}
-
-/* Signature: a deep space wash and a faint star grid behind the hero. */
-.qs-store{background:radial-gradient(1100px 460px at 50% -160px,rgba(59,91,219,.30),transparent 70%),#0a0e1a}
-.qs-store .qs-header::after{content:"";position:absolute;inset:-40px 0 auto;height:360px;background-image:radial-gradient(rgba(148,170,255,.30) 1px,transparent 1.4px);background-size:24px 24px;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent);opacity:.35;pointer-events:none;z-index:0}
-.qs-store .qs-card:hover{box-shadow:0 16px 46px rgba(59,91,219,.28)}
+.qs-store{--qs-bg:#0a0f1c;--qs-fg:#eef1f8;--qs-muted:#97a3bf;--qs-card:#0f1729;--qs-border:#22304d;--qs-accent:#ffb020;--qs-accent-2:#ffc857;--qs-accent-fg:#1a1000;--qs-success:#4ade80;--qs-warning:#fcd34d;--qs-danger:#ff8585;--qs-elevated:#142036;--qs-focus:#9cc0ff}
+.qs-store .qs-btn::after{display:none}
+.qs-store[data-hero="poster"] .qs-header{padding-top:72px;padding-bottom:28px;border-bottom:1px solid var(--qs-border)}
+.qs-store[data-header="classic"] .qs-logo{width:96px;height:96px;border-radius:6px;box-shadow:none;border:2px solid var(--qs-accent);align-self:start;margin-top:10px}
+.qs-store[data-header="classic"] .qs-brand{column-gap:28px}
+.qs-store[data-hero="poster"] .qs-title{font-size:clamp(42px,7.4vw,96px);line-height:.95;text-transform:uppercase;letter-spacing:.005em}
+.qs-store[data-hero="poster"] .qs-title::after{width:100%;max-width:520px;height:4px;border-radius:0;margin-top:18px;background:repeating-linear-gradient(90deg,var(--qs-accent) 0 18px,transparent 18px 26px)}
+.qs-store .qs-sub{font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--qs-accent-2);font-weight:600}
+.qs-store .qs-players,.qs-store .qs-ip{border-radius:4px;background:var(--qs-card);border-color:var(--qs-border)}
+.qs-store .qs-live-dot{border-radius:2px;background:var(--qs-accent)}
+.qs-store .qs-ip-tag{border-radius:3px;text-transform:uppercase;letter-spacing:.08em}
+.qs-store .qs-section-motd{padding-top:24px}
+.qs-store .qs-motd{border-radius:4px;border-left-width:4px;padding-left:24px}
+.qs-store .qs-motd-highlight{border-radius:3px;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.qs-store .qs-motd-title{text-transform:uppercase;font-size:30px;letter-spacing:.01em}
+.qs-store .qs-motd-notice{border-radius:3px;border-left-color:var(--qs-border)}
+.qs-store .qs-motd-link{border-radius:4px;text-transform:uppercase;letter-spacing:.06em;font-size:12px;font-weight:700}
+.qs-store .qs-redeem button{border-radius:4px;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.qs-store[data-nav="tabs"] .qs-tabs{gap:2px;border-bottom:2px solid var(--qs-border);padding-top:20px}
+.qs-store[data-nav="tabs"] .qs-tab{padding:12px 18px;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:700;border-bottom-width:3px;margin-bottom:-2px}
+.qs-store[data-nav="tabs"] .qs-tab.active{color:var(--qs-accent-2);border-bottom-color:var(--qs-accent)}
+.qs-store .qs-grid{gap:0;padding-top:12px}
+.qs-store .qs-card{border-radius:0;border-width:0 0 1px;background:transparent}
+.qs-store .qs-card:nth-child(odd){background:var(--qs-card)}
+.qs-store .qs-card:hover{transform:none;background:var(--qs-elevated)}
+.qs-store[data-products="list"] .qs-card-media{flex:0 0 76px;min-height:0;margin:12px 0 12px 12px;border-radius:4px;background:var(--qs-accent)}
+.qs-store .qs-card-media .qs-ph{color:var(--qs-accent-fg);font-size:18px}
+.qs-store .qs-card-body{padding:14px 16px 14px 20px;row-gap:2px}
+.qs-store .qs-card-name{font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.qs-store .qs-card-price{font-size:15px;font-weight:700;color:var(--qs-accent-2)}
+.qs-store .qs-btn{text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:800;padding:11px 14px}
+.qs-store .qs-btn:hover{filter:brightness(1.08)}
+.qs-store .qs-qty{border-radius:4px}
+.qs-store .qs-top{margin-top:32px}
+.qs-store .qs-top h2{text-transform:uppercase;letter-spacing:.06em;font-size:26px;font-weight:600}
+.qs-store .qs-top-card{border-radius:4px;padding:12px 14px}
+.qs-store .qs-top-card:hover{transform:none;box-shadow:none;border-color:var(--qs-accent)}
+.qs-store .qs-head img{border-radius:3px}
+.qs-store .qs-rank{border-radius:3px}
+.qs-store .qs-modal{border-radius:6px;border-top-width:4px}
+.qs-store .qs-modal h3,.qs-store .qs-drawer h3{text-transform:uppercase;letter-spacing:.06em}
+.qs-store .qs-fab{border-radius:4px;text-transform:uppercase;letter-spacing:.1em;font-size:13px;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.qs-store .qs-fab-badge{border-radius:3px}
+@media (max-width:640px){
+.qs-store[data-hero="poster"] .qs-header{padding-top:40px}
+.qs-store[data-header="classic"] .qs-logo{width:56px;height:56px;margin-top:4px}
+.qs-store[data-header="classic"] .qs-brand{column-gap:16px}
+.qs-store[data-products="list"] .qs-card-media{flex-basis:44px;margin:12px 0 12px 10px}
+.qs-store .qs-card-body{padding-left:14px}
+}
+@media (min-width:561px){
+.qs-store[data-products="list"] .qs-buy{min-width:150px}
+}
+@media (prefers-reduced-motion:reduce){
+.qs-store .qs-card,.qs-store .qs-mode-card,.qs-store .qs-top-card,.qs-store .qs-btn,.qs-store .qs-card-media img{transition:none}
+.qs-store .qs-card:hover,.qs-store .qs-mode-card:hover,.qs-store .qs-top-card:hover,.qs-store .qs-card:hover .qs-card-media img,.qs-store .qs-btn:active{transform:none}
+}

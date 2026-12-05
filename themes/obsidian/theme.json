@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Obsidian",
+    "author": "xKotelek",
+    "version": "2.0.0",
+    "description": "Black and gold maison: a slim wordmark bar, a spotlit featured piece, hairline frames and quiet spaced capitals.",
+    "tags": [
+      "dark",
+      "gold",
+      "luxury",
+      "premium"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0a0908",
+      "fg": "#f3ede1",
+      "muted": "#a69d8d",
+      "card": "#110f0d",
+      "border": "#2f2920",
+      "accent": "#c9a54c",
+      "accent2": "#dcc07a",
+      "accentFg": "#0a0908",
+      "success": "#8fcf8a",
+      "warning": "#e6c15a",
+      "danger": "#f0897c",
+      "elevated": "#181512",
+      "focus": "#f0dfae"
+    },
+    "palette": {
+      "name": "Obsidian",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "editorial",
+      "baseSize": 15,
+      "headingWeight": 400,
+      "letterSpacing": 0.02
+    },
+    "radius": {
+      "card": 0,
+      "button": 0,
+      "input": 0
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "relaxed"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "bar",
+      "sticky": true
+    },
+    "hero": {
+      "style": "minimal"
+    },
+    "products": {
+      "layout": "feature",
+      "columns": 2,
+      "gap": 24,
+      "cardStyle": "flat"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "outline",
+      "shape": "square"
+    },
+    "input": {
+      "style": "underline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f6f2ea",
+        "fg": "#15120e",
+        "muted": "#5d5548",
+        "card": "#fcfaf6",
+        "border": "#ddd2bf",
+        "accent": "#15120e",
+        "accent2": "#73561a",
+        "accentFg": "#f0deb0",
+        "success": "#2f6b2a",
+        "warning": "#7a5200",
+        "danger": "#9b1c1c",
+        "elevated": "#ffffff",
+        "focus": "#73561a"
+      }
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0f0b0b",
+        "fg": "#f7ece8",
+        "muted": "#b5a39e",
+        "card": "#171111",
+        "border": "#3a2b2a",
+        "accent": "#d9a196",
+        "accent2": "#e9c0b5",
+        "accentFg": "#1a0f0d",
+        "success": "#8fcf9a",
+        "warning": "#e6c15a",
+        "danger": "#f28c80",
+        "elevated": "#1e1616",
+        "focus": "#f5d6cd"
+      }
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0b0c0e",
+        "fg": "#eef0f3",
+        "muted": "#9fa5af",
+        "card": "#121418",
+        "border": "#2b2f36",
+        "accent": "#c9ced6",
+        "accent2": "#e0e4ea",
+        "accentFg": "#0b0c0e",
+        "success": "#86d19a",
+        "warning": "#e8c66a",
+        "danger": "#f39088",
+        "elevated": "#191c21",
+        "focus": "#9cc3ff"
+      }
+    },
+    {
+      "id": "jade",
+      "name": "Onyx and Jade",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#08100e",
+        "fg": "#ecf2ee",
+        "muted": "#9aaca4",
+        "card": "#0e1815",
+        "border": "#22352f",
+        "accent": "#7fc8a9",
+        "accent2": "#a8dcc4",
+        "accentFg": "#06120d",
+        "success": "#8fd6a8",
+        "warning": "#e8c66a",
+        "danger": "#f39088",
+        "elevated": "#131f1b",
+        "focus": "#f0dfae"
+      }
+    }
+  ]
+}
