@@ -38,15 +38,30 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
 
       - name: Pick themes
         id: pick
         env:
           INPUT_THEME: ${{ github.event.inputs.theme || github.event.client_payload.slug || '' }}
           INPUT_FORCE: ${{ github.event.inputs.force || github.event.client_payload.force || 'false' }}
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
         run: |
           echo "renderer/" >> .git/info/exclude
           only=""
+          run="true"
+          if [ "$EVENT" = "push" ]; then
+            if ! printf '%s' "$BEFORE" | grep -Eq '^[0-9a-f]{40}$' || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              echo "::error::push without a previous commit"; exit 1
+            fi
+            only=$(git diff --name-only "$BEFORE" "$AFTER" -- themes \
+              | grep -v '^themes/[^/]*/previews/' \
+              | sed -nE 's#^themes/([a-z0-9][a-z0-9_-]{0,63})/.*#\1#p' | sort -u \
+              | while read -r slug; do [ -f "themes/$slug/theme.json" ] && echo "$slug"; done | paste -sd, -)
+            if [ -z "$only" ]; then run="false"; echo "No theme sources changed."; fi
+          fi
           if [ -n "$INPUT_THEME" ]; then
             if ! printf '%s' "$INPUT_THEME" | grep -Eq '^[a-z0-9][a-z0-9_-]{0,63}$'; then
               echo "::error::invalid theme slug"; exit 1
@@ -59,9 +74,11 @@ jobs:
           force=""
           if [ "$INPUT_FORCE" = "true" ]; then force="--force"; fi
           echo "only=$only" >> "$GITHUB_OUTPUT"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
           echo "force=$force" >> "$GITHUB_OUTPUT"
 
       - name: Check out the quickshop renderer
+        if: steps.pick.outputs.run == 'true'
         uses: actions/checkout@v4
         with:
           repository: quick-systems/quickshop
@@ -69,12 +86,14 @@ jobs:
           persist-credentials: false
 
       - uses: actions/setup-node@v4
+        if: steps.pick.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: renderer/package-lock.json
 
       - name: Install the renderer
+        if: steps.pick.outputs.run == 'true'
         working-directory: renderer
         run: |
           npm ci --no-audit --no-fund
@@ -83,6 +102,7 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Start the renderer
+        if: steps.pick.outputs.run == 'true'
         working-directory: renderer
         run: |
           env -i PATH="$PATH" HOME="$HOME" NODE_ENV=development NEXT_TELEMETRY_DISABLED=1 \
@@ -98,11 +118,14 @@ jobs:
           exit 1
 
       - name: Render previews
+        env:
+          ONLY: ${{ steps.pick.outputs.only }}
         id: render
+        if: steps.pick.outputs.run == 'true'
         continue-on-error: true
         run: |
           only=""
-          if [ -n "${{ steps.pick.outputs.only }}" ]; then only="--only ${{ steps.pick.outputs.only }}"; fi
+          if [ -n "$ONLY" ]; then only="--only $ONLY"; fi
           node renderer/scripts/theme-previews.mjs --base http://localhost:3000 --themes themes --pipeline $only ${{ steps.pick.outputs.force }} \
             --renderer "quickshop@$(git -C renderer rev-parse --short HEAD)" \
             --report "$RUNNER_TEMP/previews-report.json" \
@@ -110,7 +133,7 @@ jobs:
 
       - name: Validate themes and previews
         id: validate
-        if: steps.render.outcome != 'skipped'
+        if: steps.pick.outputs.run == 'true' && steps.render.outcome != 'skipped'
         run: node .github/scripts/validate-themes.mjs
 
       - name: Push generated previews to a branch
@@ -138,7 +161,7 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Report to quickshop
-        if: always() && steps.pick.outcome == 'success'
+        if: always() && steps.pick.outcome == 'success' && steps.pick.outputs.run == 'true'
         env:
           SYNC_URL: ${{ secrets.QUICKSHOP_SYNC_URL }}
           SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
