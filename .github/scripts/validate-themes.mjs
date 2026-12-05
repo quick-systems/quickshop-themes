@@ -1,5 +1,5 @@
 import { readdir, readFile, stat } from "node:fs/promises";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 
 import { checkCustomCss, legacyThemeCss } from "./vendor/theme-css.mjs";
 import { formatThemeErrors, validateTheme } from "./vendor/theme-schema.mjs";
@@ -154,7 +154,7 @@ async function checkPreviews(dir, slug, paletteIds = []) {
   if (pngInfo) await checkPng(png, pngInfo);
   const list = await readdir(previewsDir).catch(() => null);
   if (list === null) {
-    if (!svgInfo && !pngInfo) fail(dir, "a theme needs preview.svg, preview.png or a previews folder");
+    if (!svgInfo && !pngInfo) notes.push(`${basename(dir)}: no previews yet; the preview workflow renders them after the merge and the store lists the theme once they are ready`);
     return;
   }
   const images = list.filter((name) => !name.startsWith(".") && name !== PALETTE_FOLDER && name !== COVER_FILE && name !== MANIFEST_FILE);
@@ -208,7 +208,7 @@ async function checkPreviewManifest(dir, slug, list) {
   if (check.status === "invalid" || (manifest && check.status === "incomplete")) {
     for (const problem of check.problems) fail(join(dir, "previews", problem.file ?? MANIFEST_FILE), problem.message);
   } else if (check.status !== "ready") {
-    notes.push(`${slug}: previews are ${check.status}; the preview workflow regenerates them after the merge`);
+    notes.push(`${slug}: previews are ${check.status}; the preview workflow renders them when the theme changes or when it is run by hand`);
   }
   return check.status;
 }
