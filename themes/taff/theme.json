@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "taff",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "",
+    "tags": [],
+    "submissionId": "eb971bac55e9b90c2a3d3cbe"
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0b0b0f",
+      "fg": "#fff",
+      "muted": "#9a9aa6",
+      "card": "#15151b",
+      "border": "rgba(255,255,255,.08)",
+      "accent": "#611aa8",
+      "accent2": "#a855f7",
+      "accentFg": "#fff",
+      "success": "#22c55e",
+      "warning": "#f59e0b",
+      "danger": "#f87171"
+    },
+    "typography": {
+      "family": "grotesk",
+      "baseSize": 16,
+      "headingWeight": 900,
+      "letterSpacing": -0.03,
+      "headingFamily": "humanist"
+    },
+    "radius": {
+      "card": 16,
+      "button": 12,
+      "input": 12
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "sm"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true
+    },
+    "palette": {
+      "scheme": "dark"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "bar",
+      "sticky": false
+    },
+    "hero": {
+      "style": "poster"
+    },
+    "products": {
+      "columns": 4,
+      "gap": 18,
+      "cardStyle": "outline",
+      "layout": "feature"
+    },
+    "navigation": {
+      "style": "sidebar"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "ghost",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "underline"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": "auto",
+      "headerStyle": "inherit"
+    }
+  }
+}
