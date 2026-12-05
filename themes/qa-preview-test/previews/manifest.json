@@ -1,0 +1,107 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "qa-preview-test",
+  "slug": "qa-preview-test",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-05T23:25:48.637Z",
+  "renderer": "quickshop@5ccd401",
+  "sourceHash": "9fb990dd05efc8c9e4c0e487227ae09edb1f8be03046e2644e49a48a2dc8a0bd",
+  "palettes": [
+    "default",
+    "sepia",
+    "night-edition"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 60388,
+      "sha256": "2ad44bcdec6f54177a6df7b373c3c2d00f19f5f59cc442e4ba5c3a1317a7536d"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 66048,
+      "sha256": "b1813acd68d689bd1409bfa8b0a6ff9935062e651a95fbd9c4a92cb86b43ad52"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 42481,
+      "sha256": "fb57136c9bf6555185e1db3647a97ddbb7022ab947357650d197a7206945e0a8"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 42878,
+      "sha256": "4f33368f7429243f06a641a2f6400671fece96aed8f2a1a6155d2ae71cdadce4"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 98362,
+      "sha256": "ea1a6e1739ca69449e47beef382d976c392c8ca7d252b163d2e0c986ad6c6096"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 95219,
+      "sha256": "a3fdcc80b6ae621f4c3ff24ddfc4ac4bab8127b0b4dd4c8c5968676e2ae45919"
+    },
+    {
+      "file": "palettes/sepia.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "sepia",
+      "width": 1440,
+      "height": 900,
+      "bytes": 67670,
+      "sha256": "9f2b34cf030d9d86f7be4a07a0cd5eda7a9a037e01d4feeba590cf3fa571c4ef"
+    },
+    {
+      "file": "palettes/night-edition.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "night-edition",
+      "width": 1440,
+      "height": 900,
+      "bytes": 67368,
+      "sha256": "e115accdb9582f758d8a096b882f514caa2b03495aaa2a92a0651fe9e5cf6f9d"
+    }
+  ]
+}
