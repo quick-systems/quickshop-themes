@@ -1,15 +1,42 @@
-name: Sync themes to quickshop
+name: Validate and sync themes
 
-# Pushes to main refresh the themes in the quickshop database.
 on:
+  pull_request:
+    paths: ["themes/**", ".github/scripts/**", ".github/workflows/sync.yml"]
   push:
     branches: [main]
-    paths: ["themes/**"]
+    paths: ["themes/**", ".github/scripts/**", ".github/workflows/sync.yml"]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: themes-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  sync:
+  validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate themes
+        run: node .github/scripts/validate-themes.mjs
+
+  sync:
+    needs: validate
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: themes-sync
+      cancel-in-progress: false
     steps:
       - name: Trigger quickshop theme sync
         env:
@@ -17,12 +44,28 @@ jobs:
           SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
         run: |
           if [ -z "$SYNC_URL" ] || [ -z "$SYNC_SECRET" ]; then
-            echo "::error::Missing secrets. In this repo set QUICKSHOP_SYNC_URL and THEME_SYNC_SECRET under Settings -> Secrets and variables -> Actions."
+            echo "::error::Missing secrets. Set QUICKSHOP_SYNC_URL and THEME_SYNC_SECRET under Settings, Secrets and variables, Actions."
             echo "QUICKSHOP_SYNC_URL example: https://quickshop.kotelek.dev/api/themes/sync"
-            echo "THEME_SYNC_SECRET must match the same env var on quickshop (Vercel)."
+            echo "THEME_SYNC_SECRET must match the same env var on quickshop."
             exit 1
           fi
-          echo "Triggering theme sync at ${SYNC_URL} ..."
-          curl -fsS --get "$SYNC_URL" --data-urlencode "key=${SYNC_SECRET}"
-          echo ""
-          echo "Sync triggered."
+          case "$SYNC_URL" in
+            https://*) ;;
+            *) echo "::error::QUICKSHOP_SYNC_URL must start with https://"; exit 1 ;;
+          esac
+          status=$(curl -sS -o response.json -w "%{http_code}" \
+            --retry 3 --retry-delay 10 --retry-all-errors --max-time 120 \
+            -X POST "$SYNC_URL" \
+            -H "Authorization: Bearer ${SYNC_SECRET}" \
+            -H "Content-Type: application/json" \
+            --data "{}") || status="000"
+          echo "HTTP ${status}"
+          if [ -f response.json ]; then
+            head -c 2000 response.json
+            echo ""
+          fi
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then
+            echo "::error::Theme sync failed with HTTP ${status}"
+            exit 1
+          fi
+          echo "Sync finished."

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Blocky",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Pixel survival look: grass topped dirt blocks, hard shadows and square buttons.",
+    "tags": [
+      "dark",
+      "pixel",
+      "retro",
+      "minecraft"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#1b1610",
+      "fg": "#fbf3df",
+      "muted": "#cbb994",
+      "card": "#2a2118",
+      "border": "#4a3a28",
+      "accent": "#5fa83a",
+      "accent2": "#9be15d",
+      "accentFg": "#0c1a05",
+      "success": "#7bd23f",
+      "warning": "#f2c14e",
+      "danger": "#ff6b5b"
+    },
+    "typography": {
+      "family": "mono",
+      "baseSize": 15,
+      "headingWeight": 800,
+      "letterSpacing": 0.02
+    },
+    "radius": {
+      "card": 0,
+      "button": 0,
+      "input": 0
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "compact"
+    },
+    "motion": {
+      "entrance": false
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "banner"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 14,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "sidebar"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "square"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": true
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "solid"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 2,
+      "headerStyle": "centered"
+    }
+  }
+}

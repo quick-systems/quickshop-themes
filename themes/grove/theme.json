@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Grove",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Fresh forest green on warm cream with rounded cards and a leafy banner hero.",
+    "tags": [
+      "light",
+      "nature",
+      "green",
+      "soft"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#f5f1e6",
+      "fg": "#1e2b1d",
+      "muted": "#566352",
+      "card": "#fffdf7",
+      "border": "rgba(30,43,29,.12)",
+      "accent": "#2f6b3a",
+      "accent2": "#a14d22",
+      "accentFg": "#ffffff",
+      "success": "#2f6b3a",
+      "warning": "#9a5b00",
+      "danger": "#b42318"
+    },
+    "typography": {
+      "family": "humanist",
+      "baseSize": 16,
+      "headingWeight": 700,
+      "letterSpacing": -0.01
+    },
+    "radius": {
+      "card": 24,
+      "button": 14,
+      "input": 14
+    },
+    "shadow": {
+      "card": "md",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "relaxed"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "banner"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 22,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "soft"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  }
+}

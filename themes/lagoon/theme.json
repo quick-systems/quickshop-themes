@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Lagoon",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Deep ocean blues with glassy cards, a wave lit hero and big two column tiles.",
+    "tags": [
+      "dark",
+      "ocean",
+      "blue",
+      "glass"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#03162a",
+      "fg": "#e8f7ff",
+      "muted": "#8fb4c9",
+      "card": "#082640",
+      "border": "rgba(103,232,249,.18)",
+      "accent": "#22d3ee",
+      "accent2": "#67e8f9",
+      "accentFg": "#032031",
+      "success": "#34d399",
+      "warning": "#fbbf24",
+      "danger": "#fb7185"
+    },
+    "typography": {
+      "family": "rounded",
+      "baseSize": 16,
+      "headingWeight": 800,
+      "letterSpacing": -0.02
+    },
+    "radius": {
+      "card": 22,
+      "button": 16,
+      "input": 16
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "glow"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "minimal",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "columns": 2,
+      "gap": 24,
+      "cardStyle": "glass"
+    },
+    "navigation": {
+      "style": "sidebar"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": true
+    },
+    "badge": {
+      "style": "soft"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "centered"
+    }
+  }
+}

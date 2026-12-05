@@ -1,8 +1,8 @@
-/* Sakura - a free quickshop theme. */
+/* Sakura, a free quickshop theme. The variables repeat theme.json tokens for older loaders. */
 .qs-store{--qs-bg:#120a0e;--qs-fg:#ffeef4;--qs-muted:#b58a99;--qs-card:#1c1016;--qs-border:rgba(244,114,182,.16);--qs-accent:#db2777;--qs-accent-2:#f472b6;--qs-accent-fg:#ffffff;--qs-radius:20px}
 
 /* Signature: a soft rose dawn at the top and a petal underline beneath the title. */
 .qs-store{background:linear-gradient(180deg,rgba(219,39,119,.12),transparent 340px),#120a0e}
-.qs-header{position:relative}
-.qs-header::after{content:"";position:absolute;left:50%;bottom:6px;width:72px;height:3px;transform:translateX(-50%);border-radius:3px;background:linear-gradient(90deg,transparent,#f472b6,transparent)}
-.qs-title{background:linear-gradient(180deg,#ffeef4,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qs-store .qs-header{position:relative}
+.qs-store .qs-header::after{content:"";position:absolute;left:50%;bottom:6px;width:72px;height:3px;transform:translateX(-50%);border-radius:3px;background:linear-gradient(90deg,transparent,#f472b6,transparent)}
+.qs-store .qs-title{background:linear-gradient(180deg,#ffeef4,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}

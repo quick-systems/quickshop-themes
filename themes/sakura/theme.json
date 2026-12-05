@@ -1,13 +1,89 @@
 {
-  "name": "Sakura",
-  "author": "xKotelek",
-  "version": "1.1.0",
-  "description": "Soft near-black with a warm rose dawn and petal accents.",
-  "config": {
-    "hero": "minimal",
-    "columns": 3,
-    "cardStyle": "solid",
-    "glow": false,
-    "animate": true
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Sakura",
+    "author": "xKotelek",
+    "version": "2.1.0",
+    "description": "Soft near-black with a warm rose dawn and petal accents.",
+    "tags": [
+      "dark",
+      "pink",
+      "soft"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#120a0e",
+      "fg": "#ffeef4",
+      "muted": "#b58a99",
+      "card": "#1c1016",
+      "border": "rgba(244,114,182,.16)",
+      "accent": "#db2777",
+      "accent2": "#f472b6",
+      "accentFg": "#ffffff"
+    },
+    "radius": {
+      "card": 20,
+      "button": 12,
+      "input": 12
+    },
+    "shadow": {
+      "card": "md",
+      "button": "none"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "minimal"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 18,
+      "cardStyle": "flat"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ]
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "input": {
+      "style": "underline"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": "auto",
+      "headerStyle": "inherit"
+    }
   }
 }

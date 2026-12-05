@@ -1,0 +1,30 @@
+.qs-store{--qs-bg:#ffffff;--qs-fg:#0a0a0a;--qs-muted:#595959;--qs-card:#ffffff;--qs-border:#d9d9d9;--qs-accent:#0a0a0a;--qs-accent-2:#0a0a0a;--qs-accent-fg:#ffffff;--qs-radius:0px}
+
+.qs-store .qs-header{text-align:left;border-bottom:1px solid #0a0a0a;padding-bottom:28px}
+.qs-store .qs-net{justify-content:flex-start}
+.qs-store .qs-logo{border-radius:0;box-shadow:none;filter:grayscale(1)}
+.qs-store .qs-title{font-size:clamp(34px,6vw,56px)}
+.qs-store .qs-players,.qs-store .qs-ip,.qs-store .qs-ip-tag,.qs-store .qs-redeem button,.qs-store .qs-back,.qs-store .qs-qty,.qs-store .qs-motd-link,.qs-store .qs-motd-highlight,.qs-store .qs-top-card,.qs-store .qs-tab{border-radius:0}
+.qs-store .qs-players,.qs-store .qs-ip{background:#ffffff}
+.qs-store .qs-live-dot{background:#0a0a0a;box-shadow:none}
+.qs-store .qs-card{padding-top:8px}
+.qs-store .qs-card:hover{transform:none;border-color:#0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
+.qs-store .qs-card-name{font-weight:600;font-size:16px}
+.qs-store .qs-card-price{color:#0a0a0a;font-weight:500;font-size:15px}
+.qs-store .qs-btn{font-weight:600;letter-spacing:.02em}
+.qs-store .qs-btn::after{display:none}
+.qs-store .qs-btn-ghost{border-radius:0;border-color:#0a0a0a}
+.qs-store .qs-tab{font-weight:600}
+.qs-store .qs-motd{border-radius:0;border-color:#0a0a0a;background:#ffffff}
+.qs-store .qs-motd-title{font-weight:600}
+.qs-store .qs-motd-notice{border-radius:0;border-left-color:#0a0a0a;background:#f4f4f4}
+.qs-store .qs-top-card:hover{transform:none;border-color:#0a0a0a;box-shadow:4px 4px 0 #0a0a0a}
+.qs-store .qs-head img{border-radius:0;filter:grayscale(1)}
+.qs-store .qs-rank,.qs-store .qs-rank-1 .qs-rank,.qs-store .qs-rank-2 .qs-rank,.qs-store .qs-rank-3 .qs-rank{background:#0a0a0a;color:#ffffff;border-radius:0}
+.qs-store .qs-overlay{background:rgba(255,255,255,.78)}
+.qs-store .qs-drawer-wrap{background:rgba(255,255,255,.72)}
+.qs-store .qs-modal{border-radius:0;border-color:#0a0a0a;box-shadow:10px 10px 0 #0a0a0a}
+.qs-store .qs-drawer{border-left-color:#0a0a0a}
+.qs-store .qs-banner{border-radius:0;border-color:#0a0a0a;background:#ffffff}
+.qs-store .qs-fab{border-radius:0;box-shadow:none}
+.qs-store .qs-fab-badge{border-radius:0}

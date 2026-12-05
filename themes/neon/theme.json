@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Neon Arcade",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Dark arcade floor with hot pink and cyan neon, outlined cards and price tags.",
+    "tags": [
+      "dark",
+      "neon",
+      "gaming"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#07060d",
+      "fg": "#f7f3ff",
+      "muted": "#a7a0c8",
+      "card": "#110e1d",
+      "border": "rgba(255,61,206,.28)",
+      "accent": "#ff3dce",
+      "accent2": "#2ee6ff",
+      "accentFg": "#16001a",
+      "success": "#3dffa2",
+      "warning": "#ffd23d",
+      "danger": "#ff5c7a"
+    },
+    "typography": {
+      "family": "geometric",
+      "baseSize": 16,
+      "headingWeight": 900,
+      "letterSpacing": 0.02
+    },
+    "radius": {
+      "card": 10,
+      "button": 40,
+      "input": 10
+    },
+    "shadow": {
+      "card": "none",
+      "button": "glow"
+    },
+    "spacing": {
+      "scale": "compact"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "columns": 4,
+      "gap": 16,
+      "cardStyle": "outline"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "minimal"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "outline",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": true
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "solid"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": 2,
+      "headerStyle": "inherit"
+    }
+  }
+}

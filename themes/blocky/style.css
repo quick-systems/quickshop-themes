@@ -1,0 +1,34 @@
+.qs-store{--qs-bg:#1b1610;--qs-fg:#fbf3df;--qs-muted:#cbb994;--qs-card:#2a2118;--qs-border:#4a3a28;--qs-accent:#5fa83a;--qs-accent-2:#9be15d;--qs-accent-fg:#0c1a05;--qs-radius:0px}
+
+.qs-store{background-color:#1b1610;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 2px,transparent 2px 48px),repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 2px,transparent 2px 48px)}
+.qs-store[data-hero="banner"] .qs-header{border:3px solid #000;border-radius:0;background-color:#6b4a2b;background-image:linear-gradient(180deg,#72c043 0,#72c043 16px,#4f9a2d 16px,#4f9a2d 24px,transparent 24px),repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 8px,transparent 8px 24px),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 8px,transparent 8px 16px);box-shadow:inset 0 -6px 0 rgba(0,0,0,.3),6px 6px 0 #000}
+.qs-store[data-hero="banner"] .qs-header{margin-bottom:22px}
+.qs-store[data-hero="banner"] .qs-title{color:#fbf3df;text-transform:uppercase;text-shadow:4px 4px 0 #000}
+.qs-store[data-hero="banner"] .qs-sub{color:#f3e2bd;text-shadow:2px 2px 0 #000}
+.qs-store .qs-logo{border:3px solid #000;border-radius:0;box-shadow:4px 4px 0 #000;image-rendering:pixelated}
+.qs-store .qs-players,.qs-store .qs-ip,.qs-store .qs-ip-tag,.qs-store .qs-redeem button,.qs-store .qs-back,.qs-store .qs-qty,.qs-store .qs-tab,.qs-store .qs-motd-link,.qs-store .qs-motd-highlight,.qs-store .qs-mode-icon{border-radius:0}
+.qs-store .qs-players,.qs-store .qs-ip{border:2px solid #000;background:#2a2118;box-shadow:3px 3px 0 #000}
+.qs-store .qs-card{border:3px solid #000;box-shadow:inset -4px -4px 0 rgba(0,0,0,.35),inset 4px 4px 0 rgba(255,255,255,.06),5px 5px 0 #000}
+.qs-store .qs-card:hover{transform:translate(-2px,-2px);border-color:#000;box-shadow:inset -4px -4px 0 rgba(0,0,0,.35),inset 4px 4px 0 rgba(255,255,255,.06),8px 8px 0 #000}
+.qs-store .qs-card-media{border-bottom:3px solid #000;background-color:#6b4a2b;background-image:linear-gradient(180deg,#72c043 0,#72c043 14px,#4f9a2d 14px,#4f9a2d 22px,transparent 22px),repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 10px,transparent 10px 30px),repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 10px,transparent 10px 20px)}
+.qs-store .qs-card-media .qs-ph{color:#fbf3df;text-shadow:3px 3px 0 #000}
+.qs-store .qs-price-badge{border-radius:0;border:2px solid #000;box-shadow:3px 3px 0 #000}
+.qs-store .qs-card-name,.qs-store .qs-mode-name,.qs-store .qs-top h2,.qs-store .qs-modal h3,.qs-store .qs-drawer h3{text-transform:uppercase}
+.qs-store .qs-btn{border:3px solid #000;text-transform:uppercase;letter-spacing:.04em;box-shadow:inset -3px -3px 0 rgba(0,0,0,.3),inset 3px 3px 0 rgba(255,255,255,.28),3px 3px 0 #000}
+.qs-store .qs-btn::after{display:none}
+.qs-store .qs-btn:active{transform:translate(2px,2px)}
+.qs-store .qs-btn-ghost{border:3px solid #000;border-radius:0;background:#3a2e21}
+.qs-store .qs-tab{border:2px solid #000;background:#2a2118;color:#e6d6b0}
+.qs-store[data-nav="sidebar"] .qs-tab{border-radius:0}
+.qs-store .qs-tab.active{background:#5fa83a;color:#0c1a05;border-color:#000;box-shadow:inset -3px -3px 0 rgba(0,0,0,.3),inset 3px 3px 0 rgba(255,255,255,.28)}
+.qs-store .qs-motd{border:3px solid #000;border-radius:0;box-shadow:5px 5px 0 #000}
+.qs-store .qs-motd-notice{border-radius:0;border-left:4px solid #9be15d}
+.qs-store .qs-motd-link{border:2px solid #000;background:#3a2e21}
+.qs-store .qs-top-card{border:3px solid #000;border-radius:0;box-shadow:4px 4px 0 #000}
+.qs-store .qs-head img{border-radius:0;border:2px solid #000;image-rendering:pixelated}
+.qs-store .qs-rank{border-radius:0}
+.qs-store .qs-input{border:3px solid #000;background:#15110c}
+.qs-store .qs-modal{border:3px solid #000;border-radius:0;box-shadow:8px 8px 0 #000}
+.qs-store .qs-drawer{border-left:3px solid #000}
+.qs-store .qs-fab{border:3px solid #000;border-radius:0;box-shadow:5px 5px 0 #000}
+.qs-store .qs-fab-badge{border-radius:0}

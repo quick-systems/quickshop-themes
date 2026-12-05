@@ -1,13 +1,86 @@
 {
-  "name": "Aurora",
-  "author": "xKotelek",
-  "version": "1.1.0",
-  "description": "Teal aurora ribbons over dark slate with glass cards.",
-  "config": {
-    "hero": "gradient",
-    "columns": 4,
-    "cardStyle": "glass",
-    "glow": true,
-    "animate": true
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Aurora",
+    "author": "xKotelek",
+    "version": "2.1.0",
+    "description": "Teal aurora ribbons over dark slate with glass cards.",
+    "tags": [
+      "dark",
+      "teal",
+      "glass"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#070f0d",
+      "fg": "#e8fff8",
+      "muted": "#7fa79b",
+      "card": "#0e1a17",
+      "border": "rgba(45,212,191,.16)",
+      "accent": "#0d9488",
+      "accent2": "#2dd4bf",
+      "accentFg": "#04110d"
+    },
+    "radius": {
+      "card": 18,
+      "button": 12,
+      "input": 12
+    },
+    "shadow": {
+      "card": "none",
+      "button": "glow"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "columns": 4,
+      "gap": 18,
+      "cardStyle": "glass"
+    },
+    "navigation": {
+      "style": "cards"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ]
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": "auto",
+      "headerStyle": "inherit"
+    }
   }
 }

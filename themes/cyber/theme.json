@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Cyberline",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Sci fi terminal with cyan scanlines, a radar split hero and sharp corners.",
+    "tags": [
+      "dark",
+      "sci-fi",
+      "cyber",
+      "cyan"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#03090d",
+      "fg": "#d9fbff",
+      "muted": "#7fa6ad",
+      "card": "#071419",
+      "border": "rgba(0,229,255,.22)",
+      "accent": "#00e5ff",
+      "accent2": "#f4ff52",
+      "accentFg": "#001419",
+      "success": "#3dff9e",
+      "warning": "#ffb547",
+      "danger": "#ff5470"
+    },
+    "typography": {
+      "family": "mono",
+      "baseSize": 15,
+      "headingWeight": 700,
+      "letterSpacing": 0.06
+    },
+    "radius": {
+      "card": 2,
+      "button": 2,
+      "input": 2
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "compact"
+    },
+    "motion": {
+      "entrance": false
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "split"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 12,
+      "cardStyle": "flat"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "ghost",
+      "shape": "square"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "centered"
+    }
+  }
+}

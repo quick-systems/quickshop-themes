@@ -1,13 +1,86 @@
 {
-  "name": "Midnight",
-  "author": "xKotelek",
-  "version": "1.1.0",
-  "description": "Deep indigo night with a starfield hero and soft blue glow.",
-  "config": {
-    "hero": "gradient",
-    "columns": 3,
-    "cardStyle": "solid",
-    "glow": true,
-    "animate": true
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Midnight",
+    "author": "xKotelek",
+    "version": "2.1.0",
+    "description": "Deep indigo night with a starfield hero and soft blue glow.",
+    "tags": [
+      "dark",
+      "blue",
+      "stars"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0a0e1a",
+      "fg": "#eaf0ff",
+      "muted": "#8792ad",
+      "card": "#111726",
+      "border": "rgba(120,150,255,.14)",
+      "accent": "#3b5bdb",
+      "accent2": "#748ffc",
+      "accentFg": "#ffffff"
+    },
+    "radius": {
+      "card": 14,
+      "button": 12,
+      "input": 12
+    },
+    "shadow": {
+      "card": "none",
+      "button": "glow"
+    },
+    "motion": {
+      "entrance": true
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 18,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ]
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "rounded"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "input": {
+      "style": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": "auto",
+      "headerStyle": "inherit"
+    }
   }
 }

@@ -1,0 +1,21 @@
+.qs-store{--qs-bg:#07060d;--qs-fg:#f7f3ff;--qs-muted:#a7a0c8;--qs-card:#110e1d;--qs-border:rgba(255,61,206,.28);--qs-accent:#ff3dce;--qs-accent-2:#2ee6ff;--qs-accent-fg:#16001a;--qs-radius:10px}
+
+.qs-store{background:radial-gradient(900px 420px at 12% -140px,rgba(255,61,206,.24),transparent 65%),radial-gradient(900px 420px at 88% -140px,rgba(46,230,255,.18),transparent 65%),repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px),#07060d}
+.qs-store[data-hero="gradient"] .qs-title{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff5fd;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 0 10px rgba(255,61,206,.9),0 0 34px rgba(255,61,206,.55)}
+.qs-store .qs-sub{text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+.qs-store .qs-logo{border-color:#ff3dce;box-shadow:0 0 0 2px rgba(255,61,206,.5),0 0 34px rgba(255,61,206,.55)}
+.qs-store .qs-ip{border-color:rgba(46,230,255,.45)}
+.qs-store .qs-card{border-color:rgba(255,61,206,.38)}
+.qs-store .qs-card:hover{border-color:#2ee6ff;box-shadow:0 0 0 1px #2ee6ff,0 0 28px rgba(46,230,255,.45)}
+.qs-store .qs-card-media{background:radial-gradient(70% 90% at 50% 110%,rgba(255,61,206,.35),transparent 70%),repeating-linear-gradient(90deg,rgba(46,230,255,.10) 0 1px,transparent 1px 22px),#0c0a16}
+.qs-store .qs-card-media .qs-ph{color:#2ee6ff;text-shadow:0 0 14px rgba(46,230,255,.8)}
+.qs-store .qs-card-name,.qs-store .qs-top h2,.qs-store .qs-modal h3,.qs-store .qs-drawer h3{text-transform:uppercase;letter-spacing:.05em}
+.qs-store .qs-price-badge{box-shadow:0 0 14px rgba(46,230,255,.45)}
+.qs-store[data-button="outline"] .qs-btn{text-transform:uppercase;letter-spacing:.08em;box-shadow:0 0 14px rgba(46,230,255,.30),inset 0 0 12px rgba(46,230,255,.12)}
+.qs-store[data-button="outline"] .qs-btn:hover{box-shadow:0 0 24px rgba(255,61,206,.6)}
+.qs-store .qs-tab.active{box-shadow:0 0 20px rgba(255,61,206,.6)}
+.qs-store .qs-motd{border-color:rgba(46,230,255,.40);box-shadow:0 0 36px rgba(46,230,255,.10)}
+.qs-store .qs-motd-title{text-transform:uppercase;letter-spacing:.04em}
+.qs-store .qs-top-card{border-color:rgba(46,230,255,.25)}
+.qs-store .qs-modal{box-shadow:0 0 0 1px rgba(255,61,206,.45),0 0 60px rgba(255,61,206,.25)}
+.qs-store .qs-fab{box-shadow:0 0 30px rgba(255,61,206,.6)}
