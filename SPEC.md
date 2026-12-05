@@ -7,6 +7,7 @@ A theme is a folder under `themes/<theme-id>/` with:
 | `theme.json` | yes | The theme definition (format version 2, described below). |
 | `style.css` | no | Optional custom CSS, checked by the safe CSS rules below. |
 | `previews/01.png` to `previews/05.png` | no | 3 to 5 screenshots of the fixed scenes below. `01.png` is the cover in the theme store. |
+| `previews/palettes/<palette-id>.png` | no | One cover per extra palette (see Palettes), shown when a shop owner picks that palette. |
 | `preview.svg` or `preview.png` | no | Single preview image, used as the cover when there is no `previews` folder and by older quickshop versions. |
 
 The theme id is the folder name: lowercase letters, digits, `_` and `-`, starting with a letter or digit, at most 64 characters.
@@ -27,16 +28,17 @@ quickshop validates every theme with one shared schema (`src/lib/theme-schema.js
   },
   "tokens": {
     "colors": { "bg": "#0a0e1a", "fg": "#eaf0ff", "accent": "#3b5bdb", "accent2": "#748ffc" },
-    "typography": { "family": "system", "baseSize": 16, "headingWeight": 900, "letterSpacing": -0.03 },
+    "palette": { "name": "Midnight", "scheme": "dark" },
+    "typography": { "family": "system", "headingFamily": "editorial", "baseSize": 16, "headingWeight": 900, "letterSpacing": -0.03 },
     "radius": { "card": 14, "button": 12, "input": 12 },
     "shadow": { "card": "none", "button": "glow" },
     "spacing": { "scale": "normal" },
-    "motion": { "entrance": true }
+    "motion": { "entrance": true, "level": "subtle" }
   },
   "layout": {
     "header": { "style": "centered", "sticky": false },
     "hero": { "style": "gradient" },
-    "products": { "columns": 3, "gap": 18, "cardStyle": "solid" },
+    "products": { "layout": "grid", "columns": 3, "gap": 18, "cardStyle": "solid" },
     "navigation": { "style": "cards" },
     "footer": { "style": "simple" },
     "sections": ["info", "network", "motd", "products", "categories", "topBuyers"],
@@ -49,7 +51,10 @@ quickshop validates every theme with one shared schema (`src/lib/theme-schema.js
     "badge": { "style": "solid" },
     "notice": { "variant": "soft" }
   },
-  "responsive": { "breakpoint": 640, "mobile": { "columns": "auto", "headerStyle": "inherit" } }
+  "responsive": { "breakpoint": 640, "mobile": { "columns": "auto", "headerStyle": "inherit" } },
+  "palettes": [
+    { "id": "daybreak", "name": "Daybreak", "scheme": "light", "colors": { "bg": "#f6f7fb", "fg": "#0f172a", "muted": "#5b6478", "card": "#ffffff", "border": "rgba(15,23,42,.1)" } }
+  ]
 }
 ```
 
@@ -83,7 +88,12 @@ Text fields may not contain `<`, `>` or control characters.
 | `colors.success` | color | `#22c55e` |
 | `colors.warning` | color | `#f59e0b` |
 | `colors.danger` | color | `#f87171` |
-| `typography.family` | `system`, `humanist`, `geometric`, `rounded`, `serif`, `mono`, `geist` | `system` |
+| `colors.elevated` | color, raised surfaces: checkout dialog, cart drawer, `bar` header and the sticky header | `colors.card` |
+| `colors.focus` | color, keyboard focus ring on links, buttons and inputs | `colors.accent2` |
+| `palette.name` | text, 1 to 40 characters: the name shop owners see for the default palette (`tokens.colors`) | `Default` |
+| `palette.scheme` | `dark` or `light`: the scheme of the default palette. When set, the storefront also sets the CSS `color-scheme`, so scrollbars and form controls match | not set |
+| `typography.family` | `system`, `humanist`, `geometric`, `rounded`, `serif`, `mono`, `geist`, `editorial`, `grotesk`, `condensed`, `slab`, `technical`, `pixel` | `system` |
+| `typography.headingFamily` | same values as `family`; used for the shop name, section headings, the MOTD title, category names and dialog titles | same as `family` |
 | `typography.baseSize` | whole number 12 to 20 (px) | `16` |
 | `typography.headingWeight` | `400`, `500`, `600`, `700`, `800`, `900` | `900` |
 | `typography.letterSpacing` | number from -0.05 to 0.1 (em, used for headings) | `-0.03` |
@@ -92,16 +102,31 @@ Text fields may not contain `<`, `>` or control characters.
 | `shadow.button` | `none`, `sm`, `md`, `lg`, `glow` | `glow` |
 | `spacing.scale` | `compact`, `normal`, `relaxed` | `normal` |
 | `motion.entrance` | `true` or `false` (entrance animations) | `true` |
+| `motion.level` | `none` (no animations or transitions at all), `subtle` (the current behaviour), `lively` (larger hover lifts and slower entrances) | `subtle` |
 
-A color is a hex color (`#rgb`, `#rgba`, `#rrggbb`, `#rrggbbaa`), `rgb()`, `rgba()`, `hsl()` or `hsla()` with plain numbers, or one of `transparent`, `white`, `black`, `currentColor`. Font families are fixed stacks of system fonts (plus the Geist font quickshop already ships); themes cannot load fonts.
+A color is a hex color (`#rgb`, `#rgba`, `#rrggbb`, `#rrggbbaa`), `rgb()`, `rgba()`, `hsl()` or `hsla()` with plain numbers, or one of `transparent`, `white`, `black`, `currentColor`.
+
+Font families are fixed stacks. Themes cannot load fonts themselves; quickshop self-hosts a small curated set (latin and latin-ext, `font-display: swap`) and the browser downloads a font only when the active theme uses it. The storefront preloads only the heading font. Every self-hosted family falls back to a similar system stack.
+
+| Value | Font | Character | License |
+|-------|------|-----------|---------|
+| `system`, `humanist`, `geometric`, `rounded`, `serif`, `mono` | system fonts only | | |
+| `geist` | Geist | neutral sans (already shipped by quickshop) | OFL |
+| `editorial` | Fraunces | refined serif for editorial headings | OFL |
+| `grotesk` | Space Grotesk | modern grotesk | OFL |
+| `condensed` | Oswald | condensed display, posters and sports | OFL |
+| `slab` | Roboto Slab | sturdy slab serif | Apache 2.0 |
+| `technical` | JetBrains Mono | technical monospace | OFL |
+| `pixel` | Pixelify Sans | readable pixel face for Minecraft looks | OFL |
 
 ### layout
 
 | Field | Values | Default |
 |-------|--------|---------|
-| `header.style` | `classic` (logo left), `centered`, `minimal` | `centered` |
+| `header.style` | `classic` (logo left), `centered`, `minimal`, `bar` (slim full width top bar: small logo, title and server info in one row, on `colors.elevated`) | `centered` |
 | `header.sticky` | `true` or `false` | `false` |
-| `hero.style` | `gradient`, `minimal`, `banner` (accent banner without an image), `split` (text and an art panel) | `gradient` |
+| `hero.style` | `gradient`, `minimal`, `banner` (accent banner without an image), `split` (text and an art panel), `poster` (large typographic hero with an accent rule, no art panel), `none` (no hero: a compact header that flows straight into the catalog) | `gradient` |
+| `products.layout` | `grid` (cards in columns), `list` (one row per product: image left, details and button right; good for few items), `feature` (the first product spans the full width, image and details side by side, the rest in the grid) | `grid` |
 | `products.columns` | `2`, `3`, `4` | `3` |
 | `products.gap` | whole number 8 to 32 (px) | `18` |
 | `products.cardStyle` | `solid`, `glass`, `outline`, `flat` | `solid` |
@@ -132,17 +157,29 @@ The default order is `info, network, motd, products, categories, topBuyers`. `in
 |-------|--------|---------|
 | `breakpoint` | `480`, `640`, `768`, `900` (px) | `640` |
 | `mobile.columns` | `auto`, `1`, `2` | `auto` |
-| `mobile.headerStyle` | `inherit`, `classic`, `centered`, `minimal` | `inherit` |
+| `mobile.headerStyle` | `inherit`, `classic`, `centered`, `minimal`, `bar` | `inherit` |
 
 The mobile values apply below the breakpoint.
 
+`bar` is about arrangement and wins over the hero styles where they conflict (it hides the split art panel and the gradient glow), so pair it with `minimal`, `poster` or `none`. `list` stacks the button under the details below 560px. `feature` shows the first product side by side from 720px up and as a full width card below that.
+
+## Palettes
+
+A theme can offer up to 6 extra color sets. The shop owner picks one in the dashboard; nothing else changes, because a palette only sets the color variables (`--qs-*`) and the `color-scheme`. Layout, fonts, radius and spacing are the same in every palette.
+
+* `tokens.colors` is always the default palette. Its id is `default` (reserved) and its name and scheme come from `tokens.palette`. A theme without `palettes` has only the default palette and shows no switcher.
+* `palettes` is a list of 1 to 6 entries. Each entry needs `id` (lowercase letters, digits and `-`, 1 to 24 characters, unique, not `default`), `name` (1 to 40 characters), `scheme` (`dark` or `light`) and `colors` (the same keys as `tokens.colors`).
+* Palettes may be partial. A missing key uses the value of the default palette, then the quickshop default. `elevated` and `focus` follow the palette's own `card` and `accent2` when the palette sets those, so a light palette that sets `card` never inherits a dark `elevated` from the default palette.
+* The storefront sets `data-palette` (the active palette id, `default` included) and `data-scheme` on the root and writes the palette variables in a `.qs-store[data-palette="<id>"]` rule after your `style.css`. That rule wins over the color variables you repeat at the top of `style.css`, so only use `var(--qs-*)` for colors in `style.css` rules if they should follow the palette. You can target a palette or a scheme in `style.css` with `.qs-store[data-palette="daybreak"]` or `.qs-store[data-scheme="light"]`.
+* An unknown or removed palette id (for example after an update that drops a palette) falls back to the default palette without an error. Changing the theme of a shop resets its palette unless the new theme has a palette with the same id.
+* The protection layer (legal links, buyer notice, dialogs) derives its colors from the active palette, so check every palette for contrast: text on `bg`, `card` and `elevated`, and `accentFg` on `accent`.
 ## Custom CSS (style.css)
 
 `style.css` is optional. Use it only for touches the tokens cannot express. It is validated by a strict checker and the storefront renders the checked copy, never the raw file.
 
 * Every selector must start with `.qs-store`, for example `.qs-store .qs-card:hover`.
 * Selectors may only use classes and data attributes from the DOM contract below, the elements `a`, `b`, `button`, `h1`, `h2`, `h3`, `img`, `input`, `p`, `small`, `span`, `strong`, the combinators (space, `>`, `+`, `~`; directly after `.qs-store` only space or `>`), the pseudo classes `:hover`, `:focus`, `:focus-visible`, `:focus-within`, `:active`, `:disabled`, `:empty`, `:first-child`, `:last-child`, `:only-child`, `:first-of-type`, `:last-of-type`, `:nth-child()`, `:nth-of-type()`, `:nth-last-child()`, and the pseudo elements `::before`, `::after`, `::placeholder`.
-* Attribute selectors are limited to `[data-x="value"]` with a data attribute and value from the contract. `:is()`, `:where()`, `:not()`, `:has()`, `*` and `#id` are rejected.
+* Attribute selectors are limited to `[data-x="value"]` with a data attribute and value from the contract; `[data-palette="<id>"]` accepts any palette id. `:is()`, `:where()`, `:not()`, `:has()`, `*` and `#id` are rejected.
 * The only at-rule is `@media`, not nested, with `min-width` or `max-width` in px (up to 4000), `prefers-reduced-motion`, `prefers-color-scheme`, `hover`, `pointer` or `orientation`. `@import`, `@font-face`, `@keyframes` and every other at-rule are rejected.
 * Properties come from a fixed allowlist (colors, backgrounds, borders, radius, shadows, spacing, sizing, flex and grid, transforms, transitions, opacity, filters, masks, `content`). Custom properties must be named `--qs-*` and `var()` may only read `--qs-*`.
 * Values may not contain `url()`, `image()`, `image-set()`, `element()`, `expression()`, `attr()`, `env()`, `javascript:`, quotes, backslash escapes or `!important`. Only these functions are allowed: color functions, gradients, `var`, `calc`, `min`, `max`, `clamp`, transforms, filters, `cubic-bezier`, `steps`, `repeat`, `minmax`, `fit-content`.
@@ -221,9 +258,10 @@ The CI check in `.github/scripts/validate-themes.mjs` runs the same schema and C
 
 | Attribute | Values | Source |
 |-----------|--------|--------|
-| `data-header` | `classic`, `centered`, `minimal` | `layout.header.style` |
+| `data-header` | `classic`, `centered`, `minimal`, `bar` | `layout.header.style` |
 | `data-sticky` | `true`, `false` | `layout.header.sticky` (set only when true) |
-| `data-hero` | `gradient`, `minimal`, `banner`, `split` | `layout.hero.style` |
+| `data-hero` | `gradient`, `minimal`, `banner`, `split`, `poster`, `none` | `layout.hero.style` |
+| `data-products` | `grid`, `list`, `feature` | `layout.products.layout` (set only when the theme sets it) |
 | `data-cols` | `2`, `3`, `4` | `layout.products.columns` |
 | `data-cards` | `solid`, `glass`, `outline`, `flat` | `layout.products.cardStyle` |
 | `data-nav` | `cards`, `tabs`, `pills`, `sidebar` | `layout.navigation.style` |
@@ -238,7 +276,10 @@ The CI check in `.github/scripts/validate-themes.mjs` runs the same schema and C
 | `data-notice` | `soft`, `solid`, `outline` | `components.notice.variant` |
 | `data-spacing` | `compact`, `normal`, `relaxed` | `tokens.spacing.scale` |
 | `data-m-cols` | `1`, `2` | `responsive.mobile.columns` (absent for `auto`) |
-| `data-m-header` | `classic`, `centered`, `minimal` | `responsive.mobile.headerStyle` (absent for `inherit`) |
+| `data-m-header` | `classic`, `centered`, `minimal`, `bar` | `responsive.mobile.headerStyle` (absent for `inherit`) |
+| `data-motion` | `none`, `subtle`, `lively` | `tokens.motion.level` (set only when the theme sets it) |
+| `data-scheme` | `dark`, `light` | scheme of the active palette (absent when unknown) |
+| `data-palette` | a palette id or `default` | the active palette (set only on themes with `palettes`) |
 | `data-section` | `motd`, `categories`, `products`, `topBuyers`, `network`, `info` | on each `section.qs-section` |
 | `data-tone` | `info`, `success`, `warning`, `danger` | on `.qs-motd-highlight`, chosen by the shop owner |
 
@@ -251,8 +292,11 @@ The tokens become these custom properties on `.qs-store`:
 | `--qs-bg`, `--qs-fg`, `--qs-muted`, `--qs-card`, `--qs-border` | `colors.bg`, `fg`, `muted`, `card`, `border` |
 | `--qs-accent`, `--qs-accent-2`, `--qs-accent-fg` | `colors.accent`, `accent2`, `accentFg` |
 | `--qs-success`, `--qs-warning`, `--qs-danger` | `colors.success`, `warning`, `danger` |
+| `--qs-elevated`, `--qs-focus` | `colors.elevated`, `focus` (default to `var(--qs-card)` and `var(--qs-accent-2)`) |
+| `--qs-header-bg` | background of the sticky header: `colors.elevated` when set, otherwise `colors.bg` |
 | `--qs-radius`, `--qs-btn-radius`, `--qs-input-radius` | `radius.card`, `button`, `input` |
 | `--qs-font`, `--qs-font-size` | `typography.family`, `baseSize` |
+| `--qs-heading-font` | `typography.headingFamily` (headings fall back to `--qs-font`) |
 | `--qs-heading-weight`, `--qs-heading-tracking` | `typography.headingWeight`, `letterSpacing` |
 | `--qs-card-shadow`, `--qs-btn-shadow` | `shadow.card`, `shadow.button` |
 | `--qs-grid-gap` | `layout.products.gap` |
@@ -282,6 +326,7 @@ The folder is found by convention (there is no manifest): quickshop lists the re
 * Each file is a real PNG, at most 1 MB, each side 200 to 4096 px.
 * The number is the scene. `01.png` is always the cover.
 * If any file breaks a rule, quickshop ignores the whole folder, reports why and falls back to `preview.svg` or `preview.png`.
+* The `palettes` subfolder is optional and separate: `previews/palettes/<palette-id>.png`, one file per entry of `palettes`, the `hero` scene (1440x900) rendered in that palette, same PNG limits. A file whose name is not a palette id of the theme is reported and ignored; the other covers and the scenes still sync. The default palette has no file here, its cover is `01.png`.
 
 ### Scenes
 
@@ -300,10 +345,14 @@ The demo shop is the same for every theme (Blockhaven Network, 6 products in 3 c
 quickshop has a dev tool that renders the demo shop with your local theme files and saves the scenes: `scripts/theme-previews.mjs` in the quickshop app. It never runs in production.
 
 1. Start quickshop locally in development mode with `THEME_PREVIEW_DIR` set to the absolute path of this repository's `themes` folder, for example `THEME_PREVIEW_DIR=/path/to/quickshop-themes/themes npx next dev -p 3201`. The capture page `/shop/theme-preview/capture/<theme-id>` only exists while that variable is set, never on Vercel and never when `NODE_ENV` is `production` (so not under `next start`). It renders demo data only.
-2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id> --cover` from the quickshop folder. `--cover` also writes `preview.svg` from your tokens. `--scenes 1,5` captures only some scenes.
+2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id> --cover` from the quickshop folder. `--cover` also writes `preview.svg` from your tokens. `--scenes 1,5` captures only some scenes. `--palettes` also writes `previews/palettes/<palette-id>.png` for every palette in `theme.json` (the capture page takes `?palette=<id>`), and `--no-scenes --palettes` captures only the palette covers.
 3. The script needs Playwright with Chromium. It is not a quickshop dependency: point `PLAYWRIGHT_MODULE` (or `--playwright`) at an installed `playwright` or `playwright-core` module, for example one installed outside the app with `npm install --prefix "$HOME/.cache/qs-playwright" playwright`, `"$HOME/.cache/qs-playwright/node_modules/.bin/playwright" install chromium` and `PLAYWRIGHT_MODULE="$HOME/.cache/qs-playwright/node_modules/playwright/index.mjs"`. The app's `package.json` and lockfile stay untouched. When `sharp` is available (Next.js installs it) the PNGs are recompressed.
 
 Themes submitted from the theme editor arrive with a generated `preview.svg` only, because screenshots cannot be taken on the server. Before publishing a submission, the reviewer checks out the pull request branch, runs the script for that theme and commits the `previews` folder to the branch.
+
+### Live preview
+
+Every published theme also has a live preview with the same demo shop: `/shop/theme-preview/live/<theme-id>` and `/shop/theme-preview/live/<theme-id>/<palette-id>`. It renders demo data only, is not indexed, sends no analytics and is cached for 5 minutes. The theme store links to it next to the gallery.
 
 ## Preview image (single file)
 
@@ -313,4 +362,4 @@ Limits: at most 512 KB. A PNG must be a real PNG file. An SVG must be a plain im
 
 ## Sync and removal
 
-quickshop syncs the repository at a pinned commit when the sync endpoint is called by the workflow in `.github/workflows/sync.yml`. A theme removed from the repository is marked retired instead of deleted: shops already using it keep it, and it is hidden from everyone else. Premium themes are decided by quickshop, not by this repository, and are checked again every time a store is rendered.
+quickshop syncs the repository at a pinned commit when the sync endpoint is called by the workflow in `.github/workflows/sync.yml`. A theme removed from the repository is marked retired instead of deleted: shops already using it keep it, and it is hidden from everyone else. Premium themes are decided by quickshop, not by this repository, and are checked again every time a store is rendered. A sync never turns a Pro theme into a free one, and a repository theme may take over a built in (internal) theme with the same id while keeping its Pro status; built in themes are never retired because the repository lacks them. The sync result lists, per theme, the palette ids and which palettes have a cover. A sync never changes which theme or palette a shop uses.

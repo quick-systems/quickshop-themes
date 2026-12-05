@@ -3,53 +3,75 @@
   "meta": {
     "name": "Midnight",
     "author": "xKotelek",
-    "version": "2.1.0",
-    "description": "Deep indigo night with a starfield hero and soft blue glow.",
+    "version": "2.0.0",
+    "description": "Night train departures board: condensed station signage, amber lamps on navy and the catalog listed like a timetable.",
     "tags": [
       "dark",
-      "blue",
-      "stars"
+      "navy",
+      "amber",
+      "condensed"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#0a0e1a",
-      "fg": "#eaf0ff",
-      "muted": "#8792ad",
-      "card": "#111726",
-      "border": "rgba(120,150,255,.14)",
-      "accent": "#3b5bdb",
-      "accent2": "#748ffc",
-      "accentFg": "#ffffff"
+      "bg": "#0a0f1c",
+      "fg": "#eef1f8",
+      "muted": "#97a3bf",
+      "card": "#0f1729",
+      "border": "#22304d",
+      "accent": "#ffb020",
+      "accent2": "#ffc857",
+      "accentFg": "#1a1000",
+      "success": "#4ade80",
+      "warning": "#fcd34d",
+      "danger": "#ff8585",
+      "elevated": "#142036",
+      "focus": "#9cc0ff"
+    },
+    "palette": {
+      "name": "Night Service",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "system",
+      "headingFamily": "condensed",
+      "baseSize": 15,
+      "headingWeight": 600,
+      "letterSpacing": 0.01
     },
     "radius": {
-      "card": 14,
-      "button": 12,
-      "input": 12
+      "card": 4,
+      "button": 4,
+      "input": 4
     },
     "shadow": {
       "card": "none",
-      "button": "glow"
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "compact"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "subtle"
     }
   },
   "layout": {
     "header": {
-      "style": "centered",
+      "style": "classic",
       "sticky": false
     },
     "hero": {
-      "style": "gradient"
+      "style": "poster"
     },
     "products": {
+      "layout": "list",
       "columns": 3,
-      "gap": 18,
+      "gap": 8,
       "cardStyle": "solid"
     },
     "navigation": {
-      "style": "pills"
+      "style": "tabs"
     },
     "footer": {
       "style": "columns"
@@ -58,29 +80,100 @@
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
-    ]
+    ],
+    "banners": {
+      "style": "full"
+    }
   },
   "components": {
     "button": {
       "variant": "solid",
-      "shape": "rounded"
+      "shape": "square"
+    },
+    "input": {
+      "style": "outline"
     },
     "productCard": {
       "variant": "compact",
       "showPriceBadge": false
     },
-    "input": {
-      "style": "outline"
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "soft"
     }
   },
   "responsive": {
     "breakpoint": 640,
     "mobile": {
-      "columns": "auto",
+      "columns": 1,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "last-train",
+      "name": "Last Train",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0b0b0c",
+        "fg": "#f3f1ee",
+        "muted": "#a6a29c",
+        "card": "#151516",
+        "border": "#2c2c30",
+        "accent": "#ff4d3d",
+        "accent2": "#ff8f80",
+        "accentFg": "#1a0503",
+        "success": "#5fd38d",
+        "warning": "#f6c453",
+        "danger": "#ff7b7b",
+        "elevated": "#1c1c1e",
+        "focus": "#ffd166"
+      }
+    },
+    {
+      "id": "sleeper",
+      "name": "Sleeper Car",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0b1512",
+        "fg": "#ecefe6",
+        "muted": "#a1b2a8",
+        "card": "#10201b",
+        "border": "#263b31",
+        "accent": "#d6b25e",
+        "accent2": "#e8cd8a",
+        "accentFg": "#161004",
+        "success": "#7fd8a6",
+        "warning": "#f0c75e",
+        "danger": "#ff9384",
+        "elevated": "#152822",
+        "focus": "#a7f3d0"
+      }
+    },
+    {
+      "id": "platform",
+      "name": "Platform Day",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eceef2",
+        "fg": "#0d1424",
+        "muted": "#4a5368",
+        "card": "#f8f9fb",
+        "border": "#c8cdd8",
+        "accent": "#13214a",
+        "accent2": "#8a4600",
+        "accentFg": "#ffc23a",
+        "success": "#15803d",
+        "warning": "#8a5a00",
+        "danger": "#b42318",
+        "elevated": "#ffffff",
+        "focus": "#b45309"
+      }
+    }
+  ]
 }

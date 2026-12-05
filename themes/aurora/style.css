@@ -1,7 +1,37 @@
-/* Aurora, a free quickshop theme. The variables repeat theme.json tokens for older loaders. */
-.qs-store{--qs-bg:#070f0d;--qs-fg:#e8fff8;--qs-muted:#7fa79b;--qs-card:#0e1a17;--qs-border:rgba(45,212,191,.16);--qs-accent:#0d9488;--qs-accent-2:#2dd4bf;--qs-accent-fg:#04110d;--qs-radius:18px}
-
-/* Signature: twin aurora ribbons behind the hero and a teal title. */
-.qs-store{background:radial-gradient(760px 360px at 12% -120px,rgba(13,148,136,.34),transparent 62%),radial-gradient(760px 360px at 88% -80px,rgba(45,212,191,.24),transparent 62%),#070f0d}
-.qs-store[data-hero="gradient"] .qs-title{background:linear-gradient(92deg,#2dd4bf,#e8fff8 62%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.qs-store .qs-mode-card:hover{box-shadow:0 16px 50px rgba(13,148,136,.32)}
+.qs-store{--qs-bg:#0b1316;--qs-fg:#e6f2f0;--qs-muted:#93aba8;--qs-card:#111d21;--qs-border:#1f3238;--qs-accent:#34d3a6;--qs-accent-2:#7ee3c4;--qs-accent-fg:#03201a;--qs-success:#4ade80;--qs-warning:#f5c451;--qs-danger:#fb8a9b;--qs-elevated:#16262b;--qs-focus:#b4f5e2}
+.qs-store .qs-btn::after{display:none}
+.qs-store .qs-header{padding-top:88px;padding-bottom:36px}
+.qs-store[data-hero="gradient"] .qs-header::before{inset:-10px -6% auto;height:230px;animation:none;opacity:1;background:repeating-linear-gradient(90deg,transparent 0 5px,color-mix(in srgb,var(--qs-bg) 70%,transparent) 5px 7px,transparent 7px 13px,color-mix(in srgb,var(--qs-bg) 45%,transparent) 13px 14px),linear-gradient(90deg,transparent 8%,color-mix(in srgb,var(--qs-accent) 55%,transparent) 30%,color-mix(in srgb,var(--qs-accent-2) 45%,transparent) 52%,color-mix(in srgb,var(--qs-focus) 40%,transparent) 70%,transparent 92%);-webkit-mask-image:linear-gradient(180deg,transparent 0,black 22%,black 34%,transparent 78%);mask-image:linear-gradient(180deg,transparent 0,black 22%,black 34%,transparent 78%);transform:skewY(-7deg);filter:blur(1.5px)}
+.qs-store[data-hero="gradient"] .qs-title{background:none;color:var(--qs-fg);-webkit-text-fill-color:currentColor}
+.qs-store .qs-title{font-size:clamp(36px,6vw,64px);letter-spacing:-.045em}
+.qs-store .qs-logo{width:84px;height:84px;border-radius:24px;box-shadow:0 0 0 1px var(--qs-border),0 18px 40px -18px rgba(0,0,0,.6)}
+.qs-store .qs-sub{font-size:15px;color:var(--qs-muted)}
+.qs-store .qs-players,.qs-store .qs-ip{background:var(--qs-card);border-color:var(--qs-border)}
+.qs-store .qs-ip-tag{font-weight:700}
+.qs-store .qs-motd{border-radius:16px}
+.qs-store .qs-motd-highlight{font-weight:700}
+.qs-store .qs-redeem button{border-color:var(--qs-border)}
+.qs-store[data-nav="pills"] .qs-tabs{flex-wrap:wrap;gap:6px;padding-top:20px}
+.qs-store .qs-tab{background:transparent;font-weight:600;padding:8px 16px}
+.qs-store .qs-tab:hover{color:var(--qs-fg);border-color:var(--qs-accent-2)}
+.qs-store .qs-tab.active{background:var(--qs-fg);color:var(--qs-bg)}
+.qs-store .qs-card-media{aspect-ratio:16/9;background:linear-gradient(180deg,color-mix(in srgb,var(--qs-accent) 14%,var(--qs-card)),var(--qs-card));border-bottom:1px solid var(--qs-border)}
+.qs-store .qs-card-media .qs-ph{font-size:22px;color:var(--qs-accent-2)}
+.qs-store .qs-card-body{padding:16px 18px 18px;gap:2px}
+.qs-store .qs-card-name{font-size:16px;font-weight:600}
+.qs-store .qs-card-price{font-size:15px;font-weight:600;color:var(--qs-accent-2)}
+.qs-store .qs-card:hover{border-color:color-mix(in srgb,var(--qs-accent-2) 60%,var(--qs-border))}
+.qs-store .qs-btn{font-weight:700;letter-spacing:.01em}
+.qs-store .qs-top h2{font-weight:600;letter-spacing:-.03em}
+.qs-store .qs-top-card{border-radius:14px}
+.qs-store .qs-top-card:hover{box-shadow:none}
+.qs-store .qs-modal{border-radius:18px}
+.qs-store .qs-fab{box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+@media (max-width:640px){
+.qs-store .qs-header{padding-top:56px}
+.qs-store[data-hero="gradient"] .qs-header::before{height:220px}
+}
+@media (prefers-reduced-motion:reduce){
+.qs-store .qs-card,.qs-store .qs-mode-card,.qs-store .qs-top-card,.qs-store .qs-btn,.qs-store .qs-card-media img{transition:none}
+.qs-store .qs-card:hover,.qs-store .qs-mode-card:hover,.qs-store .qs-top-card:hover,.qs-store .qs-card:hover .qs-card-media img,.qs-store .qs-btn:active{transform:none}
+}

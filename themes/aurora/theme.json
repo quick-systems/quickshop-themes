@@ -3,36 +3,57 @@
   "meta": {
     "name": "Aurora",
     "author": "xKotelek",
-    "version": "2.1.0",
-    "description": "Teal aurora ribbons over dark slate with glass cards.",
+    "version": "2.0.0",
+    "description": "Polar field station: calm slate surfaces, crisp grotesk type and a single aurora ribbon above the shop name.",
     "tags": [
       "dark",
       "teal",
-      "glass"
+      "calm",
+      "aurora"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#070f0d",
-      "fg": "#e8fff8",
-      "muted": "#7fa79b",
-      "card": "#0e1a17",
-      "border": "rgba(45,212,191,.16)",
-      "accent": "#0d9488",
-      "accent2": "#2dd4bf",
-      "accentFg": "#04110d"
+      "bg": "#0b1316",
+      "fg": "#e6f2f0",
+      "muted": "#93aba8",
+      "card": "#111d21",
+      "border": "#1f3238",
+      "accent": "#34d3a6",
+      "accent2": "#7ee3c4",
+      "accentFg": "#03201a",
+      "success": "#4ade80",
+      "warning": "#f5c451",
+      "danger": "#fb8a9b",
+      "elevated": "#16262b",
+      "focus": "#b4f5e2"
+    },
+    "palette": {
+      "name": "Polar Night",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "grotesk",
+      "baseSize": 16,
+      "headingWeight": 600,
+      "letterSpacing": -0.035
     },
     "radius": {
-      "card": 18,
+      "card": 14,
       "button": 12,
       "input": 12
     },
     "shadow": {
       "card": "none",
-      "button": "glow"
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "normal"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "subtle"
     }
   },
   "layout": {
@@ -44,12 +65,13 @@
       "style": "gradient"
     },
     "products": {
-      "columns": 4,
-      "gap": 18,
-      "cardStyle": "glass"
+      "layout": "grid",
+      "columns": 3,
+      "gap": 16,
+      "cardStyle": "solid"
     },
     "navigation": {
-      "style": "cards"
+      "style": "pills"
     },
     "footer": {
       "style": "simple"
@@ -61,12 +83,18 @@
       "products",
       "categories",
       "topBuyers"
-    ]
+    ],
+    "banners": {
+      "style": "inline"
+    }
   },
   "components": {
     "button": {
       "variant": "solid",
       "shape": "pill"
+    },
+    "input": {
+      "style": "filled"
     },
     "productCard": {
       "variant": "classic",
@@ -74,6 +102,9 @@
     },
     "badge": {
       "style": "soft"
+    },
+    "notice": {
+      "variant": "soft"
     }
   },
   "responsive": {
@@ -82,5 +113,67 @@
       "columns": "auto",
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "borealis",
+      "name": "Borealis Violet",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#100d1b",
+        "fg": "#eeeaff",
+        "muted": "#a69ec6",
+        "card": "#171329",
+        "border": "#2c2549",
+        "accent": "#a78bfa",
+        "accent2": "#c9b8ff",
+        "accentFg": "#170c33",
+        "success": "#6ee7b7",
+        "warning": "#fcd34d",
+        "danger": "#fda4af",
+        "elevated": "#1e1934",
+        "focus": "#f5b3f5"
+      }
+    },
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eef4f5",
+        "fg": "#0b2227",
+        "muted": "#466166",
+        "card": "#ffffff",
+        "border": "#cfdfe2",
+        "accent": "#0f6f69",
+        "accent2": "#0c6670",
+        "accentFg": "#ffffff",
+        "success": "#157a3b",
+        "warning": "#9a5a07",
+        "danger": "#b4183b",
+        "elevated": "#ffffff",
+        "focus": "#0c5f8a"
+      }
+    },
+    {
+      "id": "midnight-sun",
+      "name": "Midnight Sun",
+      "scheme": "light",
+      "colors": {
+        "bg": "#faf3ea",
+        "fg": "#2a1712",
+        "muted": "#6a4e44",
+        "card": "#fffaf4",
+        "border": "#eddccd",
+        "accent": "#b8410f",
+        "accent2": "#9a3412",
+        "accentFg": "#ffffff",
+        "success": "#17793b",
+        "warning": "#8f5a05",
+        "danger": "#b01c1c",
+        "elevated": "#ffffff",
+        "focus": "#7c2d12"
+      }
+    }
+  ]
 }

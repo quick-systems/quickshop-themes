@@ -3,48 +3,57 @@
   "meta": {
     "name": "Neon Arcade",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Dark arcade floor with hot pink and cyan neon, outlined cards and price tags.",
+    "version": "2.0.0",
+    "description": "Arcade cabinet after dark: a marquee title in neon tubes, a high score table up top and game select cards.",
     "tags": [
       "dark",
       "neon",
-      "gaming"
+      "arcade",
+      "vivid"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#07060d",
-      "fg": "#f7f3ff",
-      "muted": "#a7a0c8",
-      "card": "#110e1d",
-      "border": "rgba(255,61,206,.28)",
-      "accent": "#ff3dce",
-      "accent2": "#2ee6ff",
-      "accentFg": "#16001a",
-      "success": "#3dffa2",
-      "warning": "#ffd23d",
-      "danger": "#ff5c7a"
+      "bg": "#0b0614",
+      "fg": "#fbeeff",
+      "muted": "#b6a0cb",
+      "card": "#140b22",
+      "border": "#3b2160",
+      "accent": "#ff2bd6",
+      "accent2": "#2bf0ff",
+      "accentFg": "#1a0016",
+      "success": "#4dff9a",
+      "warning": "#ffd23f",
+      "danger": "#ff6b8b",
+      "elevated": "#1c1030",
+      "focus": "#f9f871"
+    },
+    "palette": {
+      "name": "Arcade",
+      "scheme": "dark"
     },
     "typography": {
       "family": "geometric",
+      "headingFamily": "geometric",
       "baseSize": 16,
       "headingWeight": 900,
       "letterSpacing": 0.02
     },
     "radius": {
-      "card": 10,
-      "button": 40,
-      "input": 10
+      "card": 8,
+      "button": 10,
+      "input": 8
     },
     "shadow": {
       "card": "none",
       "button": "glow"
     },
     "spacing": {
-      "scale": "compact"
+      "scale": "normal"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "lively"
     }
   },
   "layout": {
@@ -53,15 +62,16 @@
       "sticky": false
     },
     "hero": {
-      "style": "gradient"
+      "style": "poster"
     },
     "products": {
+      "layout": "grid",
       "columns": 4,
       "gap": 16,
       "cardStyle": "outline"
     },
     "navigation": {
-      "style": "pills"
+      "style": "cards"
     },
     "footer": {
       "style": "minimal"
@@ -69,13 +79,13 @@
     "sections": [
       "info",
       "network",
+      "topBuyers",
       "motd",
       "categories",
-      "products",
-      "topBuyers"
+      "products"
     ],
     "banners": {
-      "style": "full"
+      "style": "inline"
     }
   },
   "components": {
@@ -103,5 +113,67 @@
       "columns": 2,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#170a26",
+        "fg": "#fff1e6",
+        "muted": "#c7a9cc",
+        "card": "#22103a",
+        "border": "#4c2672",
+        "accent": "#ff7a3d",
+        "accent2": "#ffd23f",
+        "accentFg": "#1f0800",
+        "success": "#5cf2a1",
+        "warning": "#ffb347",
+        "danger": "#ff7a9a",
+        "elevated": "#2a1446",
+        "focus": "#2bf0ff"
+      }
+    },
+    {
+      "id": "toxic",
+      "name": "Toxic",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#070d07",
+        "fg": "#effff0",
+        "muted": "#9fba9f",
+        "card": "#0d170d",
+        "border": "#24442a",
+        "accent": "#9dff2b",
+        "accent2": "#2bffd0",
+        "accentFg": "#0b1400",
+        "success": "#7dff9a",
+        "warning": "#ffe14d",
+        "danger": "#ff7272",
+        "elevated": "#122012",
+        "focus": "#ff4fb0"
+      }
+    },
+    {
+      "id": "ice",
+      "name": "Ice Rink",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#050b1a",
+        "fg": "#eef6ff",
+        "muted": "#98adcc",
+        "card": "#0a1428",
+        "border": "#21396a",
+        "accent": "#4a93ff",
+        "accent2": "#8af3ff",
+        "accentFg": "#00102a",
+        "success": "#5cf2a1",
+        "warning": "#ffd23f",
+        "danger": "#ff7a95",
+        "elevated": "#0f1c36",
+        "focus": "#ff7ad9"
+      }
+    }
+  ]
 }

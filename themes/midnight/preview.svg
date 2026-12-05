@@ -1,76 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
-  <defs>
-    <radialGradient id="glow" cx="0.5" cy="0" r="0.8">
-      <stop offset="0" stop-color="rgba(59,91,219,.55)"/>
-      <stop offset="1" stop-color="#0a0e1a" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#748ffc"/>
-      <stop offset="1" stop-color="#3b5bdb"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="400" fill="#0a0e1a"/>
-  <rect width="640" height="260" fill="url(#glow)"/>
-  <rect x="294" y="34" width="52" height="52" rx="15" fill="url(#logo)"/>
-  <text x="320" y="122" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#eaf0ff">Midnight</text>
-  <text x="320" y="146" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#8792ad">Buy instantly - delivered in-game automatically.</text>
-  <g transform="translate(198,164)">
-    <rect width="112" height="26" rx="13" fill="#111726" stroke="rgba(120,150,255,.30)"/>
-    <circle cx="16" cy="13" r="4" fill="#22c55e"/>
-    <text x="28" y="17" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#eaf0ff">128 players</text>
-    <g transform="translate(120,0)">
-      <rect width="124" height="26" rx="13" fill="#111726" stroke="rgba(120,150,255,.30)"/>
-      <text x="12" y="17" font-family="monospace" font-size="11" fill="#eaf0ff">play.server.net</text>
-      <rect x="86" y="4" width="34" height="18" rx="9" fill="#3b5bdb"/>
-      <text x="103" y="16" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="800" fill="#fff">Copy</text>
-    </g>
-  </g>
-  
-  <g transform="translate(28,210)">
-    <rect width="176" height="164" rx="12" fill="#111726" stroke="rgba(120,150,255,.30)"/>
-    <defs>
-      <linearGradient id="ban-28" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#3b5bdb" stop-opacity="0.9"/>
-        <stop offset="1" stop-color="#111726"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="174" height="74" rx="12" fill="url(#ban-28)"/>
-    <rect x="1" y="40" width="174" height="35" fill="#111726" opacity="0"/>
-    <path d="M88 27 l11 11 -11 11 -11 -11 z" fill="#748ffc" opacity="0.85"/>
-    <rect x="16" y="92" width="96" height="10" rx="5" fill="#eaf0ff" opacity="0.85"/>
-    <rect x="16" y="112" width="52" height="12" rx="6" fill="#748ffc"/>
-    <rect x="16" y="134" width="144" height="18" rx="9" fill="#3b5bdb"/>
-  </g>
-  
-  <g transform="translate(232,210)">
-    <rect width="176" height="164" rx="12" fill="#111726" stroke="rgba(120,150,255,.30)"/>
-    <defs>
-      <linearGradient id="ban-232" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#3b5bdb" stop-opacity="0.9"/>
-        <stop offset="1" stop-color="#111726"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="174" height="74" rx="12" fill="url(#ban-232)"/>
-    <rect x="1" y="40" width="174" height="35" fill="#111726" opacity="0"/>
-    <path d="M88 27 l11 11 -11 11 -11 -11 z" fill="#748ffc" opacity="0.85"/>
-    <rect x="16" y="92" width="96" height="10" rx="5" fill="#eaf0ff" opacity="0.85"/>
-    <rect x="16" y="112" width="52" height="12" rx="6" fill="#748ffc"/>
-    <rect x="16" y="134" width="144" height="18" rx="9" fill="#3b5bdb"/>
-  </g>
-  
-  <g transform="translate(436,210)">
-    <rect width="176" height="164" rx="12" fill="#111726" stroke="rgba(120,150,255,.30)"/>
-    <defs>
-      <linearGradient id="ban-436" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#3b5bdb" stop-opacity="0.9"/>
-        <stop offset="1" stop-color="#111726"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="174" height="74" rx="12" fill="url(#ban-436)"/>
-    <rect x="1" y="40" width="174" height="35" fill="#111726" opacity="0"/>
-    <path d="M88 27 l11 11 -11 11 -11 -11 z" fill="#748ffc" opacity="0.85"/>
-    <rect x="16" y="92" width="96" height="10" rx="5" fill="#eaf0ff" opacity="0.85"/>
-    <rect x="16" y="112" width="52" height="12" rx="6" fill="#748ffc"/>
-    <rect x="16" y="134" width="144" height="18" rx="9" fill="#3b5bdb"/>
-  </g>
+<defs><radialGradient id="glow" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#ffb020" stop-opacity="0.55"/><stop offset="1" stop-color="#0a0f1c" stop-opacity="0"/></radialGradient>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb020"/><stop offset="1" stop-color="#ffc857"/></linearGradient></defs>
+<rect width="640" height="400" fill="#0a0f1c"/>
+<rect x="40" y="52" width="44" height="44" rx="12" fill="#ffb020"/>
+<text x="98" y="84" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800" fill="#eef1f8">Midnight</text>
+<rect x="98" y="104" width="150" height="10" rx="5" fill="#97a3bf" opacity="0.7"/>
+<rect x="98" y="126" width="120" height="22" rx="11" fill="#0f1729" stroke="#22304d"/>
+<rect x="28" y="196" width="184" height="180" rx="4" fill="#0f1729" stroke="#22304d"/>
+<rect x="40" y="208" width="160" height="70" rx="0" fill="#ffb020" opacity="0.28"/>
+<rect x="40" y="292" width="112" height="11" rx="5" fill="#eef1f8"/>
+<rect x="40" y="312" width="64" height="11" rx="5" fill="#ffc857"/>
+<rect x="40" y="338" width="160" height="26" rx="2" fill="#ffb020"/>
+<rect x="228" y="196" width="184" height="180" rx="4" fill="#0f1729" stroke="#22304d"/>
+<rect x="240" y="208" width="160" height="70" rx="0" fill="#ffb020" opacity="0.28"/>
+<rect x="240" y="292" width="112" height="11" rx="5" fill="#eef1f8"/>
+<rect x="240" y="312" width="64" height="11" rx="5" fill="#ffc857"/>
+<rect x="240" y="338" width="160" height="26" rx="2" fill="#ffb020"/>
+<rect x="428" y="196" width="184" height="180" rx="4" fill="#0f1729" stroke="#22304d"/>
+<rect x="440" y="208" width="160" height="70" rx="0" fill="#ffb020" opacity="0.28"/>
+<rect x="440" y="292" width="112" height="11" rx="5" fill="#eef1f8"/>
+<rect x="440" y="312" width="64" height="11" rx="5" fill="#ffc857"/>
+<rect x="440" y="338" width="160" height="26" rx="2" fill="#ffb020"/>
 </svg>

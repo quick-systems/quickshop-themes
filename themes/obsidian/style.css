@@ -1,0 +1,69 @@
+.qs-store{--qs-bg:#0a0908;--qs-fg:#f3ede1;--qs-muted:#a69d8d;--qs-card:#110f0d;--qs-border:#2f2920;--qs-accent:#c9a54c;--qs-accent-2:#dcc07a;--qs-accent-fg:#0a0908;--qs-success:#8fcf8a;--qs-warning:#e6c15a;--qs-danger:#f0897c;--qs-elevated:#181512;--qs-focus:#f0dfae}
+.qs-store .qs-btn::after{display:none}
+.qs-store .qs-wrap{max-width:1200px}
+.qs-store[data-header="bar"] .qs-header{padding-top:16px;padding-bottom:16px;margin-bottom:0;background:var(--qs-bg);border-bottom-color:var(--qs-border)}
+.qs-store[data-sticky="true"] .qs-header{backdrop-filter:none;-webkit-backdrop-filter:none}
+.qs-store[data-header="bar"] .qs-brand{column-gap:20px}
+.qs-store[data-header="bar"] .qs-logo{width:36px;height:36px;border-radius:50%;border:1px solid var(--qs-accent);padding:2px;background:var(--qs-bg)}
+.qs-store[data-header="bar"] .qs-title{font-size:clamp(17px,2vw,22px);text-transform:uppercase;letter-spacing:.24em;font-weight:400}
+.qs-store[data-header="bar"] .qs-sub{font-size:12px;letter-spacing:.06em;padding-left:20px;border-left:1px solid var(--qs-border)}
+.qs-store .qs-players,.qs-store .qs-ip{border-radius:0;background:transparent;border-color:var(--qs-border);font-weight:500;letter-spacing:.04em}
+.qs-store .qs-players{border:0}
+.qs-store .qs-live-dot{background:var(--qs-accent);animation:none;width:6px;height:6px}
+.qs-store .qs-ip-tag{border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:9px;font-weight:600}
+.qs-store .qs-section-motd{padding-top:48px}
+.qs-store .qs-motd{text-align:center;border-radius:0;border-width:1px 0;padding:40px 24px}
+.qs-store .qs-motd-highlight,.qs-store .qs-motd-title,.qs-store .qs-motd-body,.qs-store .qs-motd-links{align-self:center}
+.qs-store .qs-motd-highlight{border-radius:0;text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:600;padding:6px 14px}
+.qs-store .qs-motd-title{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.01em}
+.qs-store .qs-motd-body{max-width:54ch;color:var(--qs-muted)}
+.qs-store .qs-motd-notice{align-self:center;border-left:0;background:transparent;padding:0;text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+.qs-store .qs-motd-link{border-radius:0;text-transform:uppercase;letter-spacing:.2em;font-size:11px;border-color:var(--qs-accent-2);color:var(--qs-accent-2);background:transparent;padding:10px 20px}
+.qs-store .qs-motd-link:hover{background:var(--qs-accent-2);color:var(--qs-bg)}
+.qs-store .qs-redeem{margin-top:24px}
+.qs-store .qs-redeem button{border-radius:0;border:0;padding:6px 0;text-transform:uppercase;letter-spacing:.18em;font-size:11px;text-decoration:underline;text-underline-offset:6px}
+.qs-store[data-nav="tabs"] .qs-tabs{justify-content:center;gap:36px;border-bottom:0;padding-top:12px}
+.qs-store[data-nav="tabs"] .qs-tab{padding:10px 0;text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:600;border-bottom-width:1px}
+.qs-store[data-nav="tabs"] .qs-tab.active{color:var(--qs-accent-2);border-bottom-color:var(--qs-accent-2)}
+.qs-store .qs-grid{padding-top:32px;row-gap:40px}
+.qs-store .qs-card{border-radius:0;background:transparent}
+.qs-store .qs-card:hover{transform:none}
+.qs-store .qs-card-media{aspect-ratio:4/3;background:radial-gradient(60% 70% at 50% 45%,color-mix(in srgb,var(--qs-accent) 10%,var(--qs-card)),var(--qs-card));box-shadow:inset 0 0 0 1px var(--qs-border),inset 0 0 0 12px var(--qs-card),inset 0 0 0 13px color-mix(in srgb,var(--qs-accent) 28%,var(--qs-card))}
+.qs-store .qs-card-media .qs-ph{color:var(--qs-accent-2);font-size:20px}
+.qs-store .qs-card-body{align-items:center;text-align:center;padding:22px 8px 6px;gap:6px}
+.qs-store .qs-card-name{font-size:15px;font-weight:500;text-transform:uppercase;letter-spacing:.16em}
+.qs-store .qs-card-price{font-size:15px;font-weight:400;letter-spacing:.06em}
+.qs-store .qs-buy{align-self:stretch;max-width:280px;margin-left:auto;margin-right:auto;width:100%}
+.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-card-media{aspect-ratio:auto}
+.qs-store .qs-btn{border-radius:0;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:600;padding:14px}
+.qs-store[data-button="outline"] .qs-btn:hover{background:var(--qs-accent-2);color:var(--qs-bg)}
+.qs-store .qs-btn-ghost{border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:11px}
+.qs-store .qs-qty{border-radius:0}
+.qs-store .qs-top{margin-top:32px}
+.qs-store .qs-top h2{text-align:center;font-weight:400;font-size:30px;letter-spacing:-.01em}
+.qs-store .qs-top-grid{gap:0;border-top:1px solid var(--qs-border)}
+.qs-store .qs-top-card{border-radius:0;background:transparent;border-width:0 1px 1px 0;padding:18px}
+.qs-store .qs-top-card:hover{transform:none;box-shadow:none;border-color:var(--qs-border);background:var(--qs-card)}
+.qs-store .qs-head img{border-radius:50%;filter:grayscale(.4)}
+.qs-store .qs-rank{border-radius:50%;background:var(--qs-bg);color:var(--qs-accent-2);border:1px solid var(--qs-accent-2)}
+.qs-store .qs-top-name{font-weight:500;letter-spacing:.04em}
+.qs-store .qs-top-amt{font-weight:500}
+.qs-store .qs-modal{border-radius:0}
+.qs-store .qs-modal h3,.qs-store .qs-drawer h3{font-weight:400;letter-spacing:.01em}
+.qs-store .qs-fab{border-radius:0;text-transform:uppercase;letter-spacing:.2em;font-size:11px;padding:16px 24px;box-shadow:0 16px 40px -16px rgba(0,0,0,.8)}
+.qs-store .qs-fab-badge{border-radius:0}
+.qs-store[data-scheme="light"] .qs-fab{box-shadow:0 16px 40px -16px rgba(0,0,0,.4)}
+@media (prefers-reduced-motion:no-preference){
+.qs-store .qs-card-media{transition:opacity .5s ease}
+.qs-store .qs-card:hover .qs-card-media{opacity:.86}
+}
+@media (max-width:768px){
+.qs-store[data-header="bar"] .qs-sub{border-left:0;padding-left:0;flex-basis:100%;order:3}
+.qs-store[data-header="bar"] .qs-net{order:4;margin-left:0;justify-content:flex-start}
+.qs-store[data-header="bar"] .qs-title{letter-spacing:.16em}
+.qs-store[data-nav="tabs"] .qs-tabs{justify-content:flex-start;gap:24px}
+}
+@media (prefers-reduced-motion:reduce){
+.qs-store .qs-card,.qs-store .qs-mode-card,.qs-store .qs-top-card,.qs-store .qs-btn,.qs-store .qs-card-media img{transition:none}
+.qs-store .qs-card:hover,.qs-store .qs-mode-card:hover,.qs-store .qs-top-card:hover,.qs-store .qs-card:hover .qs-card-media img,.qs-store .qs-btn:active{transform:none}
+}

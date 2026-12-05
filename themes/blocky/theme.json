@@ -3,8 +3,8 @@
   "meta": {
     "name": "Blocky",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Pixel survival look: grass topped dirt blocks, hard shadows and square buttons.",
+    "version": "2.0.0",
+    "description": "Minecraft native: pixel type, a grass block banner, bevelled inventory slots, item tooltips and hard pixel shadows.",
     "tags": [
       "dark",
       "pixel",
@@ -14,22 +14,29 @@
   },
   "tokens": {
     "colors": {
-      "bg": "#1b1610",
-      "fg": "#fbf3df",
-      "muted": "#cbb994",
-      "card": "#2a2118",
-      "border": "#4a3a28",
-      "accent": "#5fa83a",
-      "accent2": "#9be15d",
-      "accentFg": "#0c1a05",
-      "success": "#7bd23f",
+      "bg": "#1d1710",
+      "fg": "#f8f1de",
+      "muted": "#cdbd99",
+      "card": "#2c2318",
+      "border": "#0c0905",
+      "accent": "#5aa236",
+      "accent2": "#9be064",
+      "accentFg": "#0b1904",
+      "success": "#80d644",
       "warning": "#f2c14e",
-      "danger": "#ff6b5b"
+      "danger": "#ff7a68",
+      "elevated": "#3b2e20",
+      "focus": "#ffe066"
+    },
+    "palette": {
+      "name": "Overworld",
+      "scheme": "dark"
     },
     "typography": {
-      "family": "mono",
-      "baseSize": 15,
-      "headingWeight": 800,
+      "family": "pixel",
+      "headingFamily": "pixel",
+      "baseSize": 16,
+      "headingWeight": 700,
       "letterSpacing": 0.02
     },
     "radius": {
@@ -45,7 +52,8 @@
       "scale": "compact"
     },
     "motion": {
-      "entrance": false
+      "entrance": false,
+      "level": "none"
     }
   },
   "layout": {
@@ -57,6 +65,7 @@
       "style": "banner"
     },
     "products": {
+      "layout": "grid",
       "columns": 3,
       "gap": 14,
       "cardStyle": "solid"
@@ -71,8 +80,8 @@
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
     ],
     "banners": {
@@ -104,5 +113,67 @@
       "columns": 2,
       "headerStyle": "centered"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "scheme": "light",
+      "colors": {
+        "bg": "#c6c6c6",
+        "fg": "#1b1b1b",
+        "muted": "#3c3c3c",
+        "card": "#dadada",
+        "border": "#1b1b1b",
+        "accent": "#2e5a1c",
+        "accent2": "#1d4b85",
+        "accentFg": "#ffffff",
+        "success": "#135013",
+        "warning": "#674100",
+        "danger": "#8a1111",
+        "elevated": "#e4e4e4",
+        "focus": "#1d4b85"
+      }
+    },
+    {
+      "id": "nether",
+      "name": "Nether",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#1b0b0b",
+        "fg": "#fbe9e2",
+        "muted": "#d4aa9f",
+        "card": "#2b1210",
+        "border": "#070202",
+        "accent": "#e0581f",
+        "accent2": "#ffb347",
+        "accentFg": "#1c0702",
+        "success": "#86d94c",
+        "warning": "#ffcf4a",
+        "danger": "#ff8079",
+        "elevated": "#3d1916",
+        "focus": "#ffe07a"
+      }
+    },
+    {
+      "id": "the-end",
+      "name": "The End",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#110e1b",
+        "fg": "#f4f2d8",
+        "muted": "#c0b9d9",
+        "card": "#1c172d",
+        "border": "#04030a",
+        "accent": "#b98ad8",
+        "accent2": "#e5eaa2",
+        "accentFg": "#1a0e25",
+        "success": "#74e8ba",
+        "warning": "#f3d66c",
+        "danger": "#ff8f8f",
+        "elevated": "#29213f",
+        "focus": "#62dcc9"
+      }
+    }
+  ]
 }

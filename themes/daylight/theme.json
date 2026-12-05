@@ -3,59 +3,69 @@
   "meta": {
     "name": "Daylight",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Crisp light storefront with a sticky top bar, live server stats and calm blue accents.",
+    "version": "2.0.0",
+    "description": "Clean product store: a solid announcement panel, a featured product up top and quiet white cards with soft shadows.",
     "tags": [
       "light",
       "clean",
+      "minimal",
       "blue"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#f6f7fb",
-      "fg": "#0f172a",
-      "muted": "#526075",
+      "bg": "#f6f7f9",
+      "fg": "#0e1420",
+      "muted": "#535d6c",
       "card": "#ffffff",
-      "border": "rgba(15,23,42,.10)",
-      "accent": "#2563eb",
-      "accent2": "#1d4ed8",
+      "border": "#e1e5eb",
+      "accent": "#2557d6",
+      "accent2": "#1f4fc4",
       "accentFg": "#ffffff",
       "success": "#15803d",
-      "warning": "#b45309",
-      "danger": "#dc2626"
+      "warning": "#a45207",
+      "danger": "#c21f1f",
+      "elevated": "#ffffff",
+      "focus": "#2557d6"
+    },
+    "palette": {
+      "name": "Daylight",
+      "scheme": "light"
     },
     "typography": {
       "family": "geist",
+      "headingFamily": "geist",
       "baseSize": 16,
-      "headingWeight": 800,
-      "letterSpacing": -0.03
+      "headingWeight": 700,
+      "letterSpacing": -0.04
     },
     "radius": {
-      "card": 16,
+      "card": 12,
       "button": 10,
       "input": 10
     },
     "shadow": {
       "card": "sm",
-      "button": "sm"
+      "button": "none"
     },
     "spacing": {
       "scale": "normal"
     },
     "motion": {
-      "entrance": false
+      "entrance": true,
+      "level": "subtle"
     }
   },
   "layout": {
     "header": {
       "style": "classic",
-      "sticky": true
+      "sticky": false
     },
     "hero": {
-      "style": "minimal"
+      "style": "banner"
     },
     "products": {
+      "layout": "feature",
       "columns": 3,
       "gap": 20,
       "cardStyle": "solid"
@@ -67,10 +77,11 @@
       "style": "columns"
     },
     "sections": [
+      "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
     ],
     "banners": {
@@ -97,10 +108,72 @@
     }
   },
   "responsive": {
-    "breakpoint": 768,
+    "breakpoint": 640,
     "mobile": {
       "columns": 1,
-      "headerStyle": "centered"
+      "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0f1115",
+        "fg": "#eef1f5",
+        "muted": "#9ba4b3",
+        "card": "#171a20",
+        "border": "#2a2f38",
+        "accent": "#5b8cff",
+        "accent2": "#8ab0ff",
+        "accentFg": "#061230",
+        "success": "#4ade80",
+        "warning": "#fbbf24",
+        "danger": "#f88b8b",
+        "elevated": "#1d2128",
+        "focus": "#b4cdff"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f3f8f5",
+        "fg": "#0c1a14",
+        "muted": "#4b6158",
+        "card": "#ffffff",
+        "border": "#dbe7e1",
+        "accent": "#0d7350",
+        "accent2": "#0b6646",
+        "accentFg": "#ffffff",
+        "success": "#167a3b",
+        "warning": "#9a5807",
+        "danger": "#c0281b",
+        "elevated": "#ffffff",
+        "focus": "#0d7350"
+      }
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "scheme": "light",
+      "colors": {
+        "bg": "#fbf7f4",
+        "fg": "#1c1210",
+        "muted": "#65534d",
+        "card": "#ffffff",
+        "border": "#eee2da",
+        "accent": "#c4381c",
+        "accent2": "#ad3119",
+        "accentFg": "#ffffff",
+        "success": "#17793b",
+        "warning": "#925706",
+        "danger": "#b3141f",
+        "elevated": "#ffffff",
+        "focus": "#7c2412"
+      }
+    }
+  ]
 }

@@ -3,49 +3,57 @@
   "meta": {
     "name": "Lagoon",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Deep ocean blues with glassy cards, a wave lit hero and big two column tiles.",
+    "version": "2.0.0",
+    "description": "Coastal surf club brochure: sand white pages, a flat sunset poster beside the name and big rounded two column tiles.",
     "tags": [
-      "dark",
+      "light",
       "ocean",
-      "blue",
-      "glass"
+      "travel",
+      "rounded"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#03162a",
-      "fg": "#e8f7ff",
-      "muted": "#8fb4c9",
-      "card": "#082640",
-      "border": "rgba(103,232,249,.18)",
-      "accent": "#22d3ee",
-      "accent2": "#67e8f9",
-      "accentFg": "#032031",
-      "success": "#34d399",
-      "warning": "#fbbf24",
-      "danger": "#fb7185"
+      "bg": "#fcf7ee",
+      "fg": "#0b2a33",
+      "muted": "#48636c",
+      "card": "#ffffff",
+      "border": "#eadfcb",
+      "accent": "#00707c",
+      "accent2": "#c23f1f",
+      "accentFg": "#ffffff",
+      "success": "#12765a",
+      "warning": "#875400",
+      "danger": "#b02317",
+      "elevated": "#ffffff",
+      "focus": "#c23f1f"
+    },
+    "palette": {
+      "name": "Sandbar",
+      "scheme": "light"
     },
     "typography": {
       "family": "rounded",
+      "headingFamily": "rounded",
       "baseSize": 16,
-      "headingWeight": 800,
-      "letterSpacing": -0.02
+      "headingWeight": 900,
+      "letterSpacing": -0.03
     },
     "radius": {
-      "card": 22,
+      "card": 26,
       "button": 16,
       "input": 16
     },
     "shadow": {
-      "card": "lg",
-      "button": "glow"
+      "card": "none",
+      "button": "none"
     },
     "spacing": {
-      "scale": "normal"
+      "scale": "relaxed"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "lively"
     }
   },
   "layout": {
@@ -54,15 +62,16 @@
       "sticky": false
     },
     "hero": {
-      "style": "gradient"
+      "style": "split"
     },
     "products": {
+      "layout": "grid",
       "columns": 2,
       "gap": 24,
-      "cardStyle": "glass"
+      "cardStyle": "solid"
     },
     "navigation": {
-      "style": "sidebar"
+      "style": "pills"
     },
     "footer": {
       "style": "columns"
@@ -70,13 +79,13 @@
     "sections": [
       "info",
       "network",
-      "motd",
       "products",
       "categories",
+      "motd",
       "topBuyers"
     ],
     "banners": {
-      "style": "inline"
+      "style": "full"
     }
   },
   "components": {
@@ -92,17 +101,79 @@
       "showPriceBadge": true
     },
     "badge": {
-      "style": "soft"
+      "style": "solid"
     },
     "notice": {
-      "variant": "soft"
+      "variant": "solid"
     }
   },
   "responsive": {
     "breakpoint": 768,
     "mobile": {
       "columns": 1,
-      "headerStyle": "centered"
+      "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "deep-water",
+      "name": "Deep Water",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#04151c",
+        "fg": "#e3f5f6",
+        "muted": "#92b4ba",
+        "card": "#08212a",
+        "border": "#174353",
+        "accent": "#2ec4c4",
+        "accent2": "#ffa07f",
+        "accentFg": "#03191c",
+        "success": "#5fe0bf",
+        "warning": "#fcd34d",
+        "danger": "#ff9a9a",
+        "elevated": "#0c2a35",
+        "focus": "#ffd166"
+      }
+    },
+    {
+      "id": "sunset-pier",
+      "name": "Sunset Pier",
+      "scheme": "light",
+      "colors": {
+        "bg": "#fff3e8",
+        "fg": "#3a1a12",
+        "muted": "#73503f",
+        "card": "#ffffff",
+        "border": "#f0d6c2",
+        "accent": "#ad3558",
+        "accent2": "#8c3a1d",
+        "accentFg": "#ffffff",
+        "success": "#1e7244",
+        "warning": "#865000",
+        "danger": "#a81c16",
+        "elevated": "#ffffff",
+        "focus": "#ad3558"
+      }
+    },
+    {
+      "id": "mangrove",
+      "name": "Mangrove",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0f1a16",
+        "fg": "#eaf3ec",
+        "muted": "#9fb5a7",
+        "card": "#15241e",
+        "border": "#2b4339",
+        "accent": "#e7c56b",
+        "accent2": "#80dcc1",
+        "accentFg": "#1a1405",
+        "success": "#8fe3a8",
+        "warning": "#f0c75e",
+        "danger": "#ff9d8c",
+        "elevated": "#1a2c25",
+        "focus": "#f4e3a1"
+      }
+    }
+  ]
 }

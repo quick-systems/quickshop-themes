@@ -12,6 +12,8 @@ const MAX_PNG = 1024 * 1024;
 const MAX_SVG = 512 * 1024;
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 const PREVIEW_NAME = /^0[1-5]\.png$/;
+const PALETTE_FOLDER = "palettes";
+const PALETTE_COVER = /^([a-z0-9][a-z0-9-]{0,23})\.png$/;
 const MIN_SIDE = 200;
 const MAX_SIDE = 4096;
 const FORBIDDEN_CSS = /<|\\|@import|@namespace|@font-face|url\s*\(|image-set\s*\(|image\s*\(|cross-fade\s*\(|element\s*\(|expression\s*\(|-moz-binding|behavior\s*:|javascript:/i;
@@ -92,6 +94,7 @@ async function checkTheme(dir, slug) {
     return fail(jsonFile, `theme.json is not valid JSON: ${error.message}`);
   }
   if (!theme || typeof theme !== "object" || Array.isArray(theme)) return fail(jsonFile, "theme.json must be an object");
+  const paletteIds = Array.isArray(theme.palettes) ? theme.palettes.map((palette) => palette?.id).filter((id) => typeof id === "string") : [];
   const css = await readCss(cssFile);
   if (theme.schemaVersion === 2) {
     const meta = theme.meta || {};
@@ -108,9 +111,36 @@ async function checkTheme(dir, slug) {
   } else {
     fail(jsonFile, `unsupported schemaVersion ${theme.schemaVersion}`);
   }
+  return paletteIds;
 }
 
-async function checkPreviews(dir, slug) {
+async function checkPaletteCovers(previewsDir, paletteIds) {
+  const folder = join(previewsDir, PALETTE_FOLDER);
+  const info = await stat(folder).catch(() => null);
+  if (!info) return 0;
+  if (!info.isDirectory()) {
+    fail(folder, `previews/${PALETTE_FOLDER} must be a folder`);
+    return 0;
+  }
+  let count = 0;
+  for (const name of (await readdir(folder)).filter((entry) => !entry.startsWith("."))) {
+    const file = join(folder, name);
+    const match = PALETTE_COVER.exec(name);
+    if (!match || match[1] === "default") {
+      fail(file, "palette covers must be named <palette id>.png");
+      continue;
+    }
+    if (!paletteIds.includes(match[1])) {
+      fail(file, `palette cover ${name} does not match a palette id in theme.json`);
+      continue;
+    }
+    await checkPng(file, await stat(file));
+    count += 1;
+  }
+  return count;
+}
+
+async function checkPreviews(dir, slug, paletteIds = []) {
   const previewsDir = join(dir, "previews");
   const svg = join(dir, "preview.svg");
   const png = join(dir, "preview.png");
@@ -126,7 +156,7 @@ async function checkPreviews(dir, slug) {
     if (!svgInfo && !pngInfo) fail(dir, "a theme needs preview.svg, preview.png or a previews folder");
     return;
   }
-  const images = list.filter((name) => !name.startsWith("."));
+  const images = list.filter((name) => !name.startsWith(".") && name !== PALETTE_FOLDER);
   for (const name of images) if (!PREVIEW_NAME.test(name)) fail(join(previewsDir, name), "preview files must be named 01.png to 05.png");
   const valid = images.filter((name) => PREVIEW_NAME.test(name)).sort();
   if (valid.length < 3 || valid.length > 5) fail(previewsDir, `a previews folder needs 3 to 5 images, found ${valid.length}`);
@@ -137,7 +167,8 @@ async function checkPreviews(dir, slug) {
     const file = join(previewsDir, name);
     await checkPng(file, await stat(file));
   }
-  notes.push(`${slug}: ${valid.length} previews`);
+  const covers = await checkPaletteCovers(previewsDir, paletteIds);
+  notes.push(`${slug}: ${valid.length} previews${covers ? `, ${covers} palette covers` : ""}`);
 }
 
 async function checkPng(file, info) {
@@ -163,8 +194,8 @@ async function main() {
     for (const name of await readdir(dir)) {
       if (!name.startsWith(".") && !ALLOWED_FILES.has(name)) fail(join(dir, name), "unexpected file in a theme folder");
     }
-    await checkTheme(dir, slug);
-    await checkPreviews(dir, slug);
+    const paletteIds = await checkTheme(dir, slug);
+    await checkPreviews(dir, slug, paletteIds ?? []);
   }
   for (const note of notes) console.log(note);
   const root = new URL("../../", import.meta.url).pathname;

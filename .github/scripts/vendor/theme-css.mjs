@@ -1,5 +1,7 @@
 import {
+  DATA_ATTRIBUTE_PATTERNS,
   DATA_ATTRIBUTES,
+  DEFAULT_PALETTE_ID,
   DOM_CONTRACT,
   FONT_STACKS,
   PROTECTED_CLASSES,
@@ -8,7 +10,7 @@ import {
   STORE_CLASSES,
 } from "./theme-contract.mjs";
 
-export { DATA_ATTRIBUTES, DOM_CONTRACT, PROTECTED_CLASSES, SELECTOR_ELEMENTS, STORE_CLASSES };
+export { DATA_ATTRIBUTE_PATTERNS, DATA_ATTRIBUTES, DOM_CONTRACT, PROTECTED_CLASSES, SELECTOR_ELEMENTS, STORE_CLASSES };
 
 export const MAX_THEME_CSS = 64 * 1024;
 export const CSS_LIMITS = {
@@ -346,8 +348,9 @@ function parseCompound(text, pos, info) {
       const name = match[1];
       const value = match[2] ?? match[3] ?? match[4];
       const allowed = Object.hasOwn(DATA_ATTRIBUTES, name) ? DATA_ATTRIBUTES[name].map(String) : null;
-      if (!allowed) return { error: `attribute ${name} is not part of the storefront DOM contract` };
-      if (!allowed.includes(value)) return { error: `value "${value}" is not allowed for ${name}` };
+      const pattern = Object.hasOwn(DATA_ATTRIBUTE_PATTERNS, name) ? DATA_ATTRIBUTE_PATTERNS[name] : null;
+      if (!allowed && !pattern) return { error: `attribute ${name} is not part of the storefront DOM contract` };
+      if (allowed ? !allowed.includes(value) : !pattern.test(value)) return { error: `value "${value}" is not allowed for ${name}` };
       items.push({ type: "attr", text: `[${name}="${value}"]` });
       pos = close + 1;
     } else if (ch === ":") {
@@ -767,7 +770,10 @@ const COLOR_VARS = [
   ["bg", "--qs-bg"], ["fg", "--qs-fg"], ["muted", "--qs-muted"], ["card", "--qs-card"], ["border", "--qs-border"],
   ["accent", "--qs-accent"], ["accent2", "--qs-accent-2"], ["accentFg", "--qs-accent-fg"],
   ["success", "--qs-success"], ["warning", "--qs-warning"], ["danger", "--qs-danger"],
+  ["elevated", "--qs-elevated"], ["focus", "--qs-focus"],
 ];
+const DERIVED_COLORS = { elevated: "var(--qs-card)", focus: "var(--qs-accent-2)" };
+const SCHEMES = new Set(["dark", "light"]);
 const SHADOWS = {
   none: "none",
   sm: "0 1px 3px rgba(0,0,0,.25)",
@@ -781,6 +787,20 @@ const px = (value, min, max) => {
   return Number.isFinite(n) && n >= min && n <= max ? `${Math.round(n)}px` : null;
 };
 
+function activePaletteId(theme) {
+  const id = theme?.activePalette?.id;
+  return typeof id === "string" && id !== DEFAULT_PALETTE_ID && DATA_ATTRIBUTE_PATTERNS["data-palette"].test(id) ? id : null;
+}
+
+export function colorScheme(theme) {
+  const scheme = theme?.activePalette ? theme.activePalette.scheme : theme?.tokens?.palette?.scheme;
+  return SCHEMES.has(scheme) ? scheme : null;
+}
+
+function fontStack(family) {
+  return typeof family === "string" && Object.hasOwn(FONT_STACKS, family) ? FONT_STACKS[family] : null;
+}
+
 export function tokensCss(theme) {
   const tokens = theme?.tokens ?? {};
   const vars = [];
@@ -788,10 +808,12 @@ export function tokensCss(theme) {
     if (value !== null && value !== undefined) vars.push(`${name}:${value}`);
   };
   for (const [key, name] of COLOR_VARS) push(name, safeColor(tokens.colors?.[key]));
+  push("--qs-header-bg", activePaletteId(theme) ? null : safeColor(tokens.colors?.elevated));
   push("--qs-radius", px(tokens.radius?.card, 0, 40));
   push("--qs-btn-radius", px(tokens.radius?.button, 0, 40));
   push("--qs-input-radius", px(tokens.radius?.input, 0, 40));
-  push("--qs-font", Object.hasOwn(FONT_STACKS, tokens.typography?.family ?? "") ? FONT_STACKS[tokens.typography.family] : null);
+  push("--qs-font", fontStack(tokens.typography?.family));
+  push("--qs-heading-font", fontStack(tokens.typography?.headingFamily));
   push("--qs-font-size", px(tokens.typography?.baseSize, 12, 20));
   const weight = Number(tokens.typography?.headingWeight);
   push("--qs-heading-weight", [400, 500, 600, 700, 800, 900].includes(weight) ? String(weight) : null);
@@ -800,7 +822,24 @@ export function tokensCss(theme) {
   push("--qs-card-shadow", Object.hasOwn(SHADOWS, tokens.shadow?.card ?? "") ? SHADOWS[tokens.shadow.card] : null);
   push("--qs-btn-shadow", Object.hasOwn(SHADOWS, tokens.shadow?.button ?? "") ? SHADOWS[tokens.shadow.button] : null);
   push("--qs-grid-gap", px(theme?.layout?.products?.gap, 8, 32));
+  push("color-scheme", colorScheme(theme));
   return vars.length ? `.qs-store{${vars.join(";")}}` : "";
+}
+
+export function paletteCss(theme) {
+  const id = activePaletteId(theme);
+  if (!id) return "";
+  const colors = theme?.tokens?.colors ?? {};
+  const vars = [];
+  for (const [key, name] of COLOR_VARS) {
+    const value = safeColor(colors[key]) ?? DERIVED_COLORS[key] ?? null;
+    if (value) vars.push(`${name}:${value}`);
+  }
+  const header = theme.activePalette.raised ? safeColor(colors.elevated) : safeColor(colors.bg);
+  if (header) vars.push(`--qs-header-bg:${header}`);
+  const scheme = colorScheme(theme);
+  if (scheme) vars.push(`color-scheme:${scheme}`);
+  return vars.length ? `.qs-store[data-palette="${id}"]{${vars.join(";")}}` : "";
 }
 
 const HEADER_RULES = {
@@ -810,6 +849,8 @@ const HEADER_RULES = {
     `${p} .qs-header{text-align:center}${p} .qs-brand{display:block}${p} .qs-logo{width:96px;height:96px;border-radius:26px}${p} .qs-title{margin:24px 0 0}${p} .qs-net{justify-content:center}`,
   minimal: (p) =>
     `${p} .qs-header{padding:32px 0 16px}${p} .qs-logo{width:56px;height:56px;border-radius:16px;box-shadow:none}${p} .qs-title{font-size:clamp(24px,4vw,32px);margin-top:12px}`,
+  bar: (p) =>
+    `${p} .qs-header{text-align:left;padding:12px 0;margin-bottom:8px}${p} .qs-brand{display:flex;flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:6px}${p} .qs-logo{width:40px;height:40px;border-radius:12px;box-shadow:none}${p} .qs-title{margin:0;font-size:clamp(19px,2.4vw,24px);line-height:1.2}${p} .qs-sub{margin:0;font-size:13px}${p} .qs-net{margin:0 0 0 auto;justify-content:flex-end}${p} .qs-players,${p} .qs-ip{padding-top:5px;padding-bottom:5px}`,
 };
 
 export function responsiveCss(theme) {
@@ -826,7 +867,7 @@ export function responsiveCss(theme) {
 
 export function themeCss(theme) {
   const custom = checkCustomCss(theme?.customCss ?? "");
-  return [tokensCss(theme), responsiveCss(theme), custom.ok ? custom.rendered : ""].filter(Boolean).join("\n");
+  return [tokensCss(theme), responsiveCss(theme), custom.ok ? custom.rendered : "", paletteCss(theme)].filter(Boolean).join("\n");
 }
 
 export function storeRootProps(theme) {
@@ -841,6 +882,7 @@ export function storeRootProps(theme) {
     "data-header": layout.header?.style,
     "data-sticky": layout.header?.sticky ? "true" : undefined,
     "data-hero": layout.hero?.style,
+    "data-products": layout.products?.layout,
     "data-cols": layout.products?.columns === undefined ? undefined : String(layout.products.columns),
     "data-cards": layout.products?.cardStyle,
     "data-nav": layout.navigation?.style,
@@ -854,14 +896,18 @@ export function storeRootProps(theme) {
     "data-badge": components.badge?.style,
     "data-notice": components.notice?.variant,
     "data-spacing": t.tokens?.spacing?.scale,
+    "data-motion": t.tokens?.motion?.level,
     "data-m-cols": mobile.columns === 1 || mobile.columns === 2 ? String(mobile.columns) : undefined,
     "data-m-header": Object.hasOwn(HEADER_RULES, mobile.headerStyle ?? "") ? mobile.headerStyle : undefined,
+    "data-scheme": colorScheme(t) ?? undefined,
   };
   const attributes = {};
   for (const [name, value] of Object.entries(attrs)) {
     if (value === undefined || value === null) continue;
     if (DATA_ATTRIBUTES[name]?.map(String).includes(String(value))) attributes[name] = String(value);
   }
+  const palette = t.activePalette?.id;
+  if (typeof palette === "string" && DATA_ATTRIBUTE_PATTERNS["data-palette"].test(palette)) attributes["data-palette"] = palette;
   return { className: classes.join(" "), attributes };
 }
 
@@ -870,7 +916,7 @@ export const VARIANT_CSS = [
   '.qs-store[data-spacing="relaxed"] .qs-header{padding:96px 0 36px}.qs-store[data-spacing="relaxed"] .qs-card-body{padding:20px}.qs-store[data-spacing="relaxed"] .qs-top{margin:16px 0 56px}',
   HEADER_RULES.classic('.qs-store[data-header="classic"]'),
   HEADER_RULES.minimal('.qs-store[data-header="minimal"]'),
-  '.qs-store[data-sticky="true"] .qs-header{position:sticky;top:0;z-index:20;padding-top:14px;padding-bottom:14px;background:color-mix(in srgb,var(--qs-bg) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}',
+  '.qs-store[data-sticky="true"] .qs-header{position:sticky;top:0;z-index:20;padding-top:14px;padding-bottom:14px;background:color-mix(in srgb,var(--qs-header-bg,var(--qs-bg)) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}',
   '.qs-store[data-sticky="true"] .qs-logo{width:44px;height:44px;border-radius:12px}.qs-store[data-sticky="true"] .qs-title{font-size:clamp(22px,3vw,28px);margin-top:8px}',
   '.qs-store[data-hero="banner"] .qs-header{margin-top:24px;padding:48px 24px;border-radius:var(--qs-radius);background:linear-gradient(135deg,var(--qs-accent),var(--qs-accent-2));color:var(--qs-accent-fg)}',
   '.qs-store[data-hero="banner"] .qs-sub{color:color-mix(in srgb,var(--qs-accent-fg) 82%,transparent)}.qs-store[data-hero="banner"] .qs-title{color:var(--qs-accent-fg)}',
@@ -897,4 +943,14 @@ export const VARIANT_CSS = [
   '.qs-store[data-badge="soft"] .qs-ip-tag,.qs-store[data-badge="soft"] .qs-price-badge{background:color-mix(in srgb,var(--qs-accent) 24%,var(--qs-card));color:var(--qs-fg)}',
   '.qs-store[data-badge="outline"] .qs-ip-tag,.qs-store[data-badge="outline"] .qs-price-badge{background:var(--qs-card);border:1px solid var(--qs-accent-2);color:var(--qs-accent-2)}',
   '.qs-store[data-notice="solid"] .qs-banner{background:var(--qs-accent);color:var(--qs-accent-fg);border-color:transparent}.qs-store[data-notice="outline"] .qs-banner{background:transparent}',
+  '.qs-store[data-hero="poster"] .qs-header{padding-top:clamp(56px,9vw,120px);padding-bottom:36px}.qs-store[data-hero="poster"] .qs-title{font-size:clamp(44px,8.5vw,108px);line-height:.94;letter-spacing:var(--qs-heading-tracking,-.04em);overflow-wrap:anywhere}',
+  '.qs-store[data-hero="poster"] .qs-title::after{content:"";display:block;width:88px;height:6px;margin:22px 0 0;border-radius:3px;background:var(--qs-accent)}.qs-store[data-hero="poster"][data-header="centered"] .qs-title::after{margin-left:auto;margin-right:auto}.qs-store[data-hero="poster"] .qs-sub{font-size:clamp(16px,1.8vw,20px);margin-top:18px}',
+  '.qs-store[data-hero="none"] .qs-header{padding-top:28px;padding-bottom:4px}.qs-store[data-hero="none"] .qs-logo{width:56px;height:56px;border-radius:16px;box-shadow:none}.qs-store[data-hero="none"] .qs-title{font-size:clamp(24px,3.6vw,34px);margin-top:12px}',
+  HEADER_RULES.bar('.qs-store[data-header="bar"]'),
+  '.qs-store[data-header="bar"] .qs-header{display:block;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);border-radius:0;background:color-mix(in srgb,var(--qs-elevated,var(--qs-card)) 92%,transparent);border-bottom:1px solid var(--qs-border)}.qs-store[data-header="bar"] .qs-hero-art{display:none}.qs-store[data-header="bar"] .qs-header::before{display:none}',
+  '.qs-store[data-products="list"] .qs-grid{grid-template-columns:minmax(0,1fr)}.qs-store[data-products="list"] .qs-card{flex-direction:row;align-items:stretch}.qs-store[data-products="list"] .qs-card-media{flex:0 0 clamp(96px,24%,220px);width:auto;aspect-ratio:auto;min-height:108px}',
+  '.qs-store[data-products="list"] .qs-card-body{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;column-gap:20px;row-gap:4px}.qs-store[data-products="list"] .qs-card-name,.qs-store[data-products="list"] .qs-card-price{grid-column:1}.qs-store[data-products="list"] .qs-buy{grid-column:2;grid-row:1 / span 2;margin:0;padding:0;min-width:168px}',
+  '@media (max-width:560px){.qs-store[data-products="list"] .qs-card-body{grid-template-columns:minmax(0,1fr)}.qs-store[data-products="list"] .qs-buy{grid-column:1;grid-row:auto;padding-top:10px;min-width:0}.qs-store[data-products="list"] .qs-card-media{flex-basis:92px}}',
+  '.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child{grid-column:1 / -1}',
+  '@media (min-width:720px){.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child{flex-direction:row;min-height:280px}.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-card-media{flex:0 0 58%;aspect-ratio:auto}.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-card-body{padding:32px;justify-content:center;gap:10px}.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-card-name{font-family:var(--qs-heading-font,var(--qs-font,inherit));font-size:clamp(22px,2.6vw,32px);font-weight:var(--qs-heading-weight,900);letter-spacing:var(--qs-heading-tracking,-.02em)}.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-card-price{font-size:24px}.qs-store[data-products="feature"] .qs-grid>.qs-card:first-child .qs-buy{flex:0 0 auto;margin-top:12px;max-width:320px}}',
 ].join("\n");

@@ -3,33 +3,42 @@
   "meta": {
     "name": "Ink",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Minimal monochrome on paper white: thin outlines, underlined fields and no images.",
+    "version": "2.0.0",
+    "description": "Editorial broadsheet: a masthead headline, ruled newspaper columns, text only listings and one red ink accent.",
     "tags": [
       "light",
-      "minimal",
-      "monochrome"
+      "editorial",
+      "serif",
+      "print",
+      "minimal"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#ffffff",
-      "fg": "#0a0a0a",
-      "muted": "#595959",
-      "card": "#ffffff",
-      "border": "#d9d9d9",
-      "accent": "#0a0a0a",
-      "accent2": "#0a0a0a",
+      "bg": "#f5f1e8",
+      "fg": "#141210",
+      "muted": "#57514a",
+      "card": "#f5f1e8",
+      "border": "#141210",
+      "accent": "#b8101f",
+      "accent2": "#a10e1c",
       "accentFg": "#ffffff",
-      "success": "#166534",
-      "warning": "#92400e",
-      "danger": "#b91c1c"
+      "success": "#1d6b34",
+      "warning": "#8a5300",
+      "danger": "#a80d1a",
+      "elevated": "#fcfaf5",
+      "focus": "#141210"
+    },
+    "palette": {
+      "name": "Newsprint",
+      "scheme": "light"
     },
     "typography": {
-      "family": "system",
+      "family": "grotesk",
+      "headingFamily": "editorial",
       "baseSize": 16,
-      "headingWeight": 600,
-      "letterSpacing": -0.04
+      "headingWeight": 800,
+      "letterSpacing": -0.035
     },
     "radius": {
       "card": 0,
@@ -41,10 +50,11 @@
       "button": "none"
     },
     "spacing": {
-      "scale": "relaxed"
+      "scale": "normal"
     },
     "motion": {
-      "entrance": false
+      "entrance": false,
+      "level": "none"
     }
   },
   "layout": {
@@ -53,12 +63,13 @@
       "sticky": false
     },
     "hero": {
-      "style": "minimal"
+      "style": "poster"
     },
     "products": {
-      "columns": 4,
-      "gap": 12,
-      "cardStyle": "outline"
+      "layout": "grid",
+      "columns": 3,
+      "gap": 8,
+      "cardStyle": "flat"
     },
     "navigation": {
       "style": "tabs"
@@ -70,12 +81,12 @@
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
     ],
     "banners": {
-      "style": "inline"
+      "style": "full"
     }
   },
   "components": {
@@ -103,5 +114,67 @@
       "columns": 1,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "sepia",
+      "name": "Sepia Archive",
+      "scheme": "light",
+      "colors": {
+        "bg": "#ece2cc",
+        "fg": "#2a1c11",
+        "muted": "#5c4733",
+        "card": "#ece2cc",
+        "border": "#2a1c11",
+        "accent": "#2a1c11",
+        "accent2": "#7a2a10",
+        "accentFg": "#f6efde",
+        "success": "#2f5d20",
+        "warning": "#77480a",
+        "danger": "#962012",
+        "elevated": "#f6efde",
+        "focus": "#7a2a10"
+      }
+    },
+    {
+      "id": "night-edition",
+      "name": "Night Edition",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#121110",
+        "fg": "#f2ede3",
+        "muted": "#aaa398",
+        "card": "#121110",
+        "border": "#f2ede3",
+        "accent": "#ff5b3f",
+        "accent2": "#ff8b73",
+        "accentFg": "#170603",
+        "success": "#73cf85",
+        "warning": "#f0c454",
+        "danger": "#ff8170",
+        "elevated": "#1c1a18",
+        "focus": "#ffd36b"
+      }
+    },
+    {
+      "id": "riso",
+      "name": "Riso Print",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f7f1e3",
+        "fg": "#1b2a6b",
+        "muted": "#46518a",
+        "card": "#f7f1e3",
+        "border": "#1b2a6b",
+        "accent": "#cf2459",
+        "accent2": "#bb1c4e",
+        "accentFg": "#ffffff",
+        "success": "#1d6b42",
+        "warning": "#80520a",
+        "danger": "#ad1430",
+        "elevated": "#fffaef",
+        "focus": "#1b2a6b"
+      }
+    }
+  ]
 }

@@ -3,77 +3,105 @@
   "meta": {
     "name": "Sakura",
     "author": "xKotelek",
-    "version": "2.1.0",
-    "description": "Soft near-black with a warm rose dawn and petal accents.",
+    "version": "2.0.0",
+    "description": "Hanami stationery: washi paper, a round seal logo, quiet serif titles, wave pattern plates and one featured item.",
     "tags": [
-      "dark",
+      "light",
       "pink",
-      "soft"
+      "japanese",
+      "calm"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#120a0e",
-      "fg": "#ffeef4",
-      "muted": "#b58a99",
-      "card": "#1c1016",
-      "border": "rgba(244,114,182,.16)",
-      "accent": "#db2777",
-      "accent2": "#f472b6",
-      "accentFg": "#ffffff"
+      "bg": "#faf5f2",
+      "fg": "#2a2226",
+      "muted": "#6b5e63",
+      "card": "#ffffff",
+      "border": "#eadcdc",
+      "accent": "#b03a5e",
+      "accent2": "#a3324f",
+      "accentFg": "#ffffff",
+      "success": "#3a7a4c",
+      "warning": "#8f5d00",
+      "danger": "#b3261e",
+      "elevated": "#ffffff",
+      "focus": "#a3324f"
+    },
+    "palette": {
+      "name": "Hanami",
+      "scheme": "light"
+    },
+    "typography": {
+      "family": "system",
+      "headingFamily": "serif",
+      "baseSize": 16,
+      "headingWeight": 500,
+      "letterSpacing": 0.01
     },
     "radius": {
-      "card": 20,
-      "button": 12,
-      "input": 12
+      "card": 6,
+      "button": 6,
+      "input": 6
     },
     "shadow": {
-      "card": "md",
+      "card": "none",
       "button": "none"
     },
+    "spacing": {
+      "scale": "relaxed"
+    },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "subtle"
     }
   },
   "layout": {
     "header": {
-      "style": "centered",
+      "style": "minimal",
       "sticky": false
     },
     "hero": {
-      "style": "minimal"
+      "style": "none"
     },
     "products": {
+      "layout": "feature",
       "columns": 3,
-      "gap": 18,
+      "gap": 28,
       "cardStyle": "flat"
     },
     "navigation": {
-      "style": "tabs"
+      "style": "pills"
     },
     "footer": {
-      "style": "simple"
+      "style": "minimal"
     },
     "sections": [
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
-    ]
+    ],
+    "banners": {
+      "style": "inline"
+    }
   },
   "components": {
     "button": {
-      "variant": "solid",
-      "shape": "pill"
+      "variant": "ghost",
+      "shape": "rounded"
+    },
+    "input": {
+      "style": "underline"
     },
     "productCard": {
       "variant": "classic",
       "showPriceBadge": false
     },
-    "input": {
-      "style": "underline"
+    "badge": {
+      "style": "soft"
     },
     "notice": {
       "variant": "outline"
@@ -82,8 +110,70 @@
   "responsive": {
     "breakpoint": 640,
     "mobile": {
-      "columns": "auto",
+      "columns": 1,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "yozakura",
+      "name": "Yozakura",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#15111a",
+        "fg": "#f6eef2",
+        "muted": "#b4a4ae",
+        "card": "#1d1822",
+        "border": "#362d3c",
+        "accent": "#f2a7c3",
+        "accent2": "#f5bfd3",
+        "accentFg": "#2a0f1b",
+        "success": "#8fd6a0",
+        "warning": "#f3cf6b",
+        "danger": "#ff9090",
+        "elevated": "#241e2a",
+        "focus": "#ffe08a"
+      }
+    },
+    {
+      "id": "matcha",
+      "name": "Matcha",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f3f2e8",
+        "fg": "#1f2418",
+        "muted": "#5a6150",
+        "card": "#fbfaf4",
+        "border": "#dfddca",
+        "accent": "#4c692c",
+        "accent2": "#3d5823",
+        "accentFg": "#ffffff",
+        "success": "#2d6a2a",
+        "warning": "#835e00",
+        "danger": "#a8291f",
+        "elevated": "#ffffff",
+        "focus": "#8a3b52"
+      }
+    },
+    {
+      "id": "aizome",
+      "name": "Aizome",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#111a2b",
+        "fg": "#eef2f8",
+        "muted": "#a5b0c6",
+        "card": "#172239",
+        "border": "#2d3b5a",
+        "accent": "#e9e2d0",
+        "accent2": "#f2bccb",
+        "accentFg": "#111a2b",
+        "success": "#8fd6a0",
+        "warning": "#f3cf6b",
+        "danger": "#ff9696",
+        "elevated": "#1d2a45",
+        "focus": "#f2bccb"
+      }
+    }
+  ]
 }

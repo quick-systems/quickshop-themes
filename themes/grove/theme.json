@@ -3,49 +3,57 @@
   "meta": {
     "name": "Grove",
     "author": "xKotelek",
-    "version": "1.0.0",
-    "description": "Fresh forest green on warm cream with rounded cards and a leafy banner hero.",
+    "version": "2.0.0",
+    "description": "Cozy garden market: a striped stall awning, a cream sign board, slab headings and hand tied paper price tags.",
     "tags": [
       "light",
-      "nature",
       "green",
-      "soft"
+      "cozy",
+      "nature"
     ]
   },
   "tokens": {
     "colors": {
-      "bg": "#f5f1e6",
-      "fg": "#1e2b1d",
-      "muted": "#566352",
-      "card": "#fffdf7",
-      "border": "rgba(30,43,29,.12)",
-      "accent": "#2f6b3a",
-      "accent2": "#a14d22",
-      "accentFg": "#ffffff",
-      "success": "#2f6b3a",
-      "warning": "#9a5b00",
-      "danger": "#b42318"
+      "bg": "#f3eee2",
+      "fg": "#1f2a1c",
+      "muted": "#56604c",
+      "card": "#fbf8f0",
+      "border": "#dcd2bb",
+      "accent": "#2f6a3a",
+      "accent2": "#9c4320",
+      "accentFg": "#fbf8f0",
+      "success": "#2a7535",
+      "warning": "#8f5f00",
+      "danger": "#b0261e",
+      "elevated": "#fffdf7",
+      "focus": "#9c4320"
+    },
+    "palette": {
+      "name": "Meadow",
+      "scheme": "light"
     },
     "typography": {
       "family": "humanist",
-      "baseSize": 16,
+      "headingFamily": "slab",
+      "baseSize": 17,
       "headingWeight": 700,
-      "letterSpacing": -0.01
+      "letterSpacing": -0.015
     },
     "radius": {
-      "card": 24,
+      "card": 20,
       "button": 14,
       "input": 14
     },
     "shadow": {
-      "card": "md",
+      "card": "none",
       "button": "none"
     },
     "spacing": {
       "scale": "relaxed"
     },
     "motion": {
-      "entrance": true
+      "entrance": true,
+      "level": "lively"
     }
   },
   "layout": {
@@ -57,8 +65,9 @@
       "style": "banner"
     },
     "products": {
+      "layout": "grid",
       "columns": 3,
-      "gap": 22,
+      "gap": 24,
       "cardStyle": "solid"
     },
     "navigation": {
@@ -71,8 +80,8 @@
       "info",
       "network",
       "motd",
-      "products",
       "categories",
+      "products",
       "topBuyers"
     ],
     "banners": {
@@ -89,10 +98,10 @@
     },
     "productCard": {
       "variant": "classic",
-      "showPriceBadge": false
+      "showPriceBadge": true
     },
     "badge": {
-      "style": "soft"
+      "style": "solid"
     },
     "notice": {
       "variant": "soft"
@@ -104,5 +113,67 @@
       "columns": 1,
       "headerStyle": "inherit"
     }
-  }
+  },
+  "palettes": [
+    {
+      "id": "harvest",
+      "name": "Harvest",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f5e9d5",
+        "fg": "#2b1d10",
+        "muted": "#674f37",
+        "card": "#fcf4e6",
+        "border": "#e0cba8",
+        "accent": "#a3461a",
+        "accent2": "#5b6a1c",
+        "accentFg": "#fff8ef",
+        "success": "#3c6a1f",
+        "warning": "#835500",
+        "danger": "#a32020",
+        "elevated": "#fffaf0",
+        "focus": "#5b6a1c"
+      }
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern Night",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#121812",
+        "fg": "#ecf0e2",
+        "muted": "#a4ae96",
+        "card": "#1a231a",
+        "border": "#303c2d",
+        "accent": "#a4cd73",
+        "accent2": "#e9b86e",
+        "accentFg": "#132008",
+        "success": "#93d47e",
+        "warning": "#e9c46a",
+        "danger": "#f4927c",
+        "elevated": "#212b20",
+        "focus": "#f3d692"
+      }
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender Field",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f0edf5",
+        "fg": "#221c30",
+        "muted": "#5b546d",
+        "card": "#faf8fd",
+        "border": "#dcd4e8",
+        "accent": "#56468a",
+        "accent2": "#7a3b6e",
+        "accentFg": "#ffffff",
+        "success": "#2a7535",
+        "warning": "#8a5b00",
+        "danger": "#b0261e",
+        "elevated": "#ffffff",
+        "focus": "#7a3b6e"
+      }
+    }
+  ]
 }
