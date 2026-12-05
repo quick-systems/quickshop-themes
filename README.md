@@ -79,3 +79,4 @@ shops that already use it keep it, and nobody else can pick it.
 
 > Premium (Pro only) themes are curated by the quickshop team and are not part
 > of this public repo.
+
