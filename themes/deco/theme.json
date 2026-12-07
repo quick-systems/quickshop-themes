@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Deco",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Art Deco grand salon: a brass sunburst fanning behind a tall condensed title, stepped frames with corner brackets, arched window cards and lacquered emerald depth.",
+    "tags": [
+      "dark",
+      "art-deco",
+      "emerald",
+      "brass",
+      "geometric",
+      "premium"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0a1916",
+      "fg": "#f4ecd8",
+      "muted": "#b9ad8d",
+      "card": "#0f231f",
+      "border": "#4f4524",
+      "accent": "#d4af5a",
+      "accent2": "#e2c47c",
+      "accentFg": "#13100a",
+      "success": "#8fd1a5",
+      "warning": "#f0cf6b",
+      "danger": "#f29b8b",
+      "elevated": "#122a25",
+      "focus": "#9fe3d0"
+    },
+    "palette": {
+      "name": "Emerald Salon",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geometric",
+      "headingFamily": "condensed",
+      "baseSize": 16,
+      "headingWeight": 500,
+      "letterSpacing": 0.06
+    },
+    "radius": {
+      "card": 0,
+      "button": 0,
+      "input": 0
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "relaxed"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "poster"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 3,
+      "gap": 26,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "square"
+    },
+    "input": {
+      "style": "underline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "sapphire",
+      "name": "Sapphire Lounge",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0a1022",
+        "fg": "#f1ecdf",
+        "muted": "#aeb0c2",
+        "card": "#0f1730",
+        "border": "#4a4428",
+        "accent": "#d8b462",
+        "accent2": "#e6c985",
+        "accentFg": "#100d06",
+        "success": "#8fd1a5",
+        "warning": "#f0cf6b",
+        "danger": "#f7a094",
+        "elevated": "#131c3a",
+        "focus": "#a9c4ff"
+      }
+    },
+    {
+      "id": "garnet",
+      "name": "Garnet Club",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#1a080d",
+        "fg": "#f7e9e1",
+        "muted": "#c4a59c",
+        "card": "#240d13",
+        "border": "#5a3a2a",
+        "accent": "#e2a47c",
+        "accent2": "#f0bd9a",
+        "accentFg": "#1a080d",
+        "success": "#9ad8a8",
+        "warning": "#f3d27a",
+        "danger": "#ff9e9e",
+        "elevated": "#2c1118",
+        "focus": "#ffd9a0"
+      }
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory Foyer",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f2ead8",
+        "fg": "#17201c",
+        "muted": "#55503f",
+        "card": "#f9f4e8",
+        "border": "#b49a5c",
+        "accent": "#1c5a48",
+        "accent2": "#7a5a12",
+        "accentFg": "#f9f4e8",
+        "success": "#2e6a2a",
+        "warning": "#7a5100",
+        "danger": "#9b1c1c",
+        "elevated": "#fbf7ee",
+        "focus": "#1d3a6b"
+      }
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx and Chrome",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0c0c0e",
+        "fg": "#eeeef2",
+        "muted": "#a4a4ae",
+        "card": "#141418",
+        "border": "#3e3e48",
+        "accent": "#c9ccd6",
+        "accent2": "#dfe1e8",
+        "accentFg": "#0c0c0e",
+        "success": "#8fd1a5",
+        "warning": "#f0cf6b",
+        "danger": "#f7a094",
+        "elevated": "#1a1a20",
+        "focus": "#8fd6ff"
+      }
+    }
+  ]
+}

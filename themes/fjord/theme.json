@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Fjord",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Scandinavian calm: birch and linen tones, a soft landscape of rolling hills under a pale sun, still life product shelves and quiet pine buttons with plenty of air.",
+    "tags": [
+      "light",
+      "scandinavian",
+      "nordic",
+      "calm",
+      "natural",
+      "minimal"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#f3f0ea",
+      "fg": "#22262b",
+      "muted": "#5b5f66",
+      "card": "#fbfaf7",
+      "border": "#e1dcd2",
+      "accent": "#3d5c53",
+      "accent2": "#3d5c53",
+      "accentFg": "#ffffff",
+      "success": "#2f6b4f",
+      "warning": "#8a5a00",
+      "danger": "#b3261e",
+      "elevated": "#ffffff",
+      "focus": "#2f5f8a"
+    },
+    "palette": {
+      "name": "Birch",
+      "scheme": "light"
+    },
+    "typography": {
+      "family": "geometric",
+      "headingFamily": "geometric",
+      "baseSize": 16,
+      "headingWeight": 500,
+      "letterSpacing": -0.02
+    },
+    "radius": {
+      "card": 16,
+      "button": 10,
+      "input": 10
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "relaxed"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "minimal"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 4,
+      "gap": 20,
+      "cardStyle": "flat"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "products",
+      "categories",
+      "motd",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "rounded"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "soft"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 2,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "lingon",
+      "name": "Lingonberry",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f5efea",
+        "fg": "#2a2224",
+        "muted": "#625759",
+        "card": "#fcf9f7",
+        "border": "#e7dbd5",
+        "accent": "#9e2a3c",
+        "accent2": "#9e2a3c",
+        "accentFg": "#ffffff",
+        "success": "#2f6b4f",
+        "warning": "#8a5a00",
+        "danger": "#b3261e",
+        "elevated": "#ffffff",
+        "focus": "#2f5f8a"
+      }
+    },
+    {
+      "id": "fog",
+      "name": "Sea Fog",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eef1f2",
+        "fg": "#1f272d",
+        "muted": "#56616a",
+        "card": "#f9fbfb",
+        "border": "#d9e0e3",
+        "accent": "#35566f",
+        "accent2": "#35566f",
+        "accentFg": "#ffffff",
+        "success": "#2f6b4f",
+        "warning": "#8a5a00",
+        "danger": "#b3261e",
+        "elevated": "#ffffff",
+        "focus": "#9a4f2c"
+      }
+    },
+    {
+      "id": "oak",
+      "name": "Smoked Oak",
+      "scheme": "light",
+      "colors": {
+        "bg": "#efe8de",
+        "fg": "#2b241d",
+        "muted": "#625649",
+        "card": "#f8f3ec",
+        "border": "#ddd1c1",
+        "accent": "#7a4e2d",
+        "accent2": "#7a4e2d",
+        "accentFg": "#ffffff",
+        "success": "#2f6b4f",
+        "warning": "#8a5a00",
+        "danger": "#b3261e",
+        "elevated": "#fcf9f4",
+        "focus": "#2f5f8a"
+      }
+    },
+    {
+      "id": "polar-night",
+      "name": "Polar Night",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#171c20",
+        "fg": "#ece9e2",
+        "muted": "#a3a7a8",
+        "card": "#1f252a",
+        "border": "#2f373d",
+        "accent": "#a8c9bb",
+        "accent2": "#a8c9bb",
+        "accentFg": "#132019",
+        "success": "#8fd1a5",
+        "warning": "#ecc56b",
+        "danger": "#f59a8f",
+        "elevated": "#232a30",
+        "focus": "#e8c79a"
+      }
+    }
+  ]
+}

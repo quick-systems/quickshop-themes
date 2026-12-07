@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Concrete",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Brutalist web: raw black outlines, hard offset shadows that press when clicked, a hi-vis title slab, hazard stripe product rows and honest monospace text on graph paper.",
+    "tags": [
+      "light",
+      "brutalist",
+      "bold",
+      "yellow",
+      "mono",
+      "raw"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#efede6",
+      "fg": "#0d0d0d",
+      "muted": "#46463f",
+      "card": "#ffffff",
+      "border": "#0d0d0d",
+      "accent": "#ffe100",
+      "accent2": "#1236f0",
+      "accentFg": "#0d0d0d",
+      "success": "#0a7a2f",
+      "warning": "#8a5a00",
+      "danger": "#c0001a",
+      "elevated": "#ffffff",
+      "focus": "#1236f0"
+    },
+    "palette": {
+      "name": "Hi-Vis",
+      "scheme": "light"
+    },
+    "typography": {
+      "family": "mono",
+      "headingFamily": "grotesk",
+      "baseSize": 15,
+      "headingWeight": 700,
+      "letterSpacing": -0.03
+    },
+    "radius": {
+      "card": 0,
+      "button": 0,
+      "input": 0
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "compact"
+    },
+    "motion": {
+      "entrance": false,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "banner"
+    },
+    "products": {
+      "layout": "list",
+      "columns": 3,
+      "gap": 18,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "square"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "solid"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "night-shift",
+      "name": "Night Shift",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#121212",
+        "fg": "#f4f4ef",
+        "muted": "#b4b4ab",
+        "card": "#1c1c1c",
+        "border": "#f4f4ef",
+        "accent": "#ff6a00",
+        "accent2": "#7ee8ff",
+        "accentFg": "#0d0d0d",
+        "success": "#6fe08f",
+        "warning": "#ffd34d",
+        "danger": "#ff8a8a",
+        "elevated": "#1c1c1c",
+        "focus": "#7ee8ff"
+      }
+    },
+    {
+      "id": "hot-pink",
+      "name": "Hot Pink",
+      "scheme": "light",
+      "colors": {
+        "bg": "#fde3ee",
+        "fg": "#0d0d0d",
+        "muted": "#4d3a42",
+        "card": "#ffffff",
+        "border": "#0d0d0d",
+        "accent": "#ff3d8b",
+        "accent2": "#0d0d0d",
+        "accentFg": "#0d0d0d",
+        "success": "#0a7a2f",
+        "warning": "#8a5a00",
+        "danger": "#c0001a",
+        "elevated": "#ffffff",
+        "focus": "#1236f0"
+      }
+    },
+    {
+      "id": "acid",
+      "name": "Acid",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eceff1",
+        "fg": "#0d0d0d",
+        "muted": "#43484c",
+        "card": "#ffffff",
+        "border": "#0d0d0d",
+        "accent": "#b5ff1f",
+        "accent2": "#5a1fd1",
+        "accentFg": "#0d0d0d",
+        "success": "#0a7a2f",
+        "warning": "#8a5a00",
+        "danger": "#c0001a",
+        "elevated": "#ffffff",
+        "focus": "#5a1fd1"
+      }
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "scheme": "light",
+      "colors": {
+        "bg": "#e8eefb",
+        "fg": "#0b1640",
+        "muted": "#3c4670",
+        "card": "#ffffff",
+        "border": "#0b1640",
+        "accent": "#1f4dff",
+        "accent2": "#1f4dff",
+        "accentFg": "#ffffff",
+        "success": "#0a7a2f",
+        "warning": "#8a5a00",
+        "danger": "#c0001a",
+        "elevated": "#ffffff",
+        "focus": "#c0001a"
+      }
+    }
+  ]
+}

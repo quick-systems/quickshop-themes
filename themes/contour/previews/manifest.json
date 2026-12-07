@@ -1,0 +1,131 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "contour",
+  "slug": "contour",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T19:48:25.894Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "5cc537c7050d4eab2c7a410f0eab178b743ce2fdccc1dab8e17fc3bc77c59d3f",
+  "palettes": [
+    "default",
+    "glacier",
+    "alpenglow",
+    "desert",
+    "survey"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 331768,
+      "sha256": "8245d95d5134227a373daf5b27531b2c95c7864543aa62c6708bc5cd11f4898f"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 383102,
+      "sha256": "b35d8dff7863fad91b36c20327accca9eba291fbb2dbf683338b0bf36d613ecc"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 332305,
+      "sha256": "1ab146d19e09dfecead8036dbf2b5b1b07c07cecfbb764638c00ec9e22e1478a"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 279819,
+      "sha256": "122244356e72e47dfd274b515aa1d04ec62748eb794e357beef96f69406be09c"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 139265,
+      "sha256": "442b2443708c1d81cd841c4f92e6bab42c169d2b47331992efa4a75c4d1a9d08"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 154798,
+      "sha256": "c83a1f64b332abaa41b655df510caedba2b08b391eb9ae29dd2bb1a818eb68a4"
+    },
+    {
+      "file": "palettes/glacier.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "glacier",
+      "width": 1440,
+      "height": 900,
+      "bytes": 386439,
+      "sha256": "4020063b272167c93a3d54ce5b92e1d559e500255814a22e8e323904050c0879"
+    },
+    {
+      "file": "palettes/alpenglow.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "alpenglow",
+      "width": 1440,
+      "height": 900,
+      "bytes": 387614,
+      "sha256": "9aa17a9cd2fb781e6906922ae6ade51b5ff84ae055df4f2add78b316c3652d67"
+    },
+    {
+      "file": "palettes/desert.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "desert",
+      "width": 1440,
+      "height": 900,
+      "bytes": 392348,
+      "sha256": "27f52872438e82c6d753304645efcf16b3e70acb9d9ae298c9231ceb07cf705b"
+    },
+    {
+      "file": "palettes/survey.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "survey",
+      "width": 1440,
+      "height": 900,
+      "bytes": 382216,
+      "sha256": "4f51994567d2628e828439e1eeed6ee59ad80d64d9bc70006923b62d0b49c8bf"
+    }
+  ]
+}
