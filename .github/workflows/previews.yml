@@ -136,32 +136,36 @@ jobs:
         if: steps.pick.outputs.run == 'true' && steps.render.outcome != 'skipped'
         run: node .github/scripts/validate-themes.mjs
 
+      - name: Update the theme catalog
+        id: catalog
+        run: node .github/scripts/catalog.mjs
+
       - name: Push generated previews to a branch
         id: push
-        if: steps.validate.outcome == 'success'
+        if: steps.catalog.outcome == 'success' && (steps.validate.outcome == 'success' || steps.validate.outcome == 'skipped')
         env:
           TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain --untracked-files=all -- 'themes/*/previews/*')" ]; then
+          if [ -z "$(git status --porcelain --untracked-files=all -- 'themes/*/previews/*' README.md THEMES.md)" ]; then
             echo "branch=" >> "$GITHUB_OUTPUT"
             echo "No preview changes."
             exit 0
           fi
-          if [ -n "$(git status --porcelain --untracked-files=all | grep -v ' themes/[a-z0-9_-]*/previews/' || true)" ]; then
-            echo "::error::the renderer changed files outside themes/*/previews"; git status --porcelain --untracked-files=all; exit 1
+          if [ -n "$(git status --porcelain --untracked-files=all | grep -v ' themes/[a-z0-9_-]*/previews/' | grep -vE ' (README|THEMES)\.md$' || true)" ]; then
+            echo "::error::the renderer changed files outside themes/*/previews and the catalog"; git status --porcelain --untracked-files=all; exit 1
           fi
           branch="previews/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add -- 'themes/*/previews/*'
-          git commit -q -m "Update theme previews" -m "Rendered by the quickshop renderer in run ${GITHUB_RUN_ID}."
+          git add -- 'themes/*/previews/*' README.md THEMES.md
+          git commit -q -m "Update theme previews and catalog" -m "Rendered by the quickshop renderer in run ${GITHUB_RUN_ID}."
           git push -q "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Report to quickshop
-        if: always() && steps.pick.outcome == 'success' && steps.pick.outputs.run == 'true'
+        if: always() && steps.pick.outcome == 'success' && (steps.pick.outputs.run == 'true' || steps.push.outputs.branch != '')
         env:
           SYNC_URL: ${{ secrets.QUICKSHOP_SYNC_URL }}
           SYNC_SECRET: ${{ secrets.THEME_SYNC_SECRET }}
@@ -184,8 +188,8 @@ jobs:
               branch: process.env.BRANCH || null,
               headSha: process.env.HEAD_SHA || null,
               runUrl: process.env.RUN_URL,
-              renderOk: process.env.RENDER === "success",
-              validateOk: process.env.VALIDATE === "success",
+              renderOk: process.env.RENDER === "success" || process.env.RENDER === "skipped",
+              validateOk: process.env.VALIDATE === "success" || process.env.VALIDATE === "skipped",
               themes: (report.themes || []).slice(0, 200),
             };
             fs.writeFileSync(process.argv[2], JSON.stringify(body));
