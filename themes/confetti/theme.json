@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Confetti",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Memphis style party: squiggles, dots, zigzags and floating shapes around a bold outlined title, patterned category tiles and chunky pressable pill buttons.",
+    "tags": [
+      "light",
+      "memphis",
+      "playful",
+      "colorful",
+      "pattern",
+      "eighties"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#fff5e6",
+      "fg": "#1b1530",
+      "muted": "#574f6d",
+      "card": "#ffffff",
+      "border": "#1b1530",
+      "accent": "#ff6b93",
+      "accent2": "#6a3df0",
+      "accentFg": "#1b1530",
+      "success": "#14a89b",
+      "warning": "#ffc531",
+      "danger": "#c2183d",
+      "elevated": "#ffffff",
+      "focus": "#2563ff"
+    },
+    "palette": {
+      "name": "Sorbet",
+      "scheme": "light"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "geometric",
+      "baseSize": 16,
+      "headingWeight": 900,
+      "letterSpacing": -0.03
+    },
+    "radius": {
+      "card": 22,
+      "button": 40,
+      "input": 14
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "lively"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "minimal",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 3,
+      "gap": 22,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "cards"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "solid"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "night-club",
+      "name": "Night Club",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#150f27",
+        "fg": "#fff4e8",
+        "muted": "#c4b8dc",
+        "card": "#1f1736",
+        "border": "#fff4e8",
+        "accent": "#ff7aa2",
+        "accent2": "#ffd166",
+        "accentFg": "#1b1530",
+        "success": "#2ee6c9",
+        "warning": "#ffd166",
+        "danger": "#ff8fa3",
+        "elevated": "#251c40",
+        "focus": "#7cc4ff"
+      }
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel Lab",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f2f0ff",
+        "fg": "#221c3a",
+        "muted": "#5a5375",
+        "card": "#ffffff",
+        "border": "#221c3a",
+        "accent": "#7fe0cf",
+        "accent2": "#b0246a",
+        "accentFg": "#221c3a",
+        "success": "#7fe0cf",
+        "warning": "#ffd88a",
+        "danger": "#b3203c",
+        "elevated": "#ffffff",
+        "focus": "#b0246a"
+      }
+    },
+    {
+      "id": "primary",
+      "name": "Primary Blocks",
+      "scheme": "light",
+      "colors": {
+        "bg": "#fbfaf5",
+        "fg": "#111111",
+        "muted": "#4c4c4c",
+        "card": "#ffffff",
+        "border": "#111111",
+        "accent": "#2155e8",
+        "accent2": "#d41c2c",
+        "accentFg": "#ffffff",
+        "success": "#1a8a4a",
+        "warning": "#ffcf1f",
+        "danger": "#b0101e",
+        "elevated": "#ffffff",
+        "focus": "#d41c2c"
+      }
+    }
+  ]
+}

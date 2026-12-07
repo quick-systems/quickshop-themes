@@ -1,0 +1,131 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "fjord",
+  "slug": "fjord",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T19:43:30.035Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "42f692e4fa0cffe781118dd9962ee33a01952e03a8ed1e3fc9a2a29740039803",
+  "palettes": [
+    "default",
+    "lingon",
+    "fog",
+    "oak",
+    "polar-night"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 76162,
+      "sha256": "a2c227bf5cc921770d5ee1e0132fcff7cb2e23a1226205fb0a108b0b642cf9f4"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 82443,
+      "sha256": "77115e8136f7fc8023584f14207106e26a3028933a16ba8060321ef2865b8f09"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 57646,
+      "sha256": "d875be69ecc029703cf132ded68125962e73326df7a16841c977bb8907b38eed"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 74121,
+      "sha256": "5464864554c3cda931b3731c958c261ba1e76b3447d5d6fb46f0575500feeeb2"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 99610,
+      "sha256": "3e473fd968328f78f1d3a9dddb8b8bb8ba39cba6bf61dfb5b8c581f7f64be932"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 124043,
+      "sha256": "a509930f9bdf3a89d4a350112577baa0065cd22ad3f697521ab8e3b2a7bead8a"
+    },
+    {
+      "file": "palettes/lingon.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "lingon",
+      "width": 1440,
+      "height": 900,
+      "bytes": 82636,
+      "sha256": "17ee45fc20ea9a4f153896a9f656fb10ff7dca71345c5ae109bf5035951cb03e"
+    },
+    {
+      "file": "palettes/fog.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "fog",
+      "width": 1440,
+      "height": 900,
+      "bytes": 82858,
+      "sha256": "1f5f747b18fb0994ba0d322e8e6fbe98374adaf6abd1839e3cb5a87a3e835bd0"
+    },
+    {
+      "file": "palettes/oak.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "oak",
+      "width": 1440,
+      "height": 900,
+      "bytes": 82842,
+      "sha256": "ef3bb5ddcb6276427797a7fcc3714ee6c2046235314551d6cb74b1cb387770d4"
+    },
+    {
+      "file": "palettes/polar-night.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "polar-night",
+      "width": 1440,
+      "height": 900,
+      "bytes": 81688,
+      "sha256": "2545c8749750583843e5fd8b39bced17d0b760ab587a490ec7789a8656bce373"
+    }
+  ]
+}

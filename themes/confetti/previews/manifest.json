@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "confetti",
+  "slug": "confetti",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T19:47:52.717Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "ce4bada7fa2ae0e7343b3b1de15a12c4d468b77c126ce7255b1ee0a6630c1043",
+  "palettes": [
+    "default",
+    "night-club",
+    "pastel",
+    "primary"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 91563,
+      "sha256": "dfcef0c01e331caa5f22c8bde142cbbddb60aecd1bebd0f6d602564ebe090d25"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 105285,
+      "sha256": "f2749098d12bb9eaf8ad1baf5b58b3b22bb6e9c3734ae5f6359f657a605f06a0"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 76579,
+      "sha256": "aff64d53490a2ae581570d870f94895a6afeb36e6c48f5b09d4f4b87da7186e7"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 104771,
+      "sha256": "5bd8350e9baf160c1eb5fcd41c27ecb9597250859c670cac62324cc14e148be4"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 140780,
+      "sha256": "13d3c66f79733ecc1a46cd577d754edbfee5b057edda8419d8578f715b72ea02"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 152425,
+      "sha256": "c2cc2ba03e82397daedbb523978e32a66e9d0d73c7b62e552419b1e0519ff9cf"
+    },
+    {
+      "file": "palettes/night-club.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "night-club",
+      "width": 1440,
+      "height": 900,
+      "bytes": 104686,
+      "sha256": "6247f9a691d3b1e33dad6e4fabbafe7a6b7814b3dab94e91ad255ab7fcf3a910"
+    },
+    {
+      "file": "palettes/pastel.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "pastel",
+      "width": 1440,
+      "height": 900,
+      "bytes": 104584,
+      "sha256": "94de600ec07f1cb639833beca128aa1099a7f1d7dd4cfca932168b50fab6a4aa"
+    },
+    {
+      "file": "palettes/primary.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "primary",
+      "width": 1440,
+      "height": 900,
+      "bytes": 105653,
+      "sha256": "27b3e1779c043953d163216e6a0c461bdc2d1ff4f4651cd26cd3efab38f9c9db"
+    }
+  ]
+}

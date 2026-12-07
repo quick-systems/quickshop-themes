@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Holo",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Y2K liquid chrome: a molten iridescent blob beside a polished chrome title, holographic foil cards, glossy capsule buttons and sparkles over midnight glass.",
+    "tags": [
+      "dark",
+      "y2k",
+      "chrome",
+      "holographic",
+      "glossy",
+      "playful"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#07080d",
+      "fg": "#eef1f8",
+      "muted": "#a4acbf",
+      "card": "#10131c",
+      "border": "#2b3244",
+      "accent": "#bccaff",
+      "accent2": "#a3e9ff",
+      "accentFg": "#0a0d18",
+      "success": "#7ef0c0",
+      "warning": "#ffe27a",
+      "danger": "#ff94a8",
+      "elevated": "#151a27",
+      "focus": "#ff9df5"
+    },
+    "palette": {
+      "name": "Liquid Metal",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "rounded",
+      "baseSize": 16,
+      "headingWeight": 800,
+      "letterSpacing": -0.03
+    },
+    "radius": {
+      "card": 24,
+      "button": 40,
+      "input": 16
+    },
+    "shadow": {
+      "card": "md",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "lively"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "minimal",
+      "sticky": false
+    },
+    "hero": {
+      "style": "split"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 3,
+      "gap": 20,
+      "cardStyle": "glass"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "minimal"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "centered"
+    }
+  },
+  "palettes": [
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "scheme": "light",
+      "colors": {
+        "bg": "#e9ebf2",
+        "fg": "#141722",
+        "muted": "#4f5568",
+        "card": "#f7f8fc",
+        "border": "#c9cedc",
+        "accent": "#3a44c2",
+        "accent2": "#6b2fc0",
+        "accentFg": "#ffffff",
+        "success": "#11795a",
+        "warning": "#8a5a00",
+        "danger": "#b4233f",
+        "elevated": "#fbfcff",
+        "focus": "#c0248f"
+      }
+    },
+    {
+      "id": "bubblegum",
+      "name": "Bubblegum",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#12061a",
+        "fg": "#fbeefc",
+        "muted": "#c7a6cc",
+        "card": "#1c0b26",
+        "border": "#43204f",
+        "accent": "#ffa3e6",
+        "accent2": "#ffc2f0",
+        "accentFg": "#2a0322",
+        "success": "#86f0c8",
+        "warning": "#ffe27a",
+        "danger": "#ff9cae",
+        "elevated": "#230e2f",
+        "focus": "#9fe8ff"
+      }
+    },
+    {
+      "id": "lime-gel",
+      "name": "Lime Gel",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#070a08",
+        "fg": "#eff6ea",
+        "muted": "#a3b09c",
+        "card": "#0f1510",
+        "border": "#2b3a2a",
+        "accent": "#c6ff4d",
+        "accent2": "#d8ff8a",
+        "accentFg": "#0c1400",
+        "success": "#7ef0c0",
+        "warning": "#ffe27a",
+        "danger": "#ff94a8",
+        "elevated": "#141c15",
+        "focus": "#ff9df5"
+      }
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua Gloss",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#03101a",
+        "fg": "#e8f7ff",
+        "muted": "#93b6c7",
+        "card": "#08202f",
+        "border": "#18435a",
+        "accent": "#5fe0ff",
+        "accent2": "#9eeeff",
+        "accentFg": "#021520",
+        "success": "#7ef0c0",
+        "warning": "#ffe27a",
+        "danger": "#ff9cae",
+        "elevated": "#0c2738",
+        "focus": "#ffd36b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "raster",
+  "slug": "raster",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T19:47:03.244Z",
+  "renderer": "quickshop@de4e174",
+  "sourceHash": "6eb66834e24f45b8f7eb84b329701c9b1c18ad2b356087d8e9c9681c81519ad9",
+  "palettes": [
+    "default",
+    "noir",
+    "ultramarine",
+    "signal-yellow",
+    "orange"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 73612,
+      "sha256": "ea4a91ee44078d3f34b46fca419e06c150b73efe0029942c4a2bdec66a238940"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 92415,
+      "sha256": "1617dc123489cb505e673a2d249dd5431a2e18f980c2741885a1f7791a442279"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 66086,
+      "sha256": "ca2d09c15dc7d78263154efb4936cb0cfd6047101f0be15d3028e6959b531aed"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 77816,
+      "sha256": "4b978967f26d0f83f312ac708bfb7e5c8ab9b1bf3d4b4a2123a5ffc88f94cf44"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 105779,
+      "sha256": "d96f60e5027751fcdb587fa26fc29d59066fc840275b4dfc96def5e8089be77e"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 124282,
+      "sha256": "71fea552712be14998f308580dd0c047727a25abe3f78954ecde2d288fbd9b3a"
+    },
+    {
+      "file": "palettes/noir.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "noir",
+      "width": 1440,
+      "height": 900,
+      "bytes": 90060,
+      "sha256": "1412c4c9a48aa99c290c2ae5c18e3e27e6247a1893d4fafdf33ec46f567eb952"
+    },
+    {
+      "file": "palettes/ultramarine.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "ultramarine",
+      "width": 1440,
+      "height": 900,
+      "bytes": 97687,
+      "sha256": "1f36770d7d1fa0fbe739288d6067ec7fc9b0234fc49a7640b1481723c528c0c0"
+    },
+    {
+      "file": "palettes/signal-yellow.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "signal-yellow",
+      "width": 1440,
+      "height": 900,
+      "bytes": 89292,
+      "sha256": "0483eaafb521a95346345ebfe32f901b7edc001ef335c323ae4f54356d222698"
+    },
+    {
+      "file": "palettes/orange.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "orange",
+      "width": 1440,
+      "height": 900,
+      "bytes": 79241,
+      "sha256": "1b60c6953b17aecbfdf9d3f137919f0f7a5ef162e75ef7f524915a8126ecc36d"
+    }
+  ]
+}

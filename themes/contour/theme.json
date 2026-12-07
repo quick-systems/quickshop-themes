@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Contour",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Expedition field map: topographic contour lines drift across deep forest green, a survey tile with a blaze orange trail marker, a map legend sidebar and coordinate grid cards.",
+    "tags": [
+      "dark",
+      "outdoor",
+      "map",
+      "topographic",
+      "green",
+      "orange"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0e1712",
+      "fg": "#ecebdf",
+      "muted": "#a6ad9b",
+      "card": "#141f19",
+      "border": "#2e3d33",
+      "accent": "#f07a2a",
+      "accent2": "#f5b462",
+      "accentFg": "#170b02",
+      "success": "#8fd694",
+      "warning": "#f1d36b",
+      "danger": "#ff9182",
+      "elevated": "#19261f",
+      "focus": "#7fd1ff"
+    },
+    "palette": {
+      "name": "Basecamp",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "condensed",
+      "baseSize": 16,
+      "headingWeight": 600,
+      "letterSpacing": 0.01
+    },
+    "radius": {
+      "card": 10,
+      "button": 8,
+      "input": 8
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "split"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 2,
+      "gap": 20,
+      "cardStyle": "outline"
+    },
+    "navigation": {
+      "style": "sidebar"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "outline",
+      "shape": "rounded"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0b131c",
+        "fg": "#e8f0f5",
+        "muted": "#9fb0bd",
+        "card": "#101b26",
+        "border": "#243545",
+        "accent": "#6fd3f2",
+        "accent2": "#9fe2f7",
+        "accentFg": "#04141c",
+        "success": "#8fd694",
+        "warning": "#f1d36b",
+        "danger": "#ff9a8c",
+        "elevated": "#14212e",
+        "focus": "#f5b462"
+      }
+    },
+    {
+      "id": "alpenglow",
+      "name": "Alpenglow",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#17101a",
+        "fg": "#f6ebf0",
+        "muted": "#bba6b4",
+        "card": "#1f1523",
+        "border": "#3e2b42",
+        "accent": "#ff8fa9",
+        "accent2": "#ffb3c4",
+        "accentFg": "#24060f",
+        "success": "#8fd694",
+        "warning": "#f1d36b",
+        "danger": "#ffa094",
+        "elevated": "#251a2a",
+        "focus": "#9fd8ff"
+      }
+    },
+    {
+      "id": "desert",
+      "name": "Desert Survey",
+      "scheme": "light",
+      "colors": {
+        "bg": "#efe5d2",
+        "fg": "#2a2118",
+        "muted": "#5d5040",
+        "card": "#f7f0e3",
+        "border": "#cdbb9b",
+        "accent": "#a5401a",
+        "accent2": "#8f3714",
+        "accentFg": "#ffffff",
+        "success": "#2f6b3a",
+        "warning": "#7a5100",
+        "danger": "#a3201a",
+        "elevated": "#fbf6ec",
+        "focus": "#1f5a85"
+      }
+    },
+    {
+      "id": "survey",
+      "name": "Survey Sheet",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f2f3ee",
+        "fg": "#172026",
+        "muted": "#4d5a60",
+        "card": "#fbfbf8",
+        "border": "#c8d0cc",
+        "accent": "#1f5f8b",
+        "accent2": "#1b557d",
+        "accentFg": "#ffffff",
+        "success": "#2f6b3a",
+        "warning": "#7a5100",
+        "danger": "#b3261e",
+        "elevated": "#ffffff",
+        "focus": "#b4481c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Raster",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Swiss International Style poster on a strict grid: flush-left grotesque type set huge, a signal red disc, hairline column rules and an index style category list.",
+    "tags": [
+      "light",
+      "swiss",
+      "typographic",
+      "grid",
+      "red",
+      "minimal"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#f3f2ee",
+      "fg": "#111111",
+      "muted": "#55554f",
+      "card": "#fbfbf8",
+      "border": "#c9c8c0",
+      "accent": "#d2161e",
+      "accent2": "#c4151c",
+      "accentFg": "#ffffff",
+      "success": "#1d7a3e",
+      "warning": "#8a5a00",
+      "danger": "#b42318",
+      "elevated": "#ffffff",
+      "focus": "#1a46d4"
+    },
+    "palette": {
+      "name": "Signal Red",
+      "scheme": "light"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "geist",
+      "baseSize": 15,
+      "headingWeight": 800,
+      "letterSpacing": -0.04
+    },
+    "radius": {
+      "card": 0,
+      "button": 0,
+      "input": 0
+    },
+    "shadow": {
+      "card": "none",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "poster"
+    },
+    "products": {
+      "layout": "feature",
+      "columns": 4,
+      "gap": 24,
+      "cardStyle": "outline"
+    },
+    "navigation": {
+      "style": "sidebar"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "products",
+      "categories",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "square"
+    },
+    "input": {
+      "style": "underline"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "solid"
+    }
+  },
+  "responsive": {
+    "breakpoint": 768,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "noir",
+      "name": "Noir",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0e0e0d",
+        "fg": "#f2f1ec",
+        "muted": "#a6a59d",
+        "card": "#161615",
+        "border": "#3a3936",
+        "accent": "#ff3b2f",
+        "accent2": "#ff6a5f",
+        "accentFg": "#0e0e0d",
+        "success": "#5ad08a",
+        "warning": "#f5c84b",
+        "danger": "#ff8a80",
+        "elevated": "#1c1c1a",
+        "focus": "#7aa2ff"
+      }
+    },
+    {
+      "id": "ultramarine",
+      "name": "Ultramarine",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f1f1ee",
+        "fg": "#0f1220",
+        "muted": "#4e5263",
+        "card": "#fbfbf9",
+        "border": "#c6c7cc",
+        "accent": "#1d3fd1",
+        "accent2": "#1a39bd",
+        "accentFg": "#ffffff",
+        "success": "#1d7a3e",
+        "warning": "#8a5a00",
+        "danger": "#b42318",
+        "elevated": "#ffffff",
+        "focus": "#d2161e"
+      }
+    },
+    {
+      "id": "signal-yellow",
+      "name": "Signal Yellow",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f4f1e6",
+        "fg": "#121212",
+        "muted": "#55524a",
+        "card": "#fcfbf6",
+        "border": "#cbc6b4",
+        "accent": "#ffcc00",
+        "accent2": "#121212",
+        "accentFg": "#121212",
+        "success": "#1d7a3e",
+        "warning": "#8a5a00",
+        "danger": "#b42318",
+        "elevated": "#ffffff",
+        "focus": "#1a46d4"
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Poster Orange",
+      "scheme": "light",
+      "colors": {
+        "bg": "#efeeea",
+        "fg": "#141414",
+        "muted": "#54534e",
+        "card": "#fafaf7",
+        "border": "#c8c6be",
+        "accent": "#c23f00",
+        "accent2": "#b23a00",
+        "accentFg": "#ffffff",
+        "success": "#1d7a3e",
+        "warning": "#8a5a00",
+        "danger": "#b42318",
+        "elevated": "#ffffff",
+        "focus": "#1a46d4"
+      }
+    }
+  ]
+}
