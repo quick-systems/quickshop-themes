@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "lagoon",
   "slug": "lagoon",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-05T23:36:57.609Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "7cb8a85c06ff66a63d83366731741a5dcb697fe08795ce573a07489815771721",
+  "generatedAt": "2026-12-07T20:46:28.230Z",
+  "renderer": null,
+  "sourceHash": "3ef091f123128fb3ba0656a3943657e3272832b5b801844a2a3f7e5fa4928870",
   "palettes": [
     "default",
     "deep-water",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 60461,
-      "sha256": "0b53922a6f4db355d35fbe4df4f06cf9e773fb8cfb38e8a274ba78d9eac78bd7"
+      "bytes": 107501,
+      "sha256": "ce4fecc5a07954934098917f9300c4495fc2e1edf7b3763efe5a5e74358c9a53"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 64997,
-      "sha256": "4e6d724adba6c14d4b0c9c77bd9b4e7be2a9a6fba10736748492adde18affe68"
+      "bytes": 114758,
+      "sha256": "88af3b72e4502089d13a994bc6012f8e6dccc172a93389164b2a92f1c0bfae69"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 56502,
-      "sha256": "b6880a7d7e99f7322ef0b03c40c05071ff6e9e3bd83a967a4f281cdfbcd24467"
+      "bytes": 86911,
+      "sha256": "b4eda1d691e923ef0df6489f5082e8403c69eb7e751d44ab1cc59488a8ee10b3"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 72520,
-      "sha256": "1eca402c5ed72ff01bcc7e247b7be766f43e780fea053c1c08e25cba7a4b53ab"
+      "bytes": 93346,
+      "sha256": "5e3afacb2a99b16c2c929e8ccd2d05074e2e60e3fd42e10a0ac47257009443a1"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 94819,
-      "sha256": "3fe16f9d462d4f7110e2d512516ebcd874091508e326e79795f89a1028240213"
+      "bytes": 145268,
+      "sha256": "f991e1e0def05dcba879b08b89dbcc176a11860f1febb529906420fad386c0be"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 96393,
-      "sha256": "b5a70be5d5101b2a4da21160e74bfa73ec61145f99ec62e2e08d62fd134dd839"
+      "bytes": 134236,
+      "sha256": "accee0e0cda97fab14c0b2b9d71a006b2da3621b0d27b32eb67808458dff1815"
     },
     {
       "file": "palettes/deep-water.png",
@@ -90,8 +90,8 @@
       "palette": "deep-water",
       "width": 1440,
       "height": 900,
-      "bytes": 66638,
-      "sha256": "efd2e3cf89ca3b04add4dbffa0fc6a36387833cb60fa2edc909811973714f464"
+      "bytes": 104800,
+      "sha256": "7072f3adcff0952353cae11fa32483beab57f643eae5112f69bb975da22c4dd0"
     },
     {
       "file": "palettes/sunset-pier.png",
@@ -101,8 +101,8 @@
       "palette": "sunset-pier",
       "width": 1440,
       "height": 900,
-      "bytes": 65913,
-      "sha256": "e0519bbadd8cb2e86d5842501ab84ac91861fac358582dbd9a5dd206d82310d6"
+      "bytes": 115452,
+      "sha256": "4c882a64a8c18a3ce9e9742f43c5caaf71b0944a421c676f207dbf1e86a6514f"
     },
     {
       "file": "palettes/mangrove.png",
@@ -112,8 +112,8 @@
       "palette": "mangrove",
       "width": 1440,
       "height": 900,
-      "bytes": 65621,
-      "sha256": "42feb66ad492c2e70a3ef639d897e70e900c3b29e6e03773ca6ccb784c57810e"
+      "bytes": 106059,
+      "sha256": "04fcab5c06cd086f24565e7ad664fbd68b84c83b21f471e613d528d152ae45ee"
     }
   ]
 }

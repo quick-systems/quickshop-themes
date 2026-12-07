@@ -3,8 +3,8 @@
   "meta": {
     "name": "Cyberline",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Ops terminal: a sticky status bar, a file tree of categories and the catalog as dense monospace rows on a measured grid.",
+    "version": "2.1.0",
+    "description": "Ops terminal: a scanline console header with a radar sweep, a file tree of categories and the catalog as dense monospace rows with status lights.",
     "tags": [
       "dark",
       "terminal",
@@ -59,7 +59,7 @@
   "layout": {
     "header": {
       "style": "bar",
-      "sticky": true
+      "sticky": false
     },
     "hero": {
       "style": "none"

@@ -3,8 +3,8 @@
   "meta": {
     "name": "Blocky",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Minecraft native: pixel type, a grass block banner, bevelled inventory slots, item tooltips and hard pixel shadows.",
+    "version": "2.1.0",
+    "description": "Minecraft native: pixel type, a grass and dirt banner, isometric block art in bevelled inventory slots and hard pixel shadows.",
     "tags": [
       "dark",
       "pixel",

@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "midnight",
   "slug": "midnight",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-05T23:37:15.338Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "6a4f2923c27060080b0009d83ed264ed3634f219cf50dc1a1cf36c57dd7d9424",
+  "generatedAt": "2026-12-07T20:46:44.273Z",
+  "renderer": null,
+  "sourceHash": "66e9fcd2312711bacd9d147d68e283b62c4158ecfd067dd156e51c1a2bd754ed",
   "palettes": [
     "default",
     "last-train",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 68210,
-      "sha256": "217a2a0e0b96ca8f8ebdc6bcaf7ca0e48f0218fe82465af01ae41a801221da17"
+      "bytes": 94069,
+      "sha256": "c814e4aebedb7266a2832bfcaf5e68926b08a93075dc2877f5ffe3d16b144b30"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 76368,
-      "sha256": "531af4a2ec37680f0bb824e203e91373b74586b2afec7e6cd68e6a06136f2ca0"
+      "bytes": 106127,
+      "sha256": "680547acd6345b8984db70e5b9a31e0715d9fcdc6a32fce532ffb2d62fe3fa7a"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 67679,
-      "sha256": "01dabb9929fc69e245ab1c9e208946da7db65d3389990170a5d0367113f8313d"
+      "bytes": 78732,
+      "sha256": "6535e3bdaf8bb833d31a8888927bd1a03caf3daf4296883aafe2e59a676d9283"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 64597,
-      "sha256": "a253ce2935fd790d0c4145c0b12de3e52ac5f227db0c714e640f8ebc6343787e"
+      "bytes": 82127,
+      "sha256": "37f3fd56bf6a0984ca33d63049ccc3738bdc943c0c84ddf3da10744f05b059ff"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 129055,
-      "sha256": "78c2214ff026cb58b7da9d7daa735044d88e9f8ad85d437912b03055396c30e1"
+      "bytes": 117500,
+      "sha256": "5a9862f0c59d4e36a33630f1214beaf2cb19acbabf267cb11aab7feefcf05232"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 111590,
-      "sha256": "a2f489938a7884f46254ca7af1ec011c5a96b536a67e00ffbd30689ac6e1d887"
+      "bytes": 122439,
+      "sha256": "f03f2e8510a14bcc41b994b8ce538a8f9dc76d7996e9baf877cc0133d49f8c46"
     },
     {
       "file": "palettes/last-train.png",
@@ -90,8 +90,8 @@
       "palette": "last-train",
       "width": 1440,
       "height": 900,
-      "bytes": 75656,
-      "sha256": "f05c8f2eb0a897c2d34e9a70f4bb95303859e7b865e908e51c37565757ff0dd0"
+      "bytes": 102246,
+      "sha256": "a0e3ecbde72c86d29752c552387523753f5bbaf0f249e27579756de1e1ed9aac"
     },
     {
       "file": "palettes/sleeper.png",
@@ -101,8 +101,8 @@
       "palette": "sleeper",
       "width": 1440,
       "height": 900,
-      "bytes": 76598,
-      "sha256": "7ca12aba0858aaf584bda69e25b9c58ce85d4aa2aa39ef3fc3db18e5ccc6615d"
+      "bytes": 106401,
+      "sha256": "017dfcc8245bc15891699af8b739fb209cc877566dfd31bd63b7c631b62e7eb3"
     },
     {
       "file": "palettes/platform.png",
@@ -112,8 +112,8 @@
       "palette": "platform",
       "width": 1440,
       "height": 900,
-      "bytes": 76105,
-      "sha256": "7254a7579b6c381d4c7f42f849319f8d8ab4ec8dbf28c88160dc7679ea19b0b9"
+      "bytes": 95476,
+      "sha256": "f71c9a9ef5c07365b80697845d1526396eb925e90341addaf3543cab2a5f3cfe"
     }
   ]
 }

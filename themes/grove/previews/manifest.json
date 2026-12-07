@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "grove",
   "slug": "grove",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-05T23:36:02.352Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "8553bc62085a0938163e7792c139ceecc43c03957a15184561244dd5f4dec884",
+  "generatedAt": "2026-12-07T20:46:26.147Z",
+  "renderer": null,
+  "sourceHash": "b580b344124eefaec90a8d2228e9879901c0949ac08d76f6d6b0743a6a916cc4",
   "palettes": [
     "default",
     "harvest",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 81102,
-      "sha256": "0de55ff924dd57cdd84a444e3302577f846574669c6c602a420453a490694980"
+      "bytes": 98604,
+      "sha256": "29d20b7887d6aeea662b3cb82f857b45b16d2c0566dd14e194f9f0c836c4d057"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 94906,
-      "sha256": "9ab0dc1287fb02b990c587de8cf638950b3ffa20c42eed5d04b27198a9d3b38d"
+      "bytes": 118207,
+      "sha256": "2d7f7320a509310ac5a858aa798fdd103f2af50e086e67475ee144e084f11fc8"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 60800,
-      "sha256": "ddcca6bcfff92c727415e0bf20d2a14346981cd0bb7b862a909e229bf2b70aa0"
+      "bytes": 105724,
+      "sha256": "6965e8be60799add344f9b0db2183ef7bf66483d73af616e71cef81270af51f5"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 75416,
-      "sha256": "f63c60b91c4cc9bea972b79a373c2fd67c41ccc4df12930d2ee1edf94c0baa13"
+      "bytes": 117822,
+      "sha256": "8a7f2382599b132998fe6e0368f67f773eeabfb2d7b4aa08fd63a235c5c297de"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 102388,
-      "sha256": "5f2fff19f304b012dd64f009c3ef4109f673aaededfadfd233054e05c5e60014"
+      "bytes": 140374,
+      "sha256": "fcbaf65ebeb4bd0d326d8a61e6a098abb7c6b36287a1c96e3dda3aa06994e2bc"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 137666,
-      "sha256": "dffe840727e316cc49ef656b729a621d47999fb322e3c8b28b0b93be907e7c89"
+      "bytes": 163420,
+      "sha256": "e3d2c439cd32db55cff9ce7c96fa4246845809aa02470dc82a3296b879fa3f46"
     },
     {
       "file": "palettes/harvest.png",
@@ -90,8 +90,8 @@
       "palette": "harvest",
       "width": 1440,
       "height": 900,
-      "bytes": 96178,
-      "sha256": "a28bf45843d7e08eab76cf994158e92dced14df6c3b4a8676db676e011113451"
+      "bytes": 120439,
+      "sha256": "db6e90fe8e7ceadab614fd70bb855990dd9d04c545512c970c51ec9986d90132"
     },
     {
       "file": "palettes/lantern.png",
@@ -101,8 +101,8 @@
       "palette": "lantern",
       "width": 1440,
       "height": 900,
-      "bytes": 96403,
-      "sha256": "0470910945d5c360532c6523525e2dd3e05097fd32837b91006a67a7e23f93f4"
+      "bytes": 119875,
+      "sha256": "01d8c1af74515ce6e49448dbe85823b2fc521c79207d764157742fa5ca7fd1b4"
     },
     {
       "file": "palettes/lavender.png",
@@ -112,8 +112,8 @@
       "palette": "lavender",
       "width": 1440,
       "height": 900,
-      "bytes": 96424,
-      "sha256": "7c218ecb9ac3d64ccd6a5eade76fafd8d4722f042339da1f1efea58a61991f64"
+      "bytes": 120928,
+      "sha256": "767e8d1d3bfee855a09e57c48657e32decb10997cc0d02219d45774f1d4e8c1b"
     }
   ]
 }

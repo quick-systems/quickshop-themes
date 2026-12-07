@@ -2,10 +2,11 @@
 <defs><radialGradient id="glow" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#c9a54c" stop-opacity="0.55"/><stop offset="1" stop-color="#0a0908" stop-opacity="0"/></radialGradient>
 <linearGradient id="band" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a54c"/><stop offset="1" stop-color="#dcc07a"/></linearGradient></defs>
 <rect width="640" height="400" fill="#0a0908"/>
-<rect x="294" y="34" width="52" height="52" rx="15" fill="#c9a54c"/>
-<text x="320" y="122" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ede1">Obsidian</text>
-<rect x="250" y="138" width="140" height="10" rx="5" fill="#a69d8d" opacity="0.7"/>
-<rect x="262" y="156" width="116" height="20" rx="10" fill="#110f0d" stroke="#2f2920"/>
+<rect x="352" y="34" width="264" height="132" rx="0" fill="url(#band)" opacity="0.85"/>
+<rect x="40" y="52" width="44" height="44" rx="12" fill="#c9a54c"/>
+<text x="98" y="84" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800" fill="#f3ede1">Obsidian</text>
+<rect x="98" y="104" width="150" height="10" rx="5" fill="#a69d8d" opacity="0.7"/>
+<rect x="98" y="126" width="120" height="22" rx="11" fill="#110f0d" stroke="#2f2920"/>
 <rect x="28" y="196" width="284" height="180" rx="0" fill="#110f0d" stroke="#2f2920"/>
 <rect x="40" y="208" width="260" height="70" rx="0" fill="#c9a54c" opacity="0.28"/>
 <rect x="40" y="292" width="182" height="11" rx="5" fill="#f3ede1"/>

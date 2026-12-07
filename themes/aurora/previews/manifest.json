@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "aurora",
   "slug": "aurora",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-05T23:34:51.328Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "7df36fd3bf99e8ae4c747827b8257dd54038480d0e7ee1ebeb5eea653dcc3bcd",
+  "generatedAt": "2026-12-07T20:45:20.318Z",
+  "renderer": null,
+  "sourceHash": "dcd14fa6dec2fe31f6289f0d4ebdfa4b1d5c19f13ab189fcd994a8b05ed56afc",
   "palettes": [
     "default",
     "borealis",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 152500,
-      "sha256": "7370e89c9e6f9e1018ac1b18a1257439fdfd97f5dd3802356f9bbf088110db21"
+      "bytes": 333129,
+      "sha256": "d4eb043dec2700e05b7f380c6a09acfb8ce2c9f7cbad420f3e12a9aff47ede1a"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 161501,
-      "sha256": "bc0ddca5a158270ff6bb822a8743231278f0d7420ec390cf9c2996e0af96c5b1"
+      "bytes": 431958,
+      "sha256": "6b051a4fdc457cba88a470cebe45e0d911da93b8a8f20ca70a8f741336cbacf7"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 56033,
-      "sha256": "4ddb3291322fb9e6c44b6cf066a7962d495989a185b309f5e566b1a442402daa"
+      "bytes": 199670,
+      "sha256": "640ae17759491c8a2734a9bd196797b2d69d00ddd9b6f77810797f3a6e79981c"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 56973,
-      "sha256": "b76a5de74e4641c5937dc6e1473e5a14bc8d72d222772ec230925243f9154654"
+      "bytes": 206706,
+      "sha256": "f52cc4b8e09be5ed77f82a22a27b630bb14845c7c6526e3505299e8b7e637de5"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 96043,
-      "sha256": "e9f3a3c8eed90aa6dc543583cbe195b81b6140065104ed23874b0ba74a3d6b44"
+      "bytes": 151258,
+      "sha256": "944d6377f8dc43a4827c6413787123016db90b98d62a30f3ca2c7b9811128c89"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 206624,
-      "sha256": "e7b479a3de7edd361e2ce250831b951ceaa703d6e96c179ede701fc373c0f8b3"
+      "bytes": 385711,
+      "sha256": "65cba92fc71e98f0125ccaedf901fd2faa0026bf5fa1d4ffef8dbfdbc23eb847"
     },
     {
       "file": "palettes/borealis.png",
@@ -90,8 +90,8 @@
       "palette": "borealis",
       "width": 1440,
       "height": 900,
-      "bytes": 166421,
-      "sha256": "f989a7f573758a7e8c44e4c0151883962ff310a21804181898bcad704c5d246d"
+      "bytes": 434372,
+      "sha256": "6bd6b29213f6a62eeae4cdef1b28548735a17b9db44ce1325cbf19139a817527"
     },
     {
       "file": "palettes/glacier.png",
@@ -101,8 +101,8 @@
       "palette": "glacier",
       "width": 1440,
       "height": 900,
-      "bytes": 183552,
-      "sha256": "0de1ee5450235c41fe3e3f64b36f4a9d97d386538677ac87a24dba00509374c4"
+      "bytes": 446264,
+      "sha256": "7b74f8d79dc7d3dd53bb0e31c90b667312a91ee342ffcc20da8b8e65ec383657"
     },
     {
       "file": "palettes/midnight-sun.png",
@@ -112,8 +112,8 @@
       "palette": "midnight-sun",
       "width": 1440,
       "height": 900,
-      "bytes": 186032,
-      "sha256": "d88af97ee48745cb6a176e1bb96c37b0f0261728689f60c1e2305b7e7c195ce8"
+      "bytes": 453496,
+      "sha256": "1ae2359cfca8ff53258be705beca0a830f540050541731126b4a247cd50c160e"
     }
   ]
 }
