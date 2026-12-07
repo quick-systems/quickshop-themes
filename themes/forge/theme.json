@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Forge",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Master smithy: embers rising out of a glowing forge mouth, riveted iron plates that heat up under your cursor, forged item art, molten buttons and sparks when you pick something.",
+    "tags": [
+      "premium",
+      "dark",
+      "fantasy",
+      "metal",
+      "animated",
+      "gaming"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0c0a09",
+      "fg": "#f6eee8",
+      "muted": "#b9a79a",
+      "card": "#171311",
+      "border": "#3a2d25",
+      "accent": "#ff8a2a",
+      "accent2": "#ffc46b",
+      "accentFg": "#1a0c02",
+      "success": "#7ee2a0",
+      "warning": "#ffd166",
+      "danger": "#ff8a7a",
+      "elevated": "#1f1916",
+      "focus": "#ffe08a"
+    },
+    "palette": {
+      "name": "Molten",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "grotesk",
+      "headingFamily": "condensed",
+      "baseSize": 16,
+      "headingWeight": 700,
+      "letterSpacing": 0.02
+    },
+    "radius": {
+      "card": 6,
+      "button": 4,
+      "input": 4
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "glow"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "lively"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "banner"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 4,
+      "gap": 18,
+      "cardStyle": "solid"
+    },
+    "navigation": {
+      "style": "cards"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "categories",
+      "products",
+      "motd",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "square"
+    },
+    "input": {
+      "style": "outline"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": true
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "outline"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 2,
+      "headerStyle": "classic"
+    }
+  },
+  "palettes": [
+    {
+      "id": "cold-steel",
+      "name": "Cold Steel",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0a0d10",
+        "fg": "#eef3f7",
+        "muted": "#a7b4bf",
+        "card": "#141a20",
+        "border": "#2c3843",
+        "accent": "#8fc7ff",
+        "accent2": "#d6ecff",
+        "accentFg": "#06121e",
+        "success": "#7ee2a0",
+        "warning": "#ffd166",
+        "danger": "#ff8a7a",
+        "elevated": "#1a222a",
+        "focus": "#ffd479"
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze Works",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0e0b07",
+        "fg": "#f7efe2",
+        "muted": "#c2b098",
+        "card": "#1a150e",
+        "border": "#41331f",
+        "accent": "#e0a95c",
+        "accent2": "#ffd59a",
+        "accentFg": "#1a1003",
+        "success": "#7ee2a0",
+        "warning": "#ffd166",
+        "danger": "#ff8a7a",
+        "elevated": "#221b12",
+        "focus": "#9fe0ff"
+      }
+    },
+    {
+      "id": "dragonfire",
+      "name": "Dragonfire",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#100606",
+        "fg": "#fbecea",
+        "muted": "#c9a39f",
+        "card": "#1e0c0b",
+        "border": "#4a1f1b",
+        "accent": "#ff6a4d",
+        "accent2": "#ffb26b",
+        "accentFg": "#200403",
+        "success": "#7ee2a0",
+        "warning": "#ffd166",
+        "danger": "#ff8a7a",
+        "elevated": "#271210",
+        "focus": "#ffe28a"
+      }
+    },
+    {
+      "id": "frost-iron",
+      "name": "Frost Iron",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#070b10",
+        "fg": "#eaf6ff",
+        "muted": "#9fb6c8",
+        "card": "#101820",
+        "border": "#24394b",
+        "accent": "#7fe3ff",
+        "accent2": "#c9f3ff",
+        "accentFg": "#03151f",
+        "success": "#7ee2a0",
+        "warning": "#ffd166",
+        "danger": "#ff8a7a",
+        "elevated": "#152230",
+        "focus": "#ffb3d1"
+      }
+    }
+  ]
+}

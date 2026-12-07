@@ -1,0 +1,143 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "prism",
+  "slug": "prism",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T21:24:50.978Z",
+  "renderer": null,
+  "sourceHash": "bd0bf013565bdd2373b3fcce20095e91e13207c178ccca7f35b5d25dd81e2161",
+  "palettes": [
+    "default",
+    "daylight-crystal",
+    "rose-quartz",
+    "emerald",
+    "aurora-glass",
+    "mono"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 340881,
+      "sha256": "1aefed7e690a076784cd3b0e718b1183555890bfa644184aee5eedc1a1b69888"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 397144,
+      "sha256": "a34a4ff55cca99d99bc02ff30e638b84fc2d0644386a60400ad07ae6c9595c1e"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 249195,
+      "sha256": "6148b09364270d2ac40a3bdfc173c130f59dee01a837ff7e0f2392257605b5a8"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 228491,
+      "sha256": "cd970f33046af47d568c33aac09df1429d3101387af855864a3629b2651939eb"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 181106,
+      "sha256": "802340a04314ed4950a2b393ec5e4ed3f7fde807df4e8ae91ae9f3b047abaaab"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 513514,
+      "sha256": "3aae4a6e64c1602e279853e2e8898113baf9ea3570b31ca3c27486a530cf9dde"
+    },
+    {
+      "file": "palettes/daylight-crystal.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "daylight-crystal",
+      "width": 1440,
+      "height": 900,
+      "bytes": 425458,
+      "sha256": "63b6c42cf87d9ad1c4a53c57b3d5f953d6c31009bd36d461b39b4a23b8ac13a4"
+    },
+    {
+      "file": "palettes/rose-quartz.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "rose-quartz",
+      "width": 1440,
+      "height": 900,
+      "bytes": 401515,
+      "sha256": "23b6fe2d42fb7617d947d8810e42c6de84fdd7c3eecb329c06f1717967fb054c"
+    },
+    {
+      "file": "palettes/emerald.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "emerald",
+      "width": 1440,
+      "height": 900,
+      "bytes": 398838,
+      "sha256": "be14f2625dab6fa310758486d74f246c58b2bfb03ec78fe6cc68683e454a6021"
+    },
+    {
+      "file": "palettes/aurora-glass.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "aurora-glass",
+      "width": 1440,
+      "height": 900,
+      "bytes": 399756,
+      "sha256": "965954dcf5fde0db78df2dc93713b72ba69fc2ddb09c10c6b9c8e1de3537543e"
+    },
+    {
+      "file": "palettes/mono.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "mono",
+      "width": 1440,
+      "height": 900,
+      "bytes": 359268,
+      "sha256": "9f7a402c6fb684d71942528e3295f96a0fb9d498ba8f4661bc5b3847c93b0ed8"
+    }
+  ]
+}

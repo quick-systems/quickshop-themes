@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "obsidian",
   "slug": "obsidian",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T20:47:34.887Z",
+  "generatedAt": "2026-12-07T21:25:56.767Z",
   "renderer": null,
-  "sourceHash": "647b3cfb65e16d77db382ecba8e4ba51742f49b5b62f3fa703f9db69acf88656",
+  "sourceHash": "df2c5b16f432a4baae1f8cf087a63066f6110a98f24e6ed40018710e6f9e73f0",
   "palettes": [
     "default",
     "ivory",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 268933,
-      "sha256": "63c613bd018209145b546de3cc217f3b5665508635ba1d62930bf9df0fe9a156"
+      "bytes": 272649,
+      "sha256": "7eb80e79dd5b62c4e15401c10ecfe6bec8b01fdb7df4daeca3433d96d5ba8405"
     },
     {
       "file": "03.png",

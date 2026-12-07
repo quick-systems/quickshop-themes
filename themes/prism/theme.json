@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Prism",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Holographic glass: drifting refracted light behind a shimmering title, frosted cards that tilt toward you with an iridescent edge, prism art on every product and buttons that catch the light.",
+    "tags": [
+      "premium",
+      "glass",
+      "holographic",
+      "modern",
+      "animated",
+      "dark"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#070712",
+      "fg": "#f1f0ff",
+      "muted": "#aeaccd",
+      "card": "#11112a",
+      "border": "#2c2b55",
+      "accent": "#b9a8ff",
+      "accent2": "#8fe3ff",
+      "accentFg": "#120c33",
+      "success": "#5ee6b0",
+      "warning": "#ffd76a",
+      "danger": "#ff8fa3",
+      "elevated": "#171637",
+      "focus": "#ff9ee8"
+    },
+    "palette": {
+      "name": "Midnight Prism",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "geist",
+      "headingFamily": "grotesk",
+      "baseSize": 16,
+      "headingWeight": 700,
+      "letterSpacing": -0.03
+    },
+    "radius": {
+      "card": 22,
+      "button": 40,
+      "input": 14
+    },
+    "shadow": {
+      "card": "md",
+      "button": "glow"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "lively"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "gradient"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 3,
+      "gap": 20,
+      "cardStyle": "glass"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "minimal"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "soft"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "centered"
+    }
+  },
+  "palettes": [
+    {
+      "id": "daylight-crystal",
+      "name": "Daylight Crystal",
+      "scheme": "light",
+      "colors": {
+        "bg": "#eef0f8",
+        "fg": "#14142a",
+        "muted": "#4a4a68",
+        "card": "#fbfbff",
+        "border": "#cfd2e6",
+        "accent": "#4b36c9",
+        "accent2": "#0a6c8f",
+        "accentFg": "#ffffff",
+        "success": "#0d7a55",
+        "warning": "#8a5a00",
+        "danger": "#b3203c",
+        "elevated": "#ffffff",
+        "focus": "#c2187e"
+      }
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#12070e",
+        "fg": "#fff0f6",
+        "muted": "#d3a9bd",
+        "card": "#22101b",
+        "border": "#4a2439",
+        "accent": "#ffb3d9",
+        "accent2": "#ffd6a8",
+        "accentFg": "#2a0718",
+        "success": "#5ee6b0",
+        "warning": "#ffd76a",
+        "danger": "#ff8fa3",
+        "elevated": "#2a1421",
+        "focus": "#a8e8ff"
+      }
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald Refraction",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#04100c",
+        "fg": "#eafff6",
+        "muted": "#9fc7b8",
+        "card": "#0b1f18",
+        "border": "#1f4537",
+        "accent": "#7ff0c4",
+        "accent2": "#b6f5ff",
+        "accentFg": "#04241a",
+        "success": "#5ee6b0",
+        "warning": "#ffd76a",
+        "danger": "#ff8fa3",
+        "elevated": "#10271f",
+        "focus": "#ffd36b"
+      }
+    },
+    {
+      "id": "aurora-glass",
+      "name": "Aurora Glass",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#060a16",
+        "fg": "#eef6ff",
+        "muted": "#a3b3cf",
+        "card": "#0f1830",
+        "border": "#26365c",
+        "accent": "#9ee7ff",
+        "accent2": "#c7a8ff",
+        "accentFg": "#061a2a",
+        "success": "#5ee6b0",
+        "warning": "#ffd76a",
+        "danger": "#ff8fa3",
+        "elevated": "#141f3a",
+        "focus": "#ffcf8a"
+      }
+    },
+    {
+      "id": "mono",
+      "name": "Mono Chrome",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#0b0b0d",
+        "fg": "#f4f4f6",
+        "muted": "#b1b1b8",
+        "card": "#17171b",
+        "border": "#34343c",
+        "accent": "#e8e8ee",
+        "accent2": "#c9c9d2",
+        "accentFg": "#0b0b0d",
+        "success": "#5ee6b0",
+        "warning": "#ffd76a",
+        "danger": "#ff8fa3",
+        "elevated": "#1d1d22",
+        "focus": "#9fd8ff"
+      }
+    }
+  ]
+}
