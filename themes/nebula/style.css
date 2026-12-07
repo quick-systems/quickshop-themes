@@ -97,3 +97,27 @@
 .qs-store .qs-card,.qs-store .qs-mode-card,.qs-store .qs-top-card,.qs-store .qs-btn,.qs-store .qs-card-media img{transition:none}
 .qs-store .qs-card:hover,.qs-store .qs-mode-card:hover,.qs-store .qs-top-card:hover,.qs-store .qs-card:hover .qs-card-media img,.qs-store .qs-btn:active{transform:none}
 }
+.qs-store .qs-card{position:relative;overflow:hidden}
+.qs-store .qs-card::before{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--qs-accent-2) 26%,transparent),transparent);transform:translateX(-160%) skewX(-18deg);pointer-events:none;z-index:2}
+.qs-store .qs-card:hover,.qs-store .qs-card:focus-within{border-color:color-mix(in srgb,var(--qs-accent) 70%,var(--qs-border));box-shadow:0 0 0 1px color-mix(in srgb,var(--qs-accent) 35%,transparent),0 28px 60px -24px color-mix(in srgb,var(--qs-accent) 55%,transparent)}
+.qs-store .qs-btn{background-image:linear-gradient(100deg,transparent 0 35%,color-mix(in srgb,#ffffff 34%,transparent) 50%,transparent 65% 100%);background-size:250% 100%;background-position:120% 0;background-repeat:no-repeat}
+.qs-store .qs-btn:active{transform:translateY(1px) scale(.98)}
+.qs-store .qs-card-price{text-shadow:0 0 18px color-mix(in srgb,var(--qs-accent) 45%,transparent)}
+@media (prefers-reduced-motion:no-preference){
+.qs-store[data-hero="split"] .qs-hero-art{animation:qsFloat 9s ease-in-out infinite}
+.qs-store[data-hero="split"] .qs-hero-art::after{animation:qsBreathe 6s ease-in-out infinite}
+.qs-store .qs-sub::before{animation:qsTwinkle 4s ease-in-out infinite}
+.qs-store .qs-logo{animation:qsGlow 7s ease-in-out infinite}
+.qs-store .qs-card{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease,border-color .3s ease}
+.qs-store[data-motion="lively"][data-cards="glass"] .qs-card:hover,.qs-store[data-motion="lively"][data-cards="glass"] .qs-card:focus-within{transform:translateY(-8px)}
+.qs-store .qs-card:hover::before{animation:qsSweep 1.2s ease-out 1}
+.qs-store .qs-card:hover .qs-card-price{animation:qsBadgePop .45s ease-out 1}
+.qs-store .qs-btn{transition:background-position .8s ease,box-shadow .3s ease,transform .12s ease}
+.qs-store .qs-btn:hover{background-position:-20% 0}
+.qs-store .qs-empty{animation:qsBreathe 5s ease-in-out infinite}
+.qs-store .qs-rank-1{animation:qsBreathe 4s ease-in-out infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.qs-store .qs-card,.qs-store .qs-btn{transition:none}
+.qs-store .qs-card:hover,.qs-store .qs-card:focus-within,.qs-store .qs-btn:active{transform:none}
+}

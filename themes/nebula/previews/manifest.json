@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "nebula",
   "slug": "nebula",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T20:47:00.863Z",
+  "generatedAt": "2026-12-07T21:25:42.309Z",
   "renderer": null,
-  "sourceHash": "98466c759b59a6c6f07d8751daffaf722e34c93be85c9d42713d3ed07ecaf968",
+  "sourceHash": "a6df2f0995df8fddb7144c59e4838963bbfc8da572077d0d8941ab5ba60d3687",
   "palettes": [
     "default",
     "pulsar",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 280833,
-      "sha256": "e21b0d9ec480df8453660dc3a0349f4c287c4c6ce97f23ddd1b6b1ab9699f28a"
+      "bytes": 297965,
+      "sha256": "c72763dd961f5c5550210c0e76845a576bd4a910368a17e9ea5778afafcda57e"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 253193,
-      "sha256": "4fba4707b57cfc917994de528f5c18ce35fe42a71278cc58ec7ede3fcb09bd73"
+      "bytes": 256815,
+      "sha256": "b064f697a937270ae7bb9d6592ebc2dc7df0892377360688aa08cde3070cf8c7"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 153713,
-      "sha256": "3d295bdcad7a621c4e72d52300f0501f2a10226fa5f21f6af38485ed943ddded"
+      "bytes": 154439,
+      "sha256": "d9a825c39c2c49a86350089922fbfdc9c16b7e8e567d1791380421bdaf3e618b"
     },
     {
       "file": "05.png",

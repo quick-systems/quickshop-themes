@@ -1,0 +1,131 @@
+{
+  "manifestVersion": 1,
+  "rendererVersion": 1,
+  "theme": "realm",
+  "slug": "realm",
+  "version": "1.0.0",
+  "status": "ready",
+  "generatedAt": "2026-12-07T21:25:25.906Z",
+  "renderer": null,
+  "sourceHash": "2c2fe823460c50dfe0b219a29e2a72b9c7beeb1fdfc2e0370d6fe92ef7a3fc96",
+  "palettes": [
+    "default",
+    "elven-forest",
+    "infernal",
+    "frost-giants",
+    "desert-kingdom"
+  ],
+  "cover": "cover.png",
+  "files": [
+    {
+      "file": "cover.png",
+      "kind": "cover",
+      "scene": "cover",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1280,
+      "height": 800,
+      "bytes": 341944,
+      "sha256": "e867fc18cd2d6fa444d9456a8b1526f54dd8553815b8fa521291a6f8c9cded7a"
+    },
+    {
+      "file": "01.png",
+      "kind": "screenshot",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 377700,
+      "sha256": "8dcbb5e1dd26d3a32e64f5bbd67ec0e07b11feeaa873a566343630564fbb18de"
+    },
+    {
+      "file": "02.png",
+      "kind": "screenshot",
+      "scene": "catalog",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 211362,
+      "sha256": "84bd2127cd9267ce45d98139f6819803386fbe3d2dfae979750644f731010bfb"
+    },
+    {
+      "file": "03.png",
+      "kind": "screenshot",
+      "scene": "motd",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 130359,
+      "sha256": "e8bc170cc95f41b1e2dcd71cd541185cffa078b529951b42968be562781bb03e"
+    },
+    {
+      "file": "04.png",
+      "kind": "screenshot",
+      "scene": "checkout",
+      "device": "desktop",
+      "palette": "default",
+      "width": 1440,
+      "height": 900,
+      "bytes": 166772,
+      "sha256": "fbf216a4c8c8c9dc15647957db478083f942de1f2778b4d434912c78bb6a5db7"
+    },
+    {
+      "file": "05.png",
+      "kind": "screenshot",
+      "scene": "mobile",
+      "device": "mobile",
+      "palette": "default",
+      "width": 780,
+      "height": 1688,
+      "bytes": 466685,
+      "sha256": "fb58e382e79d462942a444868e075dafee8283c94cfc39523bc0e80d2e806da1"
+    },
+    {
+      "file": "palettes/elven-forest.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "elven-forest",
+      "width": 1440,
+      "height": 900,
+      "bytes": 384977,
+      "sha256": "6317350a49b2076469db3d03c61d361dae8e416a5893217054854c559e48cd6a"
+    },
+    {
+      "file": "palettes/infernal.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "infernal",
+      "width": 1440,
+      "height": 900,
+      "bytes": 358507,
+      "sha256": "eae781589c9f7dbd931c8bd4acdcb5e50d460872cb9b464dd8850fe64c46ecaf"
+    },
+    {
+      "file": "palettes/frost-giants.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "frost-giants",
+      "width": 1440,
+      "height": 900,
+      "bytes": 373313,
+      "sha256": "af971ad3ccd73e15ad02c536ffd03d4f599cabdd3f85034d7aad8cfc844e0e19"
+    },
+    {
+      "file": "palettes/desert-kingdom.png",
+      "kind": "palette",
+      "scene": "hero",
+      "device": "desktop",
+      "palette": "desert-kingdom",
+      "width": 1440,
+      "height": 900,
+      "bytes": 341744,
+      "sha256": "121364a3f5d956093e6921a57ab42d442fca36ec81b4b00acee89b37df71cd7e"
+    }
+  ]
+}

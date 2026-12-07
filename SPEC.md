@@ -193,6 +193,10 @@ A theme can offer up to 6 extra color sets. The shop owner picks one in the dash
 
 The token CSS is generated before your custom CSS, so a rule in `style.css` wins over a token with the same specificity. The bundled themes repeat their color variables at the top of `style.css` so that older quickshop versions, which only read `style.css`, still show the right colors. Keep those values equal to the tokens, or leave them out.
 
+### Motion
+
+`@keyframes` cannot be declared in a theme, but every storefront ships a motion library you can name in `animation`: `qsGlow` (float and scale), `qsFloat` (gentle bob), `qsSpin` and `qsSpinReverse` (full turn), `qsDrift` (moves `background-position` by 480px 240px), `qsShimmer` (moves `background-position` from 200% to -200%, pair it with a `background-size` above 100%), `qsEmber` (rises 200px and fades), `qsTwinkle` and `qsBreathe` (opacity pulses), `qsSway` (small rotation), `qsHue` (hue rotation), `qsSweep` (a skewed light band crossing its element), `qsFadeUp`, `qsBadgePop` and `qsPulse`. Put every animation inside `@media (prefers-reduced-motion:no-preference)`; quickshop also stops all animations for visitors who ask for reduced motion. Entrance animations release `transform` when they end, so hover transforms work. Premium themes (the `premium` tag) are where this library is used the most.
+
 ## DOM contract
 
 The storefront renders this structure. Classes and data attributes not listed here are internal and may change.

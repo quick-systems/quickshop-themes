@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Realm",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Fantasy RPG item shop: rune circles turning behind an illuminated title, drifting motes of light, and item frames that show their rarity, from common to a shimmering legendary.",
+    "tags": [
+      "premium",
+      "dark",
+      "fantasy",
+      "rpg",
+      "animated",
+      "gaming"
+    ]
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0b0816",
+      "fg": "#f3ecff",
+      "muted": "#b5a9d1",
+      "card": "#151027",
+      "border": "#352a5c",
+      "accent": "#c7a6ff",
+      "accent2": "#ffd27a",
+      "accentFg": "#1a0d33",
+      "success": "#7ee6a8",
+      "warning": "#ffd36b",
+      "danger": "#ff8f8f",
+      "elevated": "#1c1533",
+      "focus": "#7fe6ff"
+    },
+    "palette": {
+      "name": "Arcane",
+      "scheme": "dark"
+    },
+    "typography": {
+      "family": "humanist",
+      "headingFamily": "editorial",
+      "baseSize": 16,
+      "headingWeight": 700,
+      "letterSpacing": 0.01
+    },
+    "radius": {
+      "card": 10,
+      "button": 8,
+      "input": 8
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "glow"
+    },
+    "spacing": {
+      "scale": "normal"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "lively"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "centered",
+      "sticky": false
+    },
+    "hero": {
+      "style": "poster"
+    },
+    "products": {
+      "layout": "grid",
+      "columns": 3,
+      "gap": 22,
+      "cardStyle": "outline"
+    },
+    "navigation": {
+      "style": "pills"
+    },
+    "footer": {
+      "style": "simple"
+    },
+    "sections": [
+      "info",
+      "network",
+      "categories",
+      "products",
+      "motd",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "inline"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "rounded"
+    },
+    "input": {
+      "style": "filled"
+    },
+    "productCard": {
+      "variant": "classic",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "outline"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 900,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "centered"
+    }
+  },
+  "palettes": [
+    {
+      "id": "elven-forest",
+      "name": "Elven Forest",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#06110b",
+        "fg": "#ecfff2",
+        "muted": "#a8c8b2",
+        "card": "#0d1f15",
+        "border": "#244a33",
+        "accent": "#8ef0a8",
+        "accent2": "#f2e38a",
+        "accentFg": "#04210f",
+        "success": "#7ee6a8",
+        "warning": "#ffd36b",
+        "danger": "#ff8f8f",
+        "elevated": "#12281b",
+        "focus": "#c9a6ff"
+      }
+    },
+    {
+      "id": "infernal",
+      "name": "Infernal",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#130606",
+        "fg": "#fff0ea",
+        "muted": "#d0a79c",
+        "card": "#220c0a",
+        "border": "#55201a",
+        "accent": "#ff8a5c",
+        "accent2": "#ffd36b",
+        "accentFg": "#2a0602",
+        "success": "#7ee6a8",
+        "warning": "#ffd36b",
+        "danger": "#ff8f8f",
+        "elevated": "#2b1210",
+        "focus": "#a6c8ff"
+      }
+    },
+    {
+      "id": "frost-giants",
+      "name": "Frost Giants",
+      "scheme": "dark",
+      "colors": {
+        "bg": "#060c14",
+        "fg": "#eaf6ff",
+        "muted": "#a2b8cc",
+        "card": "#0e1828",
+        "border": "#263d5a",
+        "accent": "#9fdcff",
+        "accent2": "#e6f3ff",
+        "accentFg": "#04182a",
+        "success": "#7ee6a8",
+        "warning": "#ffd36b",
+        "danger": "#ff8f8f",
+        "elevated": "#142238",
+        "focus": "#ffb8e0"
+      }
+    },
+    {
+      "id": "desert-kingdom",
+      "name": "Desert Kingdom",
+      "scheme": "light",
+      "colors": {
+        "bg": "#f4ead6",
+        "fg": "#2a1a0c",
+        "muted": "#5e4630",
+        "card": "#fbf4e6",
+        "border": "#c9ad82",
+        "accent": "#8a3b0f",
+        "accent2": "#1f5c6b",
+        "accentFg": "#ffffff",
+        "success": "#1f6b38",
+        "warning": "#7a4f00",
+        "danger": "#a32121",
+        "elevated": "#fffaf0",
+        "focus": "#6b2fa8"
+      }
+    }
+  ]
+}
