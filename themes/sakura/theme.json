@@ -3,8 +3,8 @@
   "meta": {
     "name": "Sakura",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Hanami stationery: washi paper, a round seal logo, quiet serif titles, wave pattern plates and one featured item.",
+    "version": "2.1.0",
+    "description": "Hanami stationery: washi paper, a round seal logo, a soft serif title under a blush sun, seigaiha waves and cherry blossom plates with one featured item.",
     "tags": [
       "light",
       "pink",
@@ -34,7 +34,7 @@
     },
     "typography": {
       "family": "system",
-      "headingFamily": "serif",
+      "headingFamily": "editorial",
       "baseSize": 16,
       "headingWeight": 500,
       "letterSpacing": 0.01
@@ -62,7 +62,7 @@
       "sticky": false
     },
     "hero": {
-      "style": "none"
+      "style": "poster"
     },
     "products": {
       "layout": "feature",

@@ -3,8 +3,8 @@
   "meta": {
     "name": "Ink",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Editorial broadsheet: a masthead headline, ruled newspaper columns, text only listings and one red ink accent.",
+    "version": "2.1.0",
+    "description": "Editorial broadsheet: a masthead headline with a halftone front page plate, ruled newspaper columns, text led listings and one red ink accent.",
     "tags": [
       "light",
       "editorial",

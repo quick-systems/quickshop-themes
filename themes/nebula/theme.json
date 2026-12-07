@@ -3,8 +3,8 @@
   "meta": {
     "name": "Nebula",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Deep space star chart: a starfield, an orbit diagram beside the name, mission label type and glass panels over the dark.",
+    "version": "2.1.0",
+    "description": "Deep space star chart: a ringed planet in a nebula window beside the name, mission label type, planet plates and glass panels over a starfield.",
     "tags": [
       "dark",
       "space",

@@ -3,8 +3,8 @@
   "meta": {
     "name": "Obsidian",
     "author": "xKotelek",
-    "version": "2.0.0",
-    "description": "Black and gold maison: a slim wordmark bar, a spotlit featured piece, hairline frames and quiet spaced capitals.",
+    "version": "2.1.0",
+    "description": "Black and gold maison: a serif wordmark beside a spotlit vitrine, faceted gem plates in hairline gold frames and quiet spaced capitals.",
     "tags": [
       "dark",
       "gold",
@@ -58,11 +58,11 @@
   },
   "layout": {
     "header": {
-      "style": "bar",
-      "sticky": true
+      "style": "classic",
+      "sticky": false
     },
     "hero": {
-      "style": "minimal"
+      "style": "split"
     },
     "products": {
       "layout": "feature",
