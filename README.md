@@ -30,10 +30,10 @@ theme is a `theme.json` file that sets design tokens (colors, typography,
 radius, shadows, spacing, fonts), picks layout and component variants (header,
 hero, product layout, navigation, footer, buttons, inputs, notices) and orders
 the page sections. It can also offer up to 6 extra color palettes that shop
-owners switch between without changing the layout. An optional `style.css` adds small touches the tokens cannot express;
-it is checked by a strict CSS checker and must keep every selector under
-`.qs-store`. See [SPEC.md](SPEC.md) for every field, the allowed CSS and the
-full DOM contract.
+owners switch between without changing the layout. An optional `style.css`
+adds small touches the tokens cannot express; it is checked by a strict CSS
+checker and must keep every selector under `.qs-store`. See [SPEC.md](SPEC.md)
+for every field, the allowed CSS and the full DOM contract.
 
 ## Repo layout
 
