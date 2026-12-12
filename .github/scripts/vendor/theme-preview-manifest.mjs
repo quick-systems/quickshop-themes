@@ -119,8 +119,17 @@ export function checkManifest(manifest, { slug, sourceHash, paletteIds = [], fil
   const required = requiredPreviewFiles(paletteIds);
   let incomplete = false;
   let invalid = false;
+  // Palettes added to or removed from theme.json since the render make the set
+  // out of date, not broken: the next render draws the new palette covers.
+  const rendered = Array.isArray(manifest.palettes) ? manifest.palettes : null;
+  let palettesChanged = !rendered || rendered.join() !== ["default", ...paletteIds].join();
   for (const spec of required) {
     const entry = listed.get(spec.file);
+    if (!entry && spec.kind === "palette" && !files.get(spec.file)) {
+      palettesChanged = true;
+      problems.push({ file: spec.file, message: `previews/${spec.file} is rendered with the next previews, the palette is newer than them` });
+      continue;
+    }
     if (!entry) {
       incomplete = true;
       problems.push({ file: spec.file, message: `previews/${spec.file} is not in the manifest` });
@@ -139,7 +148,7 @@ export function checkManifest(manifest, { slug, sourceHash, paletteIds = [], fil
       problems.push({ file: spec.file, message: `previews/${spec.file} does not match the manifest` });
     }
   }
-  const status = invalid ? "invalid" : incomplete ? "incomplete" : manifest.sourceHash !== sourceHash ? "stale" : "ready";
+  const status = invalid ? "invalid" : incomplete ? "incomplete" : palettesChanged || manifest.sourceHash !== sourceHash ? "stale" : "ready";
   if (status === "stale") problems.push({ file: MANIFEST_FILE, message: "the previews were made for an older version of this theme" });
   return { status, problems, entries: required.map((spec) => ({ ...spec, ...(listed.get(spec.file) ?? {}) })) };
 }
