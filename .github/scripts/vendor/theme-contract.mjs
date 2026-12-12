@@ -54,7 +54,7 @@ export const STORE_CLASSES = [
   "qs-redeem", "qs-catalog", "qs-catalog-main", "qs-sidebar",
   "qs-tabs", "qs-tab", "active",
   "qs-modes", "qs-mode-card", "qs-mode-icon", "qs-mode-name", "qs-mode-count", "qs-modebar", "qs-back", "qs-modebar-name",
-  "qs-grid", "qs-card", "qs-card-media", "qs-ph", "qs-card-body", "qs-card-name", "qs-card-price", "qs-price-badge", "qs-buy",
+  "qs-grid", "qs-card", "qs-card-media", "qs-ph", "qs-card-body", "qs-card-name", "qs-card-price", "qs-card-was", "qs-card-desc", "qs-price-badge", "qs-buy",
   "qs-btn", "qs-btn-ghost", "qs-add", "qs-qty", "qs-empty",
   "qs-banner", "qs-notice", "qs-err",
   "qs-fab", "qs-fab-badge", "qs-drawer-wrap", "qs-drawer", "qs-line", "qs-line-name", "qs-remove", "qs-total",

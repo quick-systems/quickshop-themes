@@ -225,7 +225,7 @@ div.qs-store[data-*]              root, carries the data attributes below
         div.qs-modes > button.qs-mode-card > .qs-mode-icon, .qs-mode-name, .qs-mode-count   navigation "cards"
         div.qs-modebar > button.qs-back, .qs-modebar-name
         div.qs-catalog > div.qs-tabs(.qs-sidebar) > button.qs-tab(.active), div.qs-catalog-main   navigation "tabs", "pills", "sidebar"
-        div.qs-grid > div.qs-card > .qs-card-media (.qs-ph, .qs-price-badge), .qs-card-body (.qs-card-name, .qs-card-price, .qs-buy)
+        div.qs-grid > div.qs-card > .qs-card-media (.qs-ph, .qs-price-badge), .qs-card-body (.qs-card-name, .qs-card-desc?, .qs-card-price (s.qs-card-was?), .qs-buy)
         div.qs-empty
         button.qs-btn, button.qs-btn-ghost, .qs-add, .qs-qty, input.qs-input, p.qs-err
       div.qs-top                  section "topBuyers": h2, .qs-top-grid > .qs-top-card.qs-rank-N > .qs-head (.qs-rank), .qs-top-name, .qs-top-amt
@@ -245,7 +245,7 @@ div.qs-store[data-*]              root, carries the data attributes below
 `.qs-motd` `.qs-motd-highlight` `.qs-motd-title` `.qs-motd-body` `.qs-motd-notice` `.qs-motd-links` `.qs-motd-link`
 `.qs-redeem` `.qs-catalog` `.qs-catalog-main` `.qs-sidebar` `.qs-tabs` `.qs-tab` `.active`
 `.qs-modes` `.qs-mode-card` `.qs-mode-icon` `.qs-mode-name` `.qs-mode-count` `.qs-modebar` `.qs-back` `.qs-modebar-name`
-`.qs-grid` `.qs-card` `.qs-card-media` `.qs-ph` `.qs-card-body` `.qs-card-name` `.qs-card-price` `.qs-price-badge` `.qs-buy`
+`.qs-grid` `.qs-card` `.qs-card-media` `.qs-ph` `.qs-card-body` `.qs-card-name` `.qs-card-price` `.qs-card-was` `.qs-card-desc` `.qs-price-badge` `.qs-buy`
 `.qs-btn` `.qs-btn-ghost` `.qs-add` `.qs-qty` `.qs-empty` `.qs-banner` `.qs-notice` `.qs-err`
 `.qs-fab` `.qs-fab-badge` `.qs-drawer-wrap` `.qs-drawer` `.qs-line` `.qs-line-name` `.qs-remove` `.qs-total`
 `.qs-overlay` `.qs-modal` `.qs-modal-actions` `.qs-input`
