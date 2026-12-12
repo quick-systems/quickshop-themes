@@ -5,10 +5,9 @@ A theme is a folder under `themes/<theme-id>/` with:
 | File | Required | Purpose |
 |------|----------|---------|
 | `theme.json` | yes | The theme definition (format version 2, described below). |
-| `style.css` | no | Optional custom CSS, checked by the safe CSS rules below. |
-| `previews/01.png` to `previews/05.png` | no | 3 to 5 screenshots of the fixed scenes below. `01.png` is the cover in the theme store. |
-| `previews/palettes/<palette-id>.png` | no | One cover per extra palette (see Palettes), shown when a shop owner picks that palette. |
-| `preview.svg` or `preview.png` | no | Single preview image, used as the cover when there is no `previews` folder and by older quickshop versions. |
+| `style.css` | yes, may be empty | Custom CSS, checked by the safe CSS rules below. quickshop accepts a theme without it, but the `validate` check in this repository requires the file. |
+| `previews/` | no | Store cover, screenshots of the fixed scenes, palette covers and `manifest.json`. The preview workflow writes this folder after the merge (see Previews). |
+| `preview.svg` or `preview.png` | no | Single preview image, used as the cover when there are no usable screenshots and by older quickshop versions. |
 
 The theme id is the folder name: lowercase letters, digits, `_` and `-`, starting with a letter or digit, at most 64 characters.
 
@@ -176,7 +175,7 @@ A theme can offer up to 6 extra color sets. The shop owner picks one in the dash
 
 ## Custom CSS (style.css)
 
-`style.css` is optional. Use it only for touches the tokens cannot express. It is validated by a strict checker and the storefront renders the checked copy, never the raw file.
+`style.css` may be empty. Use it only for touches the tokens cannot express. It is validated by a strict checker and the storefront renders the checked copy, never the raw file.
 
 * Every selector must start with `.qs-store`, for example `.qs-store .qs-card:hover`.
 * Selectors may only use classes and data attributes from the DOM contract below, the elements `a`, `b`, `button`, `h1`, `h2`, `h3`, `img`, `input`, `p`, `small`, `span`, `strong`, the combinators (space, `>`, `+`, `~`; directly after `.qs-store` only space or `>`), the pseudo classes `:hover`, `:focus`, `:focus-visible`, `:focus-within`, `:active`, `:disabled`, `:empty`, `:first-child`, `:last-child`, `:only-child`, `:first-of-type`, `:last-of-type`, `:nth-child()`, `:nth-of-type()`, `:nth-last-child()`, and the pseudo elements `::before`, `::after`, `::placeholder`.
@@ -312,48 +311,92 @@ Themes without `schemaVersion` use the original format: `name`, `author`, `versi
 
 ## Previews
 
-Every theme in this repository ships a `previews` folder with screenshots of the same demo shop, taken at the same moment and place, so themes compare one to one in the theme store:
+Every theme in this repository has a `previews` folder with images of the same demo shop, taken at the same moments, so themes compare one to one in the theme store. The preview workflow renders the folder after a theme is merged; authors do not commit it.
 
 ```
 themes/<theme-id>/
   previews/
-    01.png
-    02.png
-    03.png
-    04.png    optional
-    05.png    optional
-  preview.svg optional cover for older quickshop versions
+    cover.png                 store cover
+    01.png to 05.png          the five scenes below (05.png is the phone view)
+    palettes/<palette-id>.png the hero scene in each extra palette
+    manifest.json             the rendered files and the sources they were made from
+  preview.svg                 optional single cover for older quickshop versions
 ```
-
-The folder is found by convention (there is no manifest): quickshop lists the repository at the pinned commit, takes `previews/01.png` onwards and stores their raw GitHub URLs at that commit. Rules:
-
-* 3 to 5 files named `01.png` to `05.png`, numbered from `01.png` without gaps. No other files belong in the folder.
-* Each file is a real PNG, at most 1 MB, each side 200 to 4096 px.
-* The number is the scene. `01.png` is always the cover.
-* If any file breaks a rule, quickshop ignores the whole folder, reports why and falls back to `preview.svg` or `preview.png`.
-* The `palettes` subfolder is optional and separate: `previews/palettes/<palette-id>.png`, one file per entry of `palettes`, the `hero` scene (1440x900) rendered in that palette, same PNG limits. A file whose name is not a palette id of the theme is reported and ignored; the other covers and the scenes still sync. The default palette has no file here, its cover is `01.png`.
 
 ### Scenes
 
 | File | Scene | Viewport | What it shows |
 |------|-------|----------|---------------|
+| `cover.png` | `cover` | 1280x800 | Top of the page in the default palette. The theme store uses it as the cover. |
 | `01.png` | `hero` | 1440x900 | Top of the page: header, hero, server address and player count. |
 | `02.png` | `catalog` | 1440x900 | The catalog showing all items, scrolled to the products section, with the mouse over the first product card. |
 | `03.png` | `motd` | 1440x900 | Scrolled to the message of the day (highlight, title, body, notice, link) with the category navigation below it. |
 | `04.png` | `checkout` | 1440x900 | One item in the cart and the checkout step open: inputs (username filled in, promo code empty), buttons and the buyer notice. |
 | `05.png` | `mobile` | 390x844 at 2x (780x1688 px) | Top of the page on a phone. |
+| `palettes/<palette-id>.png` | `hero` | 1440x900 | Scene `01` in that palette, shown when a shop owner picks it. The default palette has no file here. |
 
 The demo shop is the same for every theme (Blockhaven Network, 6 products in 3 categories, a MOTD and 5 top buyers). Animations and transitions are off, the clock is frozen and the mouse is moved away except in scene 02.
 
-### Generating previews
+Every image is a real PNG of at most 1 MB with each side between 200 and 4096 px. Without a manifest, the `validate` check also accepts only `01.png` to `03.png` or `01.png` to `04.png`, numbered without gaps; the workflow always renders all five. Only the files above belong in the `previews` folder.
 
-quickshop has a dev tool that renders the demo shop with your local theme files and saves the scenes: `scripts/theme-previews.mjs` in the quickshop app. It never runs in production.
+### Manifest
+
+`previews/manifest.json` is written by the renderer together with the images:
+
+| Field | Value |
+|-------|-------|
+| `manifestVersion`, `rendererVersion` | Format versions, currently `1` and `1`. |
+| `theme`, `slug` | The theme id. |
+| `version` | `meta.version` of the theme at render time. |
+| `status` | `ready`. |
+| `generatedAt` | Render time (ISO 8601). |
+| `renderer` | `quickshop@<commit>` when the workflow rendered the set, `null` for a local render. |
+| `sourceHash` | SHA-256 of `theme.json` (parsed, keys sorted) and `style.css`. |
+| `palettes` | `default` followed by the palette ids of the theme. |
+| `cover` | `cover.png`. |
+| `files` | One entry per image: `file`, `kind` (`cover`, `screenshot` or `palette`), `scene`, `device` (`desktop` or `mobile`), `palette`, `width`, `height`, `bytes` and `sha256`. |
+
+The `validate` check and quickshop compare the manifest with the files and the current sources, and give the previews one status:
+
+| Status | Meaning | `validate` |
+|--------|---------|------------|
+| `ready` | The manifest lists the cover, the five scenes and a cover for every palette, each file exists and matches its `sha256`, and `sourceHash` matches the current `theme.json` and `style.css`. | passes |
+| `stale` | The images are complete and intact, but `theme.json` or `style.css` changed after the render. | passes with a note |
+| `incomplete` | A required image is missing, or it is not listed in the manifest (for example a palette added after the render). | fails |
+| `invalid` | The manifest is not valid JSON, is not a manifest for this theme or lists a file it should not, or an image is not a usable PNG or does not match its `sha256`. | fails |
+| `missing` | There is no manifest and no `01.png`, as in a new theme. | passes with a note |
+| `legacy` | There is no manifest, but there are numbered screenshots from before the workflow existed. | passes with a note |
+
+The theme store lists a theme whose previews are `ready`, `stale` or `legacy`. It uses `cover.png` as the cover only while the status is `ready`; otherwise it falls back to `01.png`, then to `preview.svg` or `preview.png`. A new theme stays out of the store until its previews are `ready`.
+
+When quickshop syncs, it also reads `01.png` to `05.png` by convention and stores their raw GitHub URLs at the pinned commit. If one of them breaks a rule, it ignores all five, reports why and falls back to `preview.svg` or `preview.png`. A palette cover whose name is not a palette id of the theme is reported and ignored; the other covers and the scenes still sync.
+
+### Who renders them
+
+The `Theme previews` workflow (`.github/workflows/previews.yml`) renders every preview with the real quickshop renderer:
+
+1. It runs on each push to `main` that changes a theme outside its `previews` folder, and only for the themes that changed. It can also be started by hand from the Actions tab (one theme or all of them, optionally forced), and quickshop starts it with a `regenerate-previews` dispatch when a theme admin asks for a new render.
+2. A theme whose previews are already `ready` is skipped unless the run is forced. For every other theme the renderer replaces the images and the manifest in its `previews` folder with a complete new set. The workflow then runs `validate-themes.mjs` and refreshes the gallery in README.md and the catalog in THEMES.md.
+3. If anything changed, it pushes the result to a `previews/run-<run id>-<attempt>` branch. It then reports the run to quickshop, which checks that the branch changes nothing but the `previews` folders of the rendered themes, README.md and THEMES.md, checks that every rendered theme is `ready`, and opens a pull request.
+4. When `validate` passes on that pull request, the `advance` job in `sync.yml` asks quickshop to merge it. quickshop merges it, deletes the branch and publishes any merged theme editor submission that was waiting for its previews. The merge to `main` starts the usual sync.
+
+The theme editor on the quickshop website does not write previews. Drafts are shown in a live preview inside quickshop, and a submission commits only `theme.json`, `style.css` and a generated `preview.svg`. quickshop publishes a merged submission only once its previews are `ready`.
+
+### What to commit
+
+* Commit `theme.json`, `style.css` and, if you want one, `preview.svg` or `preview.png`. Leave `previews` out: a new theme without it passes `validate` and the workflow renders it after the merge.
+* Do not add, replace, rename or delete images in an existing `previews` folder, and do not write `manifest.json` by hand. A changed or missing image makes the previews `incomplete` or `invalid`, and `validate` fails.
+* Changing `theme.json` or `style.css` of a theme with previews is fine. The previews become `stale` and are rendered again after the merge.
+* When you remove a palette, also delete its `previews/palettes/<palette-id>.png`; `validate` rejects a cover without a palette.
+* When you add a palette to a theme that has a manifest, `validate` fails with `previews/palettes/<palette-id>.png is not in the manifest`. Delete `previews/manifest.json` in the same pull request: the previews then count as `legacy`, which passes, and the workflow renders the full set after the merge.
+
+### Rendering previews locally
+
+quickshop has a dev tool that renders the demo shop with your local theme files: `scripts/theme-previews.mjs` in the quickshop app. The workflow uses the same script. It never runs in production. Use it to check a theme before you open a pull request. Without `--pipeline` it overwrites the images in the theme's `previews` folder but not the manifest, so do not commit that output.
 
 1. Start quickshop locally in development mode with `THEME_PREVIEW_DIR` set to the absolute path of this repository's `themes` folder, for example `THEME_PREVIEW_DIR=/path/to/quickshop-themes/themes npx next dev -p 3201`. The capture page `/shop/theme-preview/capture/<theme-id>` only exists while that variable is set, never on Vercel and never when `NODE_ENV` is `production` (so not under `next start`). It renders demo data only.
-2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id> --cover` from the quickshop folder. `--cover` also writes `preview.svg` from your tokens. `--scenes 1,5` captures only some scenes. `--palettes` also writes `previews/palettes/<palette-id>.png` for every palette in `theme.json` (the capture page takes `?palette=<id>`), and `--no-scenes --palettes` captures only the palette covers.
+2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id>` from the quickshop folder. `--scenes 1,5` captures only some scenes. `--palettes` also writes `previews/palettes/<palette-id>.png` for every palette in `theme.json` (the capture page takes `?palette=<id>`), and `--no-scenes --palettes` captures only the palette covers. `--cover` also writes `preview.svg` from your tokens. `--pipeline` writes the full set the workflow writes (`cover.png`, every scene, every palette and `manifest.json`) for themes whose previews are not `ready`, and `--force` renders them even when they are.
 3. The script needs Playwright with Chromium. It is not a quickshop dependency: point `PLAYWRIGHT_MODULE` (or `--playwright`) at an installed `playwright` or `playwright-core` module, for example one installed outside the app with `npm install --prefix "$HOME/.cache/qs-playwright" playwright`, `"$HOME/.cache/qs-playwright/node_modules/.bin/playwright" install chromium` and `PLAYWRIGHT_MODULE="$HOME/.cache/qs-playwright/node_modules/playwright/index.mjs"`. The app's `package.json` and lockfile stay untouched. When `sharp` is available (Next.js installs it) the PNGs are recompressed.
-
-Themes submitted from the theme editor arrive with a generated `preview.svg` only, because screenshots cannot be taken on the server. Before publishing a submission, the reviewer checks out the pull request branch, runs the script for that theme and commits the `previews` folder to the branch.
 
 ### Live preview
 
@@ -361,7 +404,7 @@ Every published theme also has a live preview with the same demo shop: `/shop/th
 
 ## Preview image (single file)
 
-`preview.svg` or `preview.png` is used as the cover when a theme has no `previews` folder, and by quickshop versions that do not read the folder (quickshop uses the first one that exists, in that order). A 640x400 mockup of the store in your colors works well; the script above generates one with `--cover`.
+`preview.svg` or `preview.png` is used as the cover when a theme has no usable screenshots, and by quickshop versions that do not read the `previews` folder (quickshop uses the first one that exists, in that order). A 640x400 mockup of the store in your colors works well; the theme editor generates one for every submission, and the script above writes one with `--cover`.
 
 Limits: at most 512 KB. A PNG must be a real PNG file. An SVG must be a plain image: no scripts, event handlers, `foreignObject`, `use`, external links or references, `data:` URLs or DOCTYPE and ENTITY declarations. Gradient references such as `fill="url(#glow)"` are fine. An invalid preview is ignored and the theme syncs without one.
 

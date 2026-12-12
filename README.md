@@ -30,21 +30,24 @@ theme is a `theme.json` file that sets design tokens (colors, typography,
 radius, shadows, spacing, fonts), picks layout and component variants (header,
 hero, product layout, navigation, footer, buttons, inputs, notices) and orders
 the page sections. It can also offer up to 6 extra color palettes that shop
-owners switch between without changing the layout. An optional `style.css`
-adds small touches the tokens cannot express; it is checked by a strict CSS
-checker and must keep every selector under `.qs-store`. See [SPEC.md](SPEC.md)
-for every field, the allowed CSS and the full DOM contract.
+owners switch between without changing the layout. Its `style.css` adds small
+touches the tokens cannot express and may be empty; it is checked by a strict
+CSS checker and must keep every selector under `.qs-store`. See
+[SPEC.md](SPEC.md) for every field, the allowed CSS and the full DOM contract.
 
 ## Repo layout
 
 ```
 themes/
   <your-theme-id>/
-    theme.json    # format version 2: meta, tokens, layout, components, responsive
-    style.css     # optional custom CSS (every selector starts with .qs-store)
-    previews/     # 01.png to 05.png, the fixed scenes listed in SPEC.md (01.png is the cover)
-      palettes/   # optional: <palette-id>.png, one cover per extra color palette
-    preview.svg   # optional single preview for older quickshop versions (preview.png also works)
+    theme.json        # format version 2: meta, tokens, layout, components, responsive
+    style.css         # custom CSS, may be empty (every selector starts with .qs-store)
+    previews/         # written by the preview workflow after the merge (see SPEC.md)
+      cover.png       # store cover
+      01.png          # 01.png to 05.png: the fixed scenes listed in SPEC.md
+      palettes/       # <palette-id>.png, one cover per extra color palette
+      manifest.json   # the rendered files and the sources they were made from
+    preview.svg       # optional single preview for older quickshop versions (preview.png also works)
 ```
 
 quickshop syncs this folder at a pinned commit, so a merged theme becomes
@@ -66,12 +69,13 @@ once the `validate` check passes.
 
 1. [Fork](https://github.com/quick-systems/quickshop-themes/fork) this repo.
 2. Create `themes/<your-theme-id>/` with a `theme.json` (copy an existing theme
-   as a starting point) and, if you need it, a `style.css`. Prefer tokens and
-   variants over CSS; every selector must start with `.qs-store` and use only
-   classes from the DOM contract in [SPEC.md](SPEC.md).
-3. Open a pull request. The `validate` check runs on it. Screenshots are
-   optional: you can capture them with the preview script described in
-   [SPEC.md](SPEC.md#generating-previews), but you do not have to.
+   as a starting point) and a `style.css`, empty if the tokens are enough.
+   Prefer tokens and variants over CSS; every selector must start with
+   `.qs-store` and use only classes from the DOM contract in [SPEC.md](SPEC.md).
+3. Open a pull request. The `validate` check runs on it. Do not add a
+   `previews` folder: the preview workflow renders it after the merge. To see
+   the theme before that, render it locally as described in
+   [SPEC.md](SPEC.md#rendering-previews-locally).
 
 **After the merge everything is automatic.** The preview workflow renders the
 cover, the five screenshots and one image per palette with the real quickshop
