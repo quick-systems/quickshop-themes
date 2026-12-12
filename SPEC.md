@@ -254,7 +254,7 @@ div.qs-store[data-*]              root, carries the data attributes below
 
 `.qs-footer-legal` (links to the terms, privacy and cookie policies) and `.qs-buyer-notice` (in the checkout modal) are rendered only when the platform publishes its legal documents. Themes may style them but may not hide or move them.
 
-The CI check in `.github/scripts/validate-themes.mjs` runs the same schema and CSS checker as quickshop (copies in `.github/scripts/vendor/`, kept identical to quickshop `src/lib/theme-contract.js`, `theme-css.js` and `theme-schema.js` with relative imports). Changes under `.github/` need a review by the code owners (`.github/CODEOWNERS`).
+The CI check in `.github/scripts/validate-themes.mjs` runs the same schema, CSS and preview checks as quickshop (copies in `.github/scripts/vendor/`, kept identical to quickshop `src/lib/theme-contract.js`, `theme-css.js`, `theme-schema.js`, `theme-previews.js` and `theme-preview-manifest.js` apart from relative imports). `validate-themes.test.mjs` runs in the same check. Changes under `.github/` need a review by the code owners (`.github/CODEOWNERS`).
 
 `.qs-motd` holds the shop message of the day. The shop owner writes it in the dashboard and quickshop renders it, so themes only style it and never create it. Every part is optional and missing parts are not rendered. Links always open in a new tab, and `em` is not an allowed element selector, so style italic text through `.qs-motd-body` or `.qs-motd-notice`. The default styling reads `--qs-card`, `--qs-border`, `--qs-radius`, `--qs-accent-2`, `--qs-success`, `--qs-warning` and `--qs-danger`, and `components.notice.variant` (`data-notice`) also applies to `.qs-motd-highlight`. `.qs-glow` is set on the root when `shadow.button` is `glow`; `.qs-anim` when `motion.entrance` is true.
 
@@ -361,8 +361,8 @@ The `validate` check and quickshop compare the manifest with the files and the c
 | Status | Meaning | `validate` |
 |--------|---------|------------|
 | `ready` | The manifest lists the cover, the five scenes and a cover for every palette, each file exists and matches its `sha256`, and `sourceHash` matches the current `theme.json` and `style.css`. | passes |
-| `stale` | The images are complete and intact, but `theme.json` or `style.css` changed after the render. | passes with a note |
-| `incomplete` | A required image is missing, or it is not listed in the manifest (for example a palette added after the render). | fails |
+| `stale` | The images in the manifest are intact, but `theme.json` or `style.css` changed after the render, including palettes added or removed since. A cover for a new palette is not there yet. | passes with a note |
+| `incomplete` | A rendered image is missing, or an image is in the folder but not in the manifest. | fails |
 | `invalid` | The manifest is not valid JSON, is not a manifest for this theme or lists a file it should not, or an image is not a usable PNG or does not match its `sha256`. | fails |
 | `missing` | There is no manifest and no `01.png`, as in a new theme. | passes with a note |
 | `legacy` | There is no manifest, but there are numbered screenshots from before the workflow existed. | passes with a note |
@@ -387,8 +387,8 @@ The theme editor on the quickshop website does not write previews. Drafts are sh
 * Commit `theme.json`, `style.css` and, if you want one, `preview.svg` or `preview.png`. Leave `previews` out: a new theme without it passes `validate` and the workflow renders it after the merge.
 * Do not add, replace, rename or delete images in an existing `previews` folder, and do not write `manifest.json` by hand. A changed or missing image makes the previews `incomplete` or `invalid`, and `validate` fails.
 * Changing `theme.json` or `style.css` of a theme with previews is fine. The previews become `stale` and are rendered again after the merge.
+* Adding a palette is fine. Leave its cover out: the previews become `stale` and the workflow renders the new cover after the merge.
 * When you remove a palette, also delete its `previews/palettes/<palette-id>.png`; `validate` rejects a cover without a palette.
-* When you add a palette to a theme that has a manifest, `validate` fails with `previews/palettes/<palette-id>.png is not in the manifest`. Delete `previews/manifest.json` in the same pull request: the previews then count as `legacy`, which passes, and the workflow renders the full set after the merge.
 
 ### Rendering previews locally
 

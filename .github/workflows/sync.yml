@@ -27,6 +27,8 @@ jobs:
           node-version: 22
       - name: Validate themes
         run: node .github/scripts/validate-themes.mjs
+      - name: Test the validator
+        run: node --test .github/scripts/validate-themes.test.mjs
 
   sync:
     needs: validate
