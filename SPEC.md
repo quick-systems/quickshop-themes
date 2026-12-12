@@ -102,11 +102,11 @@ Text fields may not contain `<`, `>` or control characters.
 | `shadow.button` | `none`, `sm`, `md`, `lg`, `glow` | `glow` |
 | `spacing.scale` | `compact`, `normal`, `relaxed` | `normal` |
 | `motion.entrance` | `true` or `false` (entrance animations) | `true` |
-| `motion.level` | `none` (no animations or transitions at all), `subtle` (the current behaviour), `lively` (larger hover lifts and slower entrances) | `subtle` |
+| `motion.level` | `none` (no animations or transitions at all), `subtle` (the standard hover lifts and entrances), `lively` (larger hover lifts and slower entrances) | `subtle` |
 
 A color is a hex color (`#rgb`, `#rgba`, `#rrggbb`, `#rrggbbaa`), `rgb()`, `rgba()`, `hsl()` or `hsla()` with plain numbers, or one of `transparent`, `white`, `black`, `currentColor`.
 
-Font families are fixed stacks. Themes cannot load fonts themselves; quickshop self-hosts a small curated set (latin and latin-ext, `font-display: swap`) and the browser downloads a font only when the active theme uses it. The storefront preloads only the heading font. Every self-hosted family falls back to a similar system stack.
+Font families are fixed stacks. Themes cannot load fonts themselves; quickshop self-hosts a small fixed set (latin and latin-ext, `font-display: swap`) and the browser downloads a font only when the active theme uses it. The storefront preloads only the heading font. Every self-hosted family falls back to a similar system stack.
 
 | Value | Font | Character | License |
 |-------|------|-----------|---------|
@@ -173,6 +173,7 @@ A theme can offer up to 6 extra color sets. The shop owner picks one in the dash
 * The storefront sets `data-palette` (the active palette id, `default` included) and `data-scheme` on the root and writes the palette variables in a `.qs-store[data-palette="<id>"]` rule after your `style.css`. That rule wins over the color variables you repeat at the top of `style.css`, so only use `var(--qs-*)` for colors in `style.css` rules if they should follow the palette. You can target a palette or a scheme in `style.css` with `.qs-store[data-palette="daybreak"]` or `.qs-store[data-scheme="light"]`.
 * An unknown or removed palette id (for example after an update that drops a palette) falls back to the default palette without an error. Changing the theme of a shop resets its palette unless the new theme has a palette with the same id.
 * The protection layer (legal links, buyer notice, dialogs) derives its colors from the active palette, so check every palette for contrast: text on `bg`, `card` and `elevated`, and `accentFg` on `accent`.
+
 ## Custom CSS (style.css)
 
 `style.css` is optional. Use it only for touches the tokens cannot express. It is validated by a strict checker and the storefront renders the checked copy, never the raw file.
@@ -195,7 +196,7 @@ The token CSS is generated before your custom CSS, so a rule in `style.css` wins
 
 ### Motion
 
-`@keyframes` cannot be declared in a theme, but every storefront ships a motion library you can name in `animation`: `qsGlow` (float and scale), `qsFloat` (gentle bob), `qsSpin` and `qsSpinReverse` (full turn), `qsDrift` (moves `background-position` by 480px 240px), `qsShimmer` (moves `background-position` from 200% to -200%, pair it with a `background-size` above 100%), `qsEmber` (rises 200px and fades), `qsTwinkle` and `qsBreathe` (opacity pulses), `qsSway` (small rotation), `qsHue` (hue rotation), `qsSweep` (a skewed light band crossing its element), `qsFadeUp`, `qsBadgePop` and `qsPulse`. Put every animation inside `@media (prefers-reduced-motion:no-preference)`; quickshop also stops all animations for visitors who ask for reduced motion. Entrance animations release `transform` when they end, so hover transforms work. Premium themes (the `premium` tag) are where this library is used the most.
+`@keyframes` cannot be declared in a theme, but every storefront ships a motion library you can name in `animation`: `qsGlow` (float and scale), `qsFloat` (gentle bob), `qsSpin` and `qsSpinReverse` (full turn), `qsDrift` (moves `background-position` by 480px 240px), `qsShimmer` (moves `background-position` from 200% to -200%, pair it with a `background-size` above 100%), `qsEmber` (rises 200px and fades), `qsTwinkle` and `qsBreathe` (opacity pulses), `qsSway` (small rotation), `qsHue` (hue rotation), `qsSweep` (a skewed light band crossing its element), `qsFadeUp`, `qsBadgePop` and `qsPulse`. Put every animation inside `@media (prefers-reduced-motion:no-preference)`; quickshop also stops all animations for visitors who ask for reduced motion. Entrance animations release `transform` when they end, so hover transforms work. The premium themes (the `premium` tag) use it the most.
 
 ## DOM contract
 
