@@ -80,7 +80,7 @@ function table(themes, width) {
 
 const themes = readThemes();
 const premium = themes.filter((theme) => theme.premium).length;
-const summary = `${themes.length} themes, ${premium} of them premium (Pro plan). Newest first.`;
+const summary = `${themes.length} themes, ${premium} of them premium (Pro and Network plans). Newest first.`;
 
 const gallery = [
   "## Gallery",
@@ -106,7 +106,7 @@ const catalog = [
   "",
   `${summary} Back to the [README](README.md).`,
   "",
-  "Shop owners pick a theme in the quickshop theme store. Premium themes need the Pro plan. Community themes come from the theme editor on the quickshop website or from pull requests to this repo.",
+  "Shop owners pick a theme in the quickshop theme store. Premium themes need the Pro or Network plan. Community themes come from the theme editor on the quickshop website or from pull requests to this repo.",
   "",
   table(themes, 280),
   "",

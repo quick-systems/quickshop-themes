@@ -1,8 +1,8 @@
 # All quickshop themes
 
-23 themes, 5 of them premium (Pro plan). Newest first. Back to the [README](README.md).
+23 themes, 5 of them premium (Pro and Network plans). Newest first. Back to the [README](README.md).
 
-Shop owners pick a theme in the quickshop theme store. Premium themes need the Pro plan. Community themes come from the theme editor on the quickshop website or from pull requests to this repo.
+Shop owners pick a theme in the quickshop theme store. Premium themes need the Pro or Network plan. Community themes come from the theme editor on the quickshop website or from pull requests to this repo.
 
 | Theme | Cover | Look and layout |
 |-------|-------|-----------------|
