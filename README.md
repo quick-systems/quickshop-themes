@@ -10,7 +10,7 @@
 
 ## Gallery
 
-23 themes, 5 of them premium (Pro plan). Newest first. The table shows the 5 newest; [see all 23 themes](THEMES.md).
+23 themes, 5 of them premium (Pro and Network plans). Newest first. The table shows the 5 newest; [see all 23 themes](THEMES.md).
 
 | Theme | Cover | Look and layout |
 |-------|-------|-----------------|
@@ -89,6 +89,6 @@ Removing a theme goes through the deletion workflow in quickshop: it opens a
 pull request that removes only that theme's folder, and after the merge the
 theme leaves the store, the catalog updates and the slug is released.
 
-> Premium (Pro only) themes carry the `premium` tag in `theme.json` and are
+> Premium (Pro and Network only) themes carry the `premium` tag in `theme.json` and are
 > marked with Premium in the gallery. Only quickshop maintainers add that tag;
 > community themes are free.
