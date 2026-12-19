@@ -4,7 +4,7 @@ A theme is a folder under `themes/<theme-id>/` with:
 
 | File | Required | Purpose |
 |------|----------|---------|
-| `theme.json` | yes | The theme definition (format version 2, described below). |
+| `theme.json` | yes | The theme definition (format version 2, described below). The `validate` check accepts at most 128 KB. |
 | `style.css` | yes, may be empty | Custom CSS, checked by the safe CSS rules below. quickshop accepts a theme without it, but the `validate` check in this repository requires the file. |
 | `previews/` | no | Store cover, screenshots of the fixed scenes, palette covers and `manifest.json`. The preview workflow writes this folder after the merge (see Previews). |
 | `preview.svg` or `preview.png` | no | Single preview image, used as the cover when there are no usable screenshots and by older quickshop versions. |
@@ -57,7 +57,7 @@ quickshop validates every theme with one shared schema (`src/lib/theme-schema.js
 }
 ```
 
-Only `schemaVersion` and `meta.name` are required. Every other field is optional and falls back to the default shown in the tables below. Unknown keys anywhere in the file are rejected.
+Only `schemaVersion` and `meta.name` are required by quickshop; the `validate` check in this repository also requires `meta.author` and a plain `meta.version` such as `1.0.0` (no pre-release suffix). Every other field is optional and falls back to the default shown in the tables below. Unknown keys anywhere in the file are rejected.
 
 ### meta
 
@@ -183,7 +183,7 @@ A theme can offer up to 6 extra color sets. The shop owner picks one in the dash
 * The only at-rule is `@media`, not nested, with `min-width` or `max-width` in px (up to 4000), `prefers-reduced-motion`, `prefers-color-scheme`, `hover`, `pointer` or `orientation`. `@import`, `@font-face`, `@keyframes` and every other at-rule are rejected.
 * Properties come from a fixed allowlist (colors, backgrounds, borders, radius, shadows, spacing, sizing, flex and grid, transforms, transitions, opacity, filters, masks, `content`). Custom properties must be named `--qs-*` and `var()` may only read `--qs-*`.
 * Values may not contain `url()`, `image()`, `image-set()`, `element()`, `expression()`, `attr()`, `env()`, `javascript:`, quotes, backslash escapes or `!important`. Only these functions are allowed: color functions, gradients, `var`, `calc`, `min`, `max`, `clamp`, transforms, filters, `cubic-bezier`, `steps`, `repeat`, `minmax`, `fit-content`.
-* `position` may be `static`, `relative` or `absolute` (never `fixed` or `sticky`). `z-index` must be `auto` or between -10 and 10. `content` may only be `""` or `none`.
+* `position` may be `static`, `relative` or `absolute` (never `fixed` or `sticky`). `z-index` must be `auto` or between -10 and 10. `content` may only be `""`, `none` or `normal`.
 * Protected elements (`.qs-store` itself, `.qs-footer`, `.qs-footer-brand`, `.qs-footer-credit`, `.qs-footer-legal`, `.qs-footer-legal-link`, `.qs-buyer-notice`, `.qs-overlay`, `.qs-modal`, `.qs-modal-actions`, `.qs-drawer-wrap`, `.qs-drawer`, `.qs-banner`, `.qs-notice`, `.qs-err`, `.qs-motd`) accept only cosmetic properties: colors, backgrounds, borders, radius, shadows, padding, font weight and style, letter spacing, text transform and decoration, and transitions. On them `transparent`, `var()`, `-webkit-text-fill-color` and `background-clip` are rejected, padding is at most 64px (4em), border widths at most 16px, outlines at most 8px, shadows at most 120px and letter spacing between -2px and 8px (-0.1em and 0.5em). `.qs-store` itself also refuses `backdrop-filter`. The parts inside the MOTD (`.qs-motd-title`, `.qs-motd-body` and the others below) are not protected, so you can size and lay them out.
 * A selector may not reach inside a protected element: `.qs-store .qs-footer a` or `.qs-store .qs-buyer-notice a` are rejected. The one exception is a heading directly inside the modal or the cart drawer (`.qs-store .qs-modal h3`, `.qs-store .qs-drawer h3`), which accepts only `text-transform`, `letter-spacing`, `font-weight`, `font-style` and `text-shadow`.
 * The wrapper and the sections (`.qs-wrap`, `.qs-section`, `.qs-section-<id>`, `.qs-catalog`, `.qs-catalog-main`) may not set `display`, `visibility`, `opacity`, `transform`, `filter`, `overflow`, `max-height`, `position`, `z-index`, masks or `mix-blend-mode`.
