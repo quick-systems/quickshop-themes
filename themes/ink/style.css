@@ -1,4 +1,3 @@
-.qs-store{--qs-bg:#f5f1e8;--qs-fg:#141210;--qs-muted:#57514a;--qs-card:#f5f1e8;--qs-border:#141210;--qs-accent:#b8101f;--qs-accent-2:#a10e1c;--qs-accent-fg:#ffffff;--qs-success:#1d6b34;--qs-warning:#8a5300;--qs-danger:#a80d1a;--qs-elevated:#fcfaf5;--qs-focus:#141210}
 .qs-store .qs-btn::after{display:none}
 .qs-store .qs-wrap{max-width:1180px}
 .qs-store .qs-header{position:relative;text-align:left;border-top:6px solid var(--qs-fg);margin-top:28px;background:linear-gradient(var(--qs-fg),var(--qs-fg)) 0 4px/100% 1px no-repeat}
@@ -35,7 +34,8 @@
 .qs-store[data-nav="tabs"] .qs-tab{padding:14px 0 12px;text-transform:uppercase;letter-spacing:.12em;font-size:14px;font-weight:700;color:var(--qs-muted);border-bottom-width:5px}
 .qs-store[data-nav="tabs"] .qs-tab:hover{color:var(--qs-fg)}
 .qs-store[data-nav="tabs"] .qs-tab.active{color:var(--qs-fg);border-bottom-color:var(--qs-accent)}
-.qs-store .qs-grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:0;row-gap:40px;padding-top:30px}
+/* Columns sit flush at the smallest grid gap (8px) and rows keep their 40px rhythm; a larger gap widens both. */
+.qs-store .qs-grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:calc(var(--qs-grid-gap,8px) - 8px);row-gap:calc(var(--qs-grid-gap,8px) + 32px);padding-top:30px}
 .qs-store .qs-card{border-top:3px solid var(--qs-fg);background:transparent}
 .qs-store[data-cards="flat"] .qs-card{border-top-color:var(--qs-fg)}
 .qs-store .qs-card:nth-child(3n+2),.qs-store .qs-card:nth-child(3n){border-left:1px solid var(--qs-fg)}
@@ -48,11 +48,11 @@
 .qs-store .qs-card-name{font-size:27px;font-weight:700;letter-spacing:-.025em;line-height:1.08}
 .qs-store .qs-card-price{order:-1;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .qs-store .qs-buy{padding-top:20px;margin-right:-76px}
-.qs-store .qs-btn{font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:13px 14px;border-radius:0}
+.qs-store .qs-btn{font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:13px 14px}
 .qs-store[data-button="outline"] .qs-btn{color:var(--qs-fg);border-color:var(--qs-fg)}
 .qs-store[data-button="outline"] .qs-btn:hover{background:var(--qs-fg);color:var(--qs-bg)}
 .qs-store .qs-btn:active{transform:translateY(1px)}
-.qs-store .qs-btn-ghost{border-radius:0;text-transform:uppercase;letter-spacing:.12em;font-size:14px}
+.qs-store .qs-btn-ghost{text-transform:uppercase;letter-spacing:.12em;font-size:14px}
 .qs-store .qs-qty{border-radius:0;border-color:var(--qs-fg)}
 .qs-store .qs-empty{grid-column:1 / -1;padding:56px 0;border-top:3px solid var(--qs-fg);border-bottom:1px solid var(--qs-fg);font-size:18px;font-style:italic}
 .qs-store .qs-top{border-top:6px solid var(--qs-fg);padding-top:20px;margin-top:24px}
@@ -95,7 +95,7 @@
 .qs-store .qs-redeem{height:auto;display:flex;justify-content:flex-end;margin:8px 0 0}
 .qs-store .qs-redeem button{position:static}
 .qs-store[data-nav="tabs"] .qs-tabs{gap:22px;padding-right:0;padding-top:4px}
-.qs-store .qs-grid{grid-template-columns:minmax(0,1fr);row-gap:28px}
+.qs-store .qs-grid{grid-template-columns:minmax(0,1fr);row-gap:calc(var(--qs-grid-gap,8px) + 20px)}
 .qs-store .qs-card:nth-child(even){border-left:0}
 .qs-store .qs-card:nth-child(even) .qs-card-body{padding-left:0}
 .qs-store .qs-card::after{right:0;top:20px;width:48px;height:48px}

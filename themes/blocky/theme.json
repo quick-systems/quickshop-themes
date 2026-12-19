@@ -3,7 +3,7 @@
   "meta": {
     "name": "Blocky",
     "author": "xKotelek",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Minecraft native: pixel type, a grass and dirt banner, isometric block art in bevelled inventory slots and hard pixel shadows.",
     "tags": [
       "dark",
@@ -45,7 +45,7 @@
       "input": 0
     },
     "shadow": {
-      "card": "none",
+      "card": "md",
       "button": "none"
     },
     "spacing": {
@@ -91,7 +91,7 @@
   "components": {
     "button": {
       "variant": "solid",
-      "shape": "square"
+      "shape": "rounded"
     },
     "input": {
       "style": "filled"

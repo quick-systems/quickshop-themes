@@ -91,6 +91,8 @@ export const DATA_ATTRIBUTES = {
   "data-badge": ENUMS.badgeStyle,
   "data-notice": ENUMS.noticeVariant,
   "data-spacing": ENUMS.spacing,
+  "data-card-shadow": ENUMS.shadow,
+  "data-btn-shadow": ENUMS.buttonShadow,
   "data-m-cols": ["1", "2"],
   "data-m-header": ENUMS.headerStyle,
   "data-section": SECTION_IDS,

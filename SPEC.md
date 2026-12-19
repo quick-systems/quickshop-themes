@@ -279,6 +279,8 @@ The CI check in `.github/scripts/validate-themes.mjs` runs the same schema, CSS 
 | `data-badge` | `soft`, `solid`, `outline` | `components.badge.style` |
 | `data-notice` | `soft`, `solid`, `outline` | `components.notice.variant` |
 | `data-spacing` | `compact`, `normal`, `relaxed` | `tokens.spacing.scale` |
+| `data-card-shadow` | `none`, `sm`, `md`, `lg` | `tokens.shadow.card` (lets a theme with its own card shadow, such as a pixel drop, still follow the setting) |
+| `data-btn-shadow` | `none`, `sm`, `md`, `lg`, `glow` | `tokens.shadow.button` (same, for buttons) |
 | `data-m-cols` | `1`, `2` | `responsive.mobile.columns` (absent for `auto`) |
 | `data-m-header` | `classic`, `centered`, `minimal`, `bar` | `responsive.mobile.headerStyle` (absent for `inherit`) |
 | `data-motion` | `none`, `subtle`, `lively` | `tokens.motion.level` (set only when the theme sets it) |

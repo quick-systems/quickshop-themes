@@ -3,7 +3,7 @@
   "meta": {
     "name": "Ink",
     "author": "xKotelek",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Editorial broadsheet: a masthead headline with a halftone front page plate, ruled newspaper columns, text led listings and one red ink accent.",
     "tags": [
       "light",
@@ -92,7 +92,7 @@
   "components": {
     "button": {
       "variant": "outline",
-      "shape": "square"
+      "shape": "rounded"
     },
     "input": {
       "style": "underline"
