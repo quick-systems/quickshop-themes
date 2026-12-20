@@ -103,3 +103,13 @@
 .qs-store .qs-buy{margin-right:-64px}
 .qs-store .qs-card-name{font-size:24px}
 }
+/* Card styles. "flat" (the default) is the bare newspaper column above. The others need their own look, because the cards
+   share the page color and the border token is the ink color, so they would all render as the same dark box. */
+.qs-store[data-cards="solid"] .qs-card{background:color-mix(in srgb,var(--qs-fg) 7%,var(--qs-bg));border:0;border-top:3px solid var(--qs-fg)}
+.qs-store[data-cards="outline"] .qs-card{background:transparent;border:1px solid var(--qs-fg);border-top-width:3px}
+.qs-store[data-cards="glass"] .qs-card{background:color-mix(in srgb,var(--qs-elevated) 82%,transparent);border:0;border-top:3px solid var(--qs-fg);box-shadow:var(--qs-card-shadow,0 0 0 transparent),0 1px 0 color-mix(in srgb,var(--qs-fg) 25%,transparent)}
+.qs-store[data-cards="solid"] .qs-grid,.qs-store[data-cards="outline"] .qs-grid,.qs-store[data-cards="glass"] .qs-grid{column-gap:calc(var(--qs-grid-gap,8px) + 8px)}
+.qs-store[data-cards="solid"] .qs-card .qs-card-body,.qs-store[data-cards="outline"] .qs-card .qs-card-body,.qs-store[data-cards="glass"] .qs-card .qs-card-body{padding-left:24px}
+@media (max-width:640px){
+.qs-store[data-cards="solid"] .qs-card .qs-card-body,.qs-store[data-cards="outline"] .qs-card .qs-card-body,.qs-store[data-cards="glass"] .qs-card .qs-card-body{padding-left:18px}
+}
