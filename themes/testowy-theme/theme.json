@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "testowy theme",
+    "author": "xKotelek",
+    "version": "1.0.0",
+    "description": "Night train departures board: condensed station signage beside a platform clock, amber lamps on navy and the catalog listed like a timetable with rail pictograms.",
+    "tags": [
+      "dark",
+      "navy",
+      "amber",
+      "condensed"
+    ],
+    "submissionId": "234506bc3661c2b8a0445455"
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0a0f1c",
+      "fg": "#eef1f8",
+      "muted": "#97a3bf",
+      "card": "#0f1729",
+      "border": "#22304d",
+      "accent": "#ffb020",
+      "accent2": "#ffc857",
+      "accentFg": "#1a1000",
+      "success": "#4ade80",
+      "warning": "#fcd34d",
+      "danger": "#ff8585",
+      "focus": "#9cc0ff",
+      "elevated": "#142036"
+    },
+    "typography": {
+      "family": "system",
+      "baseSize": 15,
+      "headingWeight": 600,
+      "letterSpacing": 0.01,
+      "headingFamily": "condensed"
+    },
+    "radius": {
+      "card": 4,
+      "button": 4,
+      "input": 4
+    },
+    "shadow": {
+      "card": "lg",
+      "button": "none"
+    },
+    "spacing": {
+      "scale": "compact"
+    },
+    "motion": {
+      "entrance": true,
+      "level": "subtle"
+    },
+    "palette": {
+      "name": "Night Service",
+      "scheme": "dark"
+    }
+  },
+  "layout": {
+    "header": {
+      "style": "classic",
+      "sticky": false
+    },
+    "hero": {
+      "style": "poster"
+    },
+    "products": {
+      "columns": 3,
+      "gap": 8,
+      "cardStyle": "solid",
+      "layout": "list"
+    },
+    "navigation": {
+      "style": "tabs"
+    },
+    "footer": {
+      "style": "columns"
+    },
+    "sections": [
+      "info",
+      "network",
+      "motd",
+      "categories",
+      "products",
+      "topBuyers"
+    ],
+    "banners": {
+      "style": "full"
+    }
+  },
+  "components": {
+    "button": {
+      "variant": "solid",
+      "shape": "pill"
+    },
+    "input": {
+      "style": "underline"
+    },
+    "productCard": {
+      "variant": "compact",
+      "showPriceBadge": false
+    },
+    "badge": {
+      "style": "solid"
+    },
+    "notice": {
+      "variant": "soft"
+    }
+  },
+  "responsive": {
+    "breakpoint": 640,
+    "mobile": {
+      "columns": 1,
+      "headerStyle": "inherit"
+    }
+  },
+  "palettes": [
+    {
+      "id": "last-train",
+      "name": "Last Train",
+      "colors": {
+        "bg": "#0b0b0c",
+        "fg": "#f3f1ee",
+        "card": "#151516",
+        "focus": "#ffd166",
+        "muted": "#a6a29c",
+        "accent": "#ff4d3d",
+        "border": "#2c2c30",
+        "danger": "#ff7b7b",
+        "accent2": "#ff8f80",
+        "success": "#5fd38d",
+        "warning": "#f6c453",
+        "accentFg": "#1a0503",
+        "elevated": "#1c1c1e"
+      },
+      "scheme": "dark"
+    },
+    {
+      "id": "sleeper",
+      "name": "Sleeper Car",
+      "colors": {
+        "bg": "#0b1512",
+        "fg": "#ecefe6",
+        "card": "#10201b",
+        "focus": "#a7f3d0",
+        "muted": "#a1b2a8",
+        "accent": "#d6b25e",
+        "border": "#263b31",
+        "danger": "#ff9384",
+        "accent2": "#e8cd8a",
+        "success": "#7fd8a6",
+        "warning": "#f0c75e",
+        "accentFg": "#161004",
+        "elevated": "#152822"
+      },
+      "scheme": "dark"
+    },
+    {
+      "id": "platform",
+      "name": "Platform Day",
+      "colors": {
+        "bg": "#eceef2",
+        "fg": "#0d1424",
+        "card": "#f8f9fb",
+        "focus": "#b45309",
+        "muted": "#4a5368",
+        "accent": "#13214a",
+        "border": "#c8cdd8",
+        "danger": "#b42318",
+        "accent2": "#8a4600",
+        "success": "#15803d",
+        "warning": "#8a5a00",
+        "accentFg": "#ffc23a",
+        "elevated": "#ffffff"
+      },
+      "scheme": "light"
+    }
+  ]
+}
