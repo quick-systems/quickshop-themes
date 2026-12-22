@@ -1,4 +1,4 @@
-export const SECTION_IDS = ["motd", "categories", "products", "topBuyers", "network", "info"];
+export const SECTION_IDS = ["motd", "categories", "products", "topBuyers", "network", "info", "goal", "recent"];
 
 export const MOTD_TONES = ["info", "success", "warning", "danger"];
 
@@ -50,12 +50,21 @@ export const STORE_CLASSES = [
   "qs-header", "qs-logo", "qs-brand", "qs-title", "qs-sub", "qs-hero-art",
   "qs-net", "qs-players", "qs-live-dot", "qs-ip", "qs-ip-addr", "qs-ip-tag",
   "qs-section", "qs-section-motd", "qs-section-categories", "qs-section-products", "qs-section-topBuyers", "qs-section-network", "qs-section-info",
+  "qs-section-goal", "qs-section-recent",
+  "qs-announce", "qs-announce-text", "qs-announce-link", "qs-announce-close", "qs-discord",
+  "qs-goal", "qs-goal-head", "qs-goal-value", "qs-goal-bar", "qs-goal-fill", "qs-recent", "qs-recent-list", "qs-recent-item", "qs-recent-ago",
   "qs-motd", "qs-motd-highlight", "qs-motd-title", "qs-motd-body", "qs-motd-notice", "qs-motd-links", "qs-motd-link",
   "qs-redeem", "qs-catalog", "qs-catalog-main", "qs-sidebar",
   "qs-tabs", "qs-tab", "active",
   "qs-modes", "qs-mode-card", "qs-mode-icon", "qs-mode-name", "qs-mode-count", "qs-modebar", "qs-back", "qs-modebar-name",
   "qs-grid", "qs-card", "qs-card-media", "qs-ph", "qs-card-body", "qs-card-name", "qs-card-price", "qs-card-was", "qs-card-desc", "qs-price-badge", "qs-buy",
   "qs-btn", "qs-btn-ghost", "qs-add", "qs-qty", "qs-empty",
+  "qs-toolbar", "qs-search", "qs-sort", "qs-sort-label", "qs-sort-select", "qs-featured", "qs-featured-title",
+  "qs-badges", "qs-badge", "qs-badge-sale", "qs-badge-sold-out", "qs-badge-new", "qs-badge-popular", "qs-badge-limited", "qs-badge-best-value",
+  "qs-countdown", "qs-stock", "qs-includes", "qs-min-note", "qs-card-soldout",
+  "qs-variants", "qs-variant-label", "qs-variant", "qs-variant-input", "qs-variant-name", "qs-variant-price",
+  "qs-line-variant", "qs-summary", "qs-summary-lines", "qs-summary-line", "qs-summary-name", "qs-summary-price", "qs-subtotal", "qs-discount",
+  "qs-promo", "qs-promo-msg",
   "qs-banner", "qs-notice", "qs-err",
   "qs-fab", "qs-fab-badge", "qs-drawer-wrap", "qs-drawer", "qs-line", "qs-line-name", "qs-remove", "qs-total",
   "qs-overlay", "qs-modal", "qs-modal-actions", "qs-input",
