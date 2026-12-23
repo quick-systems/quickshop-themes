@@ -24,10 +24,10 @@
 .qs-store .qs-motd-notice{border-left:0;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--qs-fg) 5%,transparent)}
 .qs-store .qs-motd-link{font-size:14px;font-weight:600;padding:7px 16px;border-color:color-mix(in srgb,var(--qs-accent-2) 35%,var(--qs-border))}
 .qs-store .qs-motd-link:hover{background:color-mix(in srgb,var(--qs-accent) 14%,transparent)}
-.qs-store .qs-redeem{position:relative;z-index:2;height:0;margin:0}
-.qs-store .qs-redeem button{position:absolute;right:0;top:22px;font-size:14px;font-weight:600;padding:10px 18px;border-color:var(--qs-border);color:var(--qs-fg);background:color-mix(in srgb,var(--qs-card) 70%,transparent)}
+.qs-store .qs-redeem{display:flex;justify-content:flex-end;margin:22px 0 0}
+.qs-store .qs-redeem button{font-size:14px;font-weight:600;padding:10px 18px;border-color:var(--qs-border);color:var(--qs-fg);background:color-mix(in srgb,var(--qs-card) 70%,transparent)}
 .qs-store .qs-redeem button:hover{border-color:var(--qs-accent-2);color:var(--qs-accent-2)}
-.qs-store[data-nav="pills"] .qs-tabs{flex-wrap:wrap;gap:8px;padding-top:22px;padding-right:200px}
+.qs-store[data-nav="pills"] .qs-tabs{flex-wrap:wrap;gap:8px;padding-top:22px}
 .qs-store .qs-tab{background:color-mix(in srgb,var(--qs-card) 70%,transparent);font-weight:600;font-size:15px;padding:10px 20px;color:var(--qs-muted)}
 .qs-store .qs-tab:hover{color:var(--qs-fg);border-color:color-mix(in srgb,var(--qs-accent-2) 60%,var(--qs-border))}
 .qs-store .qs-tab:active{transform:translateY(1px)}
@@ -59,6 +59,19 @@
 .qs-store .qs-top-name{font-size:16px;font-weight:700}
 .qs-store .qs-top-amt{font-size:15px;font-weight:700}
 .qs-store .qs-rank-1{border-color:color-mix(in srgb,var(--qs-accent) 45%,var(--qs-border));background:linear-gradient(160deg,color-mix(in srgb,var(--qs-accent) 12%,var(--qs-card)),var(--qs-card))}
+.qs-store[data-page="product"] .qs-header{padding-top:44px;padding-bottom:10px}
+.qs-store[data-page="product"][data-hero="gradient"] .qs-header::before{height:240px}
+.qs-store[data-page="product"][data-hero="gradient"] .qs-header::after{top:90px;height:150px}
+.qs-store[data-page="product"] .qs-logo{width:60px;height:60px;border-radius:18px}
+.qs-store[data-page="product"] .qs-title{font-size:clamp(32px,4.4vw,52px);margin-top:16px}
+.qs-store[data-page="product"] .qs-net{margin-top:18px}
+.qs-store .qs-crumbs a{color:var(--qs-accent-2)}
+.qs-store .qs-detail-media{border-radius:18px;border-color:var(--qs-border);background-image:radial-gradient(circle,var(--qs-au-star) 0 1px,transparent 1.5px),linear-gradient(162deg,transparent 18%,color-mix(in srgb,var(--qs-accent) 34%,transparent) 34%,color-mix(in srgb,var(--qs-accent-2) 18%,transparent) 46%,transparent 62%),linear-gradient(180deg,var(--qs-au-sky) 20%,var(--qs-au-glow));background-size:41px 23px,auto,auto;background-position:7px 5px,0 0,0 0}
+.qs-store .qs-detail-body,.qs-store .qs-detail-info{border-radius:18px;border-color:var(--qs-border)}
+.qs-store .qs-detail-body{box-shadow:0 22px 44px -30px color-mix(in srgb,var(--qs-accent) 60%,transparent)}
+.qs-store .qs-detail-name{font-weight:600;letter-spacing:-.035em}
+.qs-store .qs-detail-price{color:var(--qs-accent-2);font-weight:700;letter-spacing:-.02em}
+.qs-store .qs-related-title{font-size:26px;font-weight:600;letter-spacing:-.035em}
 .qs-store .qs-modal{border-radius:22px}
 .qs-store .qs-modal h3,.qs-store .qs-drawer h3{font-weight:600;letter-spacing:-.03em}
 .qs-store .qs-line{font-size:15px}
@@ -69,6 +82,7 @@
 .qs-store .qs-tab,.qs-store .qs-ip,.qs-store .qs-redeem button{transition:color .2s,border-color .2s,background-color .2s}
 }
 @media (max-width:640px){
+.qs-store .qs-btn,.qs-store .qs-tab,.qs-store .qs-ip,.qs-store .qs-redeem button,.qs-store .qs-motd-link{min-height:44px}
 .qs-store .qs-header{padding-top:60px;padding-bottom:22px}
 .qs-store[data-hero="gradient"] .qs-header::before{height:280px}
 .qs-store[data-hero="gradient"] .qs-header::after{top:110px;height:180px}
@@ -77,10 +91,12 @@
 .qs-store .qs-sub{font-size:16px}
 .qs-store .qs-players,.qs-store .qs-ip{font-size:14px}
 .qs-store .qs-motd{border-radius:18px;padding:18px 22px}
-.qs-store .qs-redeem{height:auto;display:flex;justify-content:flex-end;margin:4px 0 0}
-.qs-store .qs-redeem button{position:static}
-.qs-store[data-nav="pills"] .qs-tabs{flex-wrap:nowrap;padding-right:0;padding-top:14px}
+.qs-store .qs-redeem{margin:14px 0 0}
+.qs-store[data-nav="pills"] .qs-tabs{flex-wrap:nowrap;padding-top:14px}
 .qs-store .qs-tab{padding:10px 18px}
+.qs-store[data-page="product"] .qs-header{padding-top:30px;padding-bottom:6px}
+.qs-store[data-page="product"] .qs-logo{width:52px;height:52px;border-radius:16px}
+.qs-store[data-page="product"] .qs-title{font-size:32px;margin-top:12px}
 }
 @media (prefers-reduced-motion:reduce){
 .qs-store .qs-card,.qs-store .qs-mode-card,.qs-store .qs-top-card,.qs-store .qs-btn,.qs-store .qs-card-media img{transition:none}
