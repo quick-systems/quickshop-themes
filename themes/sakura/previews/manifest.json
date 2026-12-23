@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "sakura",
   "slug": "sakura",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T20:47:52.087Z",
-  "renderer": null,
-  "sourceHash": "654519dcba1d869255f71722a77c1fa44d9848bc90caeae5a9937ebc81d5b54a",
+  "generatedAt": "2026-12-23T13:42:13.607Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "92e1afada42f0aafecd2e751697364c60bfe5bc8913ba9de4687505d34d385e7",
   "palettes": [
     "default",
     "yozakura",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 88989,
-      "sha256": "c06f882a2bf9f608ce52a6aa1978291567037c714a38112aacfb85d24ff8f4f5"
+      "bytes": 83162,
+      "sha256": "861cbeac4a46f25a66eb86b4329778d2452de090570d92fdcdbe493086080568"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 97264,
-      "sha256": "c6bfb6951a0a52fddc79f445be22534890f57577a10042fd997c36ecb7fc11a7"
+      "bytes": 91977,
+      "sha256": "19c838c52d9577558f36084771a760a1ce4afe48ff8689f0a91bdbd91fed8455"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 95903,
-      "sha256": "f9c0ea58108b4395da6a2722e9d0f504e5fde3050d9ce7658ca98d7af9271683"
+      "bytes": 115984,
+      "sha256": "368f9adf7c0cd112f439875f2bcb3839e7868d447dc51a638f1715352fb0bdfb"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 86442,
-      "sha256": "53d49918628a9fd55c5d5f194774cec492085011d03f4c2658948650cf3a8be5"
+      "bytes": 95689,
+      "sha256": "87c919adc5f531d64ac1a06c4e322d9356ae2f95c17711c11c1ca836549b63de"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 102935,
-      "sha256": "565ec7c79d475c2d725fe010416ec3edc0bfb661bf0aff8e32fe5b33de56f560"
+      "bytes": 125061,
+      "sha256": "5c45e08a60e8726de104a806457cf126da275b9a662aecc8b059cfe279f9ee5a"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 161875,
-      "sha256": "3da0e007b7b7bd106ed77aeb2f01fde1f148cddeb9929d221555db5f525ca3d9"
+      "bytes": 160335,
+      "sha256": "810c6cc0af95cefbf43d5cf9232081cd8d8a780b38ce5406f9076eded0b3f01e"
     },
     {
       "file": "palettes/yozakura.png",
@@ -90,8 +90,8 @@
       "palette": "yozakura",
       "width": 1440,
       "height": 900,
-      "bytes": 96474,
-      "sha256": "ef49144352c7ad2f6bfecc2100ba64d12aac4912377ede9483365d0acfa38263"
+      "bytes": 91453,
+      "sha256": "cecc5204c13589887ceaa530edea9186b5970e58db7ab14077d03b6051a886f5"
     },
     {
       "file": "palettes/matcha.png",
@@ -101,8 +101,8 @@
       "palette": "matcha",
       "width": 1440,
       "height": 900,
-      "bytes": 97611,
-      "sha256": "26e9bddf23d68f1510df42756cf20fddfd69488627497d981ffb74d1da13ebf9"
+      "bytes": 92115,
+      "sha256": "850ebc1a4cb0fb3da4d929b35edc2a67e0ef01ab10f854a61e90281ce1498aee"
     },
     {
       "file": "palettes/aizome.png",
@@ -112,8 +112,8 @@
       "palette": "aizome",
       "width": 1440,
       "height": 900,
-      "bytes": 96155,
-      "sha256": "87247d8b746caee81930ebba28eaa1401f62346533fa520c10f9b66877412214"
+      "bytes": 91776,
+      "sha256": "0ee81da5cdc048bcfa91df7c2c110edad8c04996e50f56d500c9008feea0034e"
     }
   ]
 }

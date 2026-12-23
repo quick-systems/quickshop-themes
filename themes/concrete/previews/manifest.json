@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "concrete",
   "slug": "concrete",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T19:44:32.411Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "8fac7f0bf7bc3c0dce344f194dc3608a891fc3c4630687d6905484e8cb7b5865",
+  "generatedAt": "2026-12-23T13:36:28.254Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "d256b1639aa8cc1afc55d5ad6e3833c2742ca3716939fd6dcb20638bf27f4434",
   "palettes": [
     "default",
     "night-shift",
@@ -25,8 +25,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 70105,
-      "sha256": "74fc13a2ceb9aa0b5af13729f3efdfd4763cfae33b623bab96c2454729ed2ffe"
+      "bytes": 67059,
+      "sha256": "dc1bdacc1299de34f15ba24e909e5ef54236844c89c96daf0020fc26bdcfcb01"
     },
     {
       "file": "01.png",
@@ -36,8 +36,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 79281,
-      "sha256": "f867e9e42716ddfcaf2628c3f6a3f4c60300ad855fde5d99ea7e4a4bea706e4d"
+      "bytes": 76750,
+      "sha256": "7750f7523cc838cb487e746adedd15406b91c5407bef1f99596b62ffab11ed68"
     },
     {
       "file": "02.png",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 49371,
-      "sha256": "6789507ffa59de3b45e4ed2539827e244138f64e88b0532dbf14823c70987751"
+      "bytes": 87458,
+      "sha256": "5718a7c66dea0b4594539261acf3272563488b2f5ece8aa8f6e466d78d1b9a9f"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 63654,
-      "sha256": "aeeb52362148e53a26f667d13425a5b12dd1133c074f80f4fb9fd19087521044"
+      "bytes": 84707,
+      "sha256": "00ae9038415221c38c34113c32f4fab55a9b3bcb2401ee79fd2d530965ca9685"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 146678,
-      "sha256": "8f9faf50b44e436a0b7e8cde924251a1d6583ab2c54ca2fb1fbcd906d41d2090"
+      "bytes": 181814,
+      "sha256": "cdbfffa7e88f2ae721e54832b7ef13d796e9338df5c732e52d47f8e187aff930"
     },
     {
       "file": "05.png",
@@ -80,8 +80,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 113474,
-      "sha256": "653037380158de857572206af88b439878c2a9daeaadfa7f255c0de2c7fe8272"
+      "bytes": 105887,
+      "sha256": "2d4af7c53bc31a47c3d2619abd2f4dfce7f243fccd886b4afb47472e3ec4c34c"
     },
     {
       "file": "palettes/night-shift.png",
@@ -91,8 +91,8 @@
       "palette": "night-shift",
       "width": 1440,
       "height": 900,
-      "bytes": 82704,
-      "sha256": "94ff61019987140b320e3e7549bbab8a1a974a8c9064ca72a789b3a5210ddf03"
+      "bytes": 81482,
+      "sha256": "1dcc445b7a113568be4e9cf777d98a5ce989567cee8f1210d4632e2263f6b21f"
     },
     {
       "file": "palettes/hot-pink.png",
@@ -102,8 +102,8 @@
       "palette": "hot-pink",
       "width": 1440,
       "height": 900,
-      "bytes": 80209,
-      "sha256": "54793ab909f8af7981b0c7eb5a938789676c31f1299dab723f62866dfe82c2de"
+      "bytes": 77470,
+      "sha256": "e9d14b7207cf587c252ae2c078beaafe8b99d077fb84241e8676d45b95d3c0dd"
     },
     {
       "file": "palettes/acid.png",
@@ -113,8 +113,8 @@
       "palette": "acid",
       "width": 1440,
       "height": 900,
-      "bytes": 79775,
-      "sha256": "e38ff33a9eed2a1620cf7d796ebf400b8e16e29d2948f677175ee1438bbe843a"
+      "bytes": 77219,
+      "sha256": "9d244e05016c4314bb2e7e01b9beccb818177b2fb09e26482569703ac82f032f"
     },
     {
       "file": "palettes/blueprint.png",
@@ -124,8 +124,8 @@
       "palette": "blueprint",
       "width": 1440,
       "height": 900,
-      "bytes": 81390,
-      "sha256": "9ab6800dbed2e485ef3f6015303b40511cc1758e65e0bd85c0ea4b3189ab2654"
+      "bytes": 81470,
+      "sha256": "eb34f68ca83df603d8e8868e7b72bcf5ec4cce41e0352bf8ae19fe62fcd3f8ff"
     }
   ]
 }

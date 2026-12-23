@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "fjord",
   "slug": "fjord",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T19:43:30.035Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "42f692e4fa0cffe781118dd9962ee33a01952e03a8ed1e3fc9a2a29740039803",
+  "generatedAt": "2026-12-23T13:38:09.397Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "10fb794c6ede6b4f7e0cb426ce0eb44d715adf00bf04c1f3b122c14af007049b",
   "palettes": [
     "default",
     "lingon",
@@ -25,8 +25,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 76162,
-      "sha256": "a2c227bf5cc921770d5ee1e0132fcff7cb2e23a1226205fb0a108b0b642cf9f4"
+      "bytes": 86606,
+      "sha256": "1c2c765cc12110805774d37e455bce02eb404875f3871049848f84590d0ef575"
     },
     {
       "file": "01.png",
@@ -36,8 +36,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 82443,
-      "sha256": "77115e8136f7fc8023584f14207106e26a3028933a16ba8060321ef2865b8f09"
+      "bytes": 118673,
+      "sha256": "ff4bf175bb740ef8601223988ffdd853e7c20b91496560932ab811aa08645c17"
     },
     {
       "file": "02.png",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 57646,
-      "sha256": "d875be69ecc029703cf132ded68125962e73326df7a16841c977bb8907b38eed"
+      "bytes": 97910,
+      "sha256": "b5be596753301ebb049605c9fb4af9af49611da5d23803f24446e994de03739b"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 74121,
-      "sha256": "5464864554c3cda931b3731c958c261ba1e76b3447d5d6fb46f0575500feeeb2"
+      "bytes": 91712,
+      "sha256": "e6728299783df76668e33a3f1211f210f9a9d21758f0f5d0a8f2eeb4f0473591"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 99610,
-      "sha256": "3e473fd968328f78f1d3a9dddb8b8bb8ba39cba6bf61dfb5b8c581f7f64be932"
+      "bytes": 116663,
+      "sha256": "e04ad6baaf8ef7ad6d6cc124e70780fa5060d886d99a78b8bdbf7c23097b9663"
     },
     {
       "file": "05.png",
@@ -80,8 +80,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 124043,
-      "sha256": "a509930f9bdf3a89d4a350112577baa0065cd22ad3f697521ab8e3b2a7bead8a"
+      "bytes": 136190,
+      "sha256": "919abd05fc80e4e3aeb99e999203e07d0f8509cbb9a86e129181c05e6d8fc5f0"
     },
     {
       "file": "palettes/lingon.png",
@@ -91,8 +91,8 @@
       "palette": "lingon",
       "width": 1440,
       "height": 900,
-      "bytes": 82636,
-      "sha256": "17ee45fc20ea9a4f153896a9f656fb10ff7dca71345c5ae109bf5035951cb03e"
+      "bytes": 118319,
+      "sha256": "aa7775cbe27d638278eefb7db23195937f4497f9b0f57bea18b05cfd147d9c69"
     },
     {
       "file": "palettes/fog.png",
@@ -102,8 +102,8 @@
       "palette": "fog",
       "width": 1440,
       "height": 900,
-      "bytes": 82858,
-      "sha256": "1f5f747b18fb0994ba0d322e8e6fbe98374adaf6abd1839e3cb5a87a3e835bd0"
+      "bytes": 118011,
+      "sha256": "cfba78085bd7e72bc5a63a23ea19a3b526a2c911c6e4bf8be6c2546a80975074"
     },
     {
       "file": "palettes/oak.png",
@@ -113,8 +113,8 @@
       "palette": "oak",
       "width": 1440,
       "height": 900,
-      "bytes": 82842,
-      "sha256": "ef3bb5ddcb6276427797a7fcc3714ee6c2046235314551d6cb74b1cb387770d4"
+      "bytes": 120444,
+      "sha256": "c6e19d15b7d9961660e0c7fec14fe61aa0962b2e9f97c3a7f6a5c778240417c5"
     },
     {
       "file": "palettes/polar-night.png",
@@ -124,8 +124,8 @@
       "palette": "polar-night",
       "width": 1440,
       "height": 900,
-      "bytes": 81688,
-      "sha256": "2545c8749750583843e5fd8b39bced17d0b760ab587a490ec7789a8656bce373"
+      "bytes": 113211,
+      "sha256": "a30593d55f72e5a4d2ccaada99f5bdfc71d698bbedeb06093e996b2e86135811"
     }
   ]
 }

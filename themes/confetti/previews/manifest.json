@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "confetti",
   "slug": "confetti",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T19:47:52.717Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "ce4bada7fa2ae0e7343b3b1de15a12c4d468b77c126ce7255b1ee0a6630c1043",
+  "generatedAt": "2026-12-23T13:36:43.631Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "a10b2be9551ec0047709d2a4c5f723c2dde915b01a61de79623bf05810d710f5",
   "palettes": [
     "default",
     "night-club",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 91563,
-      "sha256": "dfcef0c01e331caa5f22c8bde142cbbddb60aecd1bebd0f6d602564ebe090d25"
+      "bytes": 83012,
+      "sha256": "b436f6c60380e32098ce5e659344ab145f3bb303d12064d945142e00879ac2d8"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 105285,
-      "sha256": "f2749098d12bb9eaf8ad1baf5b58b3b22bb6e9c3734ae5f6359f657a605f06a0"
+      "bytes": 89415,
+      "sha256": "66d9fc2a2d5b3aacf594a61bb88287ad5eae0b48815cada6354675382bd6e8f0"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 76579,
-      "sha256": "aff64d53490a2ae581570d870f94895a6afeb36e6c48f5b09d4f4b87da7186e7"
+      "bytes": 123684,
+      "sha256": "12b7287fcef67687fa593543a5a1d7e79781c1c62958f51fc5a474016dea6899"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 104771,
-      "sha256": "5bd8350e9baf160c1eb5fcd41c27ecb9597250859c670cac62324cc14e148be4"
+      "bytes": 98853,
+      "sha256": "35aad141046e7e8cdae5ecd72798c668a940d0723dff78fe2215935f598ec8f3"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 140780,
-      "sha256": "13d3c66f79733ecc1a46cd577d754edbfee5b057edda8419d8578f715b72ea02"
+      "bytes": 137806,
+      "sha256": "535126bf02e45b2a2faf7d81847c7d1fd57dd911ee096357a760d79049458560"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 152425,
-      "sha256": "c2cc2ba03e82397daedbb523978e32a66e9d0d73c7b62e552419b1e0519ff9cf"
+      "bytes": 137620,
+      "sha256": "5831d1046f6f5e69a50a40d3fc290d5f13b0b6d0dac933bc6caeef7ee37ab90c"
     },
     {
       "file": "palettes/night-club.png",
@@ -90,8 +90,8 @@
       "palette": "night-club",
       "width": 1440,
       "height": 900,
-      "bytes": 104686,
-      "sha256": "6247f9a691d3b1e33dad6e4fabbafe7a6b7814b3dab94e91ad255ab7fcf3a910"
+      "bytes": 90424,
+      "sha256": "857fce7123045d22aca225d5c498b5fb0749e4ea8a928c6491080ae68956e1dc"
     },
     {
       "file": "palettes/pastel.png",
@@ -101,8 +101,8 @@
       "palette": "pastel",
       "width": 1440,
       "height": 900,
-      "bytes": 104584,
-      "sha256": "94de600ec07f1cb639833beca128aa1099a7f1d7dd4cfca932168b50fab6a4aa"
+      "bytes": 89732,
+      "sha256": "8f0504e2cef5ee94ee6d0b568c19e1d9fae4c8a8c948ae2bbf62d52eeb94a2d4"
     },
     {
       "file": "palettes/primary.png",
@@ -112,8 +112,8 @@
       "palette": "primary",
       "width": 1440,
       "height": 900,
-      "bytes": 105653,
-      "sha256": "27b3e1779c043953d163216e6a0c461bdc2d1ff4f4651cd26cd3efab38f9c9db"
+      "bytes": 89894,
+      "sha256": "0948e39363eaf11c2d723f3ade7d76c33b07cdeb076e7086f857b654a368ecd3"
     }
   ]
 }
