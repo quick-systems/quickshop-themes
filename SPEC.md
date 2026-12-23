@@ -229,6 +229,19 @@ div.qs-store[data-*]              root, carries the data attributes below
         div.qs-empty
         button.qs-btn, button.qs-btn-ghost, .qs-add, .qs-qty, input.qs-input, p.qs-err
       div.qs-top                  section "topBuyers": h2, .qs-top-grid > .qs-top-card.qs-rank-N > .qs-head (.qs-rank), .qs-top-name, .qs-top-amt
+  product page only (data-page="product"; the header shows a.qs-title-link inside p.qs-title, and .qs-sub and .qs-hero-art are hidden):
+    nav.qs-crumbs > ol > li       store name link, category, product name
+    section.qs-section.qs-section-product[data-section=product] > article.qs-detail
+      div.qs-detail-media > img | span.qs-ph
+      div.qs-detail-body          p.qs-detail-category, ul.qs-badges, h1.qs-detail-name, p.qs-detail-price (s.qs-card-was), p.qs-stock,
+                                  div.qs-detail-buy (fieldset.qs-variants, p.qs-min-note, div.qs-detail-actions > button.qs-btn "Buy now"
+                                  and button.qs-btn-ghost "Add to cart", or div.qs-add > .qs-qty and button.qs-btn "Checkout" once in the cart),
+                                  ul.qs-detail-perks
+      div.qs-detail-info          h2.qs-detail-heading, p.qs-detail-desc, p.qs-includes (only when there is a description or a bundle)
+    section.qs-section.qs-section-related[data-section=related]
+      h2.qs-related-title
+      div.qs-grid.qs-related > div.qs-card   the same card as the catalog: .qs-card-media, .qs-card-body > p.qs-card-name > a.qs-card-link,
+                                             p.qs-card-price, div.qs-buy > span.qs-btn
   div (platform layer, not part of the contract and not selectable)
     footer.qs-footer > .qs-footer-brand, .qs-footer-credit, .qs-footer-legal > a.qs-footer-legal-link
     div
@@ -251,6 +264,13 @@ div.qs-store[data-*]              root, carries the data attributes below
 `.qs-overlay` `.qs-modal` `.qs-modal-actions` `.qs-input`
 `.qs-top` `.qs-top-grid` `.qs-top-card` `.qs-head` `.qs-rank` `.qs-rank-1` `.qs-rank-2` `.qs-rank-3` `.qs-rank-4` `.qs-rank-5` `.qs-top-name` `.qs-top-amt`
 `.qs-footer` `.qs-footer-brand` `.qs-footer-credit` `.qs-footer-legal` `.qs-footer-legal-link` `.qs-buyer-notice`
+`.qs-title-link` `.qs-card-link` `.qs-crumbs` `.qs-section-product` `.qs-section-related`
+`.qs-detail` `.qs-detail-media` `.qs-detail-body` `.qs-detail-category` `.qs-detail-name` `.qs-detail-price` `.qs-detail-buy` `.qs-detail-actions` `.qs-detail-perks` `.qs-detail-info` `.qs-detail-heading` `.qs-detail-desc`
+`.qs-related` `.qs-related-title`
+
+The platform styles the product page from the tokens: picture and description on the left, the buy panel on the right (sticky from 820px), one column on phones, related products as catalog cards. Style `.qs-detail-media`, `.qs-detail-body` and `.qs-detail-info` like your cards and panels, and use `.qs-store[data-page="product"]` for a more compact header. `.qs-section-product` and `.qs-section-related` follow the same limits as the other sections. The `list` and `feature` product layouts apply to the catalog only, never to the related products: scope your own layout rules (`[data-products="list"]`, first-card or `nth-child` feature styling) to `.qs-section-products`, so "More from this store" stays a row of normal cards.
+
+Product pictures: sellers upload their own pictures and every product of the demo store has one, so a picture must always stay fully visible. Draw decorative art for products without a picture on `.qs-ph` (and its `::before` and `::after`), never on top of the `img` in `.qs-card-media` or `.qs-detail-media`, and do not hide those images.
 
 `.qs-footer-legal` (links to the terms, privacy and cookie policies) and `.qs-buyer-notice` (in the checkout modal) are rendered only when the platform publishes its legal documents. Themes may style them but may not hide or move them.
 
@@ -286,7 +306,8 @@ The CI check in `.github/scripts/validate-themes.mjs` runs the same schema, CSS 
 | `data-motion` | `none`, `subtle`, `lively` | `tokens.motion.level` (set only when the theme sets it) |
 | `data-scheme` | `dark`, `light` | scheme of the active palette (absent when unknown) |
 | `data-palette` | a palette id or `default` | the active palette (set only on themes with `palettes`) |
-| `data-section` | `motd`, `categories`, `products`, `topBuyers`, `network`, `info` | on each `section.qs-section` |
+| `data-section` | `motd`, `categories`, `products`, `topBuyers`, `network`, `info`, `goal`, `recent`, `product`, `related` | on each `section.qs-section` (`product` and `related` only on product pages) |
+| `data-page` | `home`, `product` | the page: the store home or a product page |
 | `data-tone` | `info`, `success`, `warning`, `danger` | on `.qs-motd-highlight`, chosen by the shop owner |
 
 ### CSS variables
@@ -337,7 +358,7 @@ themes/<theme-id>/
 | `05.png` | `mobile` | 390x844 at 2x (780x1688 px) | Top of the page on a phone. |
 | `palettes/<palette-id>.png` | `hero` | 1440x900 | Scene `01` in that palette, shown when a shop owner picks it. The default palette has no file here. |
 
-The demo shop is the same for every theme (Blockhaven Network, 6 products in 3 categories, a MOTD and 5 top buyers). Animations and transitions are off, the clock is frozen and the mouse is moved away except in scene 02.
+The demo shop is the same for every theme (Blockhaven Network, 6 products in 3 categories, each with a picture and a description, one on sale with a "Popular" badge and one marked new, a MOTD and 5 top buyers). Animations and transitions are off, the clock is frozen and the mouse is moved away except in scene 02.
 
 Every image is a real PNG of at most 1 MB with each side between 200 and 4096 px. Without a manifest, the `validate` check also accepts only `01.png` to `03.png` or `01.png` to `04.png`, numbered without gaps; the workflow always renders all five. Only the files above belong in the `previews` folder.
 
@@ -397,7 +418,7 @@ The theme editor on the quickshop website does not write previews. Drafts are sh
 quickshop has a dev tool that renders the demo shop with your local theme files: `scripts/theme-previews.mjs` in the quickshop app. The workflow uses the same script. It never runs in production. Use it to check a theme before you open a pull request. Without `--pipeline` it overwrites the images in the theme's `previews` folder but not the manifest, so do not commit that output.
 
 1. Start quickshop locally in development mode with `THEME_PREVIEW_DIR` set to the absolute path of this repository's `themes` folder, for example `THEME_PREVIEW_DIR=/path/to/quickshop-themes/themes npx next dev -p 3201`. The capture page `/shop/theme-preview/capture/<theme-id>` only exists while that variable is set, never on Vercel and never when `NODE_ENV` is `production` (so not under `next start`). It renders demo data only.
-2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id>` from the quickshop folder. `--scenes 1,5` captures only some scenes. `--palettes` also writes `previews/palettes/<palette-id>.png` for every palette in `theme.json` (the capture page takes `?palette=<id>`), and `--no-scenes --palettes` captures only the palette covers. `--cover` also writes `preview.svg` from your tokens. `--pipeline` writes the full set the workflow writes (`cover.png`, every scene, every palette and `manifest.json`) for themes whose previews are not `ready`, and `--force` renders them even when they are.
+2. Run `node scripts/theme-previews.mjs --base http://127.0.0.1:3201 --themes /path/to/quickshop-themes/themes --only <theme-id>` from the quickshop folder. `--scenes 1,5` captures only some scenes. `--palettes` also writes `previews/palettes/<palette-id>.png` for every palette in `theme.json` (the capture page takes `?palette=<id>`), and `--no-scenes --palettes` captures only the palette covers. `--cover` also writes `preview.svg` from your tokens. `--pipeline` writes the full set the workflow writes (`cover.png`, every scene, every palette and `manifest.json`) for themes whose previews are not `ready`, and `--force` renders them even when they are. Open the capture page yourself to check more than the scenes: `?view=product` shows the product page of the demo store, `?items=1` to `?items=5` keeps only the first products (a small store without the search bar), `?logo=0` drops the logo, `?pictures=0` drops the product pictures (your `.qs-ph` art) and `?palette=<id>` picks a palette; combine them with `&`. Check every page on a phone width (390px) too.
 3. The script needs Playwright with Chromium. It is not a quickshop dependency: point `PLAYWRIGHT_MODULE` (or `--playwright`) at an installed `playwright` or `playwright-core` module, for example one installed outside the app with `npm install --prefix "$HOME/.cache/qs-playwright" playwright`, `"$HOME/.cache/qs-playwright/node_modules/.bin/playwright" install chromium` and `PLAYWRIGHT_MODULE="$HOME/.cache/qs-playwright/node_modules/playwright/index.mjs"`. The app's `package.json` and lockfile stay untouched. When `sharp` is available (Next.js installs it) the PNGs are recompressed.
 
 ### Live preview

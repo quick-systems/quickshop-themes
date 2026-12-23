@@ -28,11 +28,13 @@
 .qs-store[data-cards="outline"] .qs-card:nth-child(4n+3){--qs-tier:var(--qs-epic)}
 .qs-store[data-cards="outline"] .qs-card:nth-child(4n){--qs-tier:var(--qs-legend);border-color:transparent;background:linear-gradient(var(--qs-card),var(--qs-card)) padding-box,linear-gradient(100deg,var(--qs-legend),#fff3c4 30%,var(--qs-legend) 50%,#ff7a3d 75%,var(--qs-legend)) border-box;background-size:auto,240% 100%}
 .qs-store[data-cards="outline"] .qs-card:hover,.qs-store[data-cards="outline"] .qs-card:focus-within{border-color:var(--qs-tier);box-shadow:inset 0 0 0 4px var(--qs-card),inset 0 0 0 5px color-mix(in srgb,var(--qs-tier) 55%,transparent),0 0 0 1px color-mix(in srgb,var(--qs-tier) 50%,transparent),0 26px 54px -20px color-mix(in srgb,var(--qs-tier) 55%,transparent)}
-.qs-store .qs-card-media{margin:12px 12px 0;width:auto;border-radius:6px;background:radial-gradient(14% 18% at 50% 66%,var(--qs-tier),transparent 70%),radial-gradient(18% 22% at 50% 64%,color-mix(in srgb,var(--qs-tier) 60%,var(--qs-elevated)) 0 96%,transparent 100%),linear-gradient(90deg,transparent 46%,color-mix(in srgb,var(--qs-fg) 55%,transparent) 46.5% 53.5%,transparent 54%),radial-gradient(60% 60% at 50% 60%,color-mix(in srgb,var(--qs-tier) 30%,transparent),transparent 72%),var(--qs-elevated);background-size:auto,auto,100% 34%,auto,auto;background-position:center,center,center 24%,center,center;background-repeat:no-repeat}
-.qs-store .qs-card:nth-child(4n+2) .qs-card-media{background:linear-gradient(135deg,transparent 47%,color-mix(in srgb,var(--qs-fg) 80%,transparent) 47.5% 52.5%,transparent 53%),linear-gradient(45deg,transparent 46%,var(--qs-tier) 46.5% 53.5%,transparent 54%),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-tier) 30%,transparent),transparent 72%),var(--qs-elevated);background-size:56% 56%,22% 22%,auto,auto;background-position:center,30% 70%,center,center;background-repeat:no-repeat}
-.qs-store .qs-card:nth-child(4n+3) .qs-card-media{background:conic-gradient(from 45deg at 50% 50%,color-mix(in srgb,var(--qs-tier) 90%,#ffffff),var(--qs-tier) 25%,color-mix(in srgb,var(--qs-tier) 60%,var(--qs-bg)) 50%,var(--qs-tier) 75%,color-mix(in srgb,var(--qs-tier) 90%,#ffffff)),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-tier) 34%,transparent),transparent 72%),var(--qs-elevated);background-size:30% 42%,auto,auto;background-position:center;background-repeat:no-repeat}
-.qs-store .qs-card:nth-child(4n) .qs-card-media{background:radial-gradient(circle at 50% 50%,#fff3c4 0 4%,var(--qs-legend) 9%,transparent 22%),var(--qs-burst),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-legend) 36%,transparent),transparent 72%),var(--qs-elevated)}
-.qs-store .qs-card-media .qs-ph{display:none}
+/* Card media: a soft tier glow behind the picture; the tier art is drawn on the placeholder only, so pictures always win. */
+.qs-store .qs-card-media{margin:12px 12px 0;width:auto;border-radius:6px;background:radial-gradient(60% 60% at 50% 55%,color-mix(in srgb,var(--qs-tier) 30%,transparent),transparent 72%),var(--qs-elevated)}
+.qs-store .qs-card-media .qs-ph{position:absolute;left:0;top:0;width:100%;height:100%;border:0;border-radius:6px;color:transparent;font-size:0}
+.qs-store .qs-card-media .qs-ph{background:radial-gradient(14% 18% at 50% 66%,var(--qs-tier),transparent 70%),radial-gradient(18% 22% at 50% 64%,color-mix(in srgb,var(--qs-tier) 60%,var(--qs-elevated)) 0 96%,transparent 100%),linear-gradient(90deg,transparent 46%,color-mix(in srgb,var(--qs-fg) 55%,transparent) 46.5% 53.5%,transparent 54%),radial-gradient(60% 60% at 50% 60%,color-mix(in srgb,var(--qs-tier) 30%,transparent),transparent 72%);background-size:auto,auto,100% 34%,auto,auto;background-position:center,center,center 24%,center,center;background-repeat:no-repeat}
+.qs-store .qs-card:nth-child(4n+2) .qs-card-media .qs-ph{background:linear-gradient(135deg,transparent 47%,color-mix(in srgb,var(--qs-fg) 80%,transparent) 47.5% 52.5%,transparent 53%),linear-gradient(45deg,transparent 46%,var(--qs-tier) 46.5% 53.5%,transparent 54%),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-tier) 30%,transparent),transparent 72%);background-size:56% 56%,22% 22%,auto,auto;background-position:center,30% 70%,center,center;background-repeat:no-repeat}
+.qs-store .qs-card:nth-child(4n+3) .qs-card-media .qs-ph{background:conic-gradient(from 45deg at 50% 50%,color-mix(in srgb,var(--qs-tier) 90%,#ffffff),var(--qs-tier) 25%,color-mix(in srgb,var(--qs-tier) 60%,var(--qs-bg)) 50%,var(--qs-tier) 75%,color-mix(in srgb,var(--qs-tier) 90%,#ffffff)),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-tier) 34%,transparent),transparent 72%);background-size:30% 42%,auto,auto;background-position:center;background-repeat:no-repeat}
+.qs-store .qs-card:nth-child(4n) .qs-card-media .qs-ph{background:radial-gradient(circle at 50% 50%,#fff3c4 0 4%,var(--qs-legend) 9%,transparent 22%),var(--qs-burst),radial-gradient(60% 60% at 50% 50%,color-mix(in srgb,var(--qs-legend) 36%,transparent),transparent 72%)}
 .qs-store .qs-card-media img{border-radius:6px}
 .qs-store .qs-card-body{padding:16px 18px 18px}
 .qs-store .qs-card-name{font-size:18px;font-weight:700;color:color-mix(in srgb,var(--qs-tier) 45%,var(--qs-fg))}
@@ -76,11 +78,26 @@
 .qs-store .qs-empty{animation:qsBreathe 5s ease-in-out infinite}
 .qs-store .qs-rank-1{animation:qsBreathe 4s ease-in-out infinite}
 }
+/* Product page: a short poster header and detail panels in the card language. */
+.qs-store[data-page="product"][data-hero="poster"] .qs-header{padding-top:40px;padding-bottom:24px}
+.qs-store[data-page="product"][data-hero="poster"] .qs-header::before{width:320px;height:320px;margin:-170px 0 0 -160px}
+.qs-store[data-page="product"][data-hero="poster"] .qs-header::after{width:210px;height:210px;margin:-115px 0 0 -105px}
+.qs-store[data-page="product"] .qs-logo{width:60px;height:60px}
+.qs-store[data-page="product"][data-hero="poster"] .qs-title{font-size:clamp(32px,4.2vw,54px)}
+.qs-store .qs-detail-media,.qs-store .qs-detail-body,.qs-store .qs-detail-info{border:2px solid color-mix(in srgb,var(--qs-gold) 30%,var(--qs-border));border-radius:10px}
+.qs-store .qs-detail-media{background:radial-gradient(60% 60% at 50% 55%,color-mix(in srgb,var(--qs-epic) 26%,transparent),transparent 72%),var(--qs-elevated)}
+.qs-store .qs-detail-media img{border-radius:8px}
+.qs-store .qs-detail-price{color:var(--qs-gold)}
+@media (min-width:1000px){
+.qs-store .qs-related{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
 @media (max-width:900px){
 .qs-store[data-hero="poster"] .qs-header{padding-top:56px;padding-bottom:36px}
 .qs-store[data-hero="poster"] .qs-header::before{width:380px;height:380px;margin:-210px 0 0 -190px}
 .qs-store[data-hero="poster"] .qs-header::after{width:240px;height:240px;margin:-140px 0 0 -120px}
 .qs-store[data-hero="poster"] .qs-title{font-size:46px}
+.qs-store[data-page="product"][data-hero="poster"] .qs-header{padding-top:30px;padding-bottom:18px}
+.qs-store[data-page="product"][data-hero="poster"] .qs-title{font-size:34px}
 .qs-store .qs-grid{grid-template-columns:minmax(0,1fr)}
 .qs-store[data-nav="pills"] .qs-tabs{justify-content:flex-start;overflow-x:auto}
 }

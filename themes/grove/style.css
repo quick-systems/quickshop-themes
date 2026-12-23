@@ -22,8 +22,8 @@
 .qs-store .qs-motd-notice{border-left:0;border-radius:12px;padding:8px 14px;font-size:14px}
 .qs-store .qs-motd-link{background:var(--qs-accent);color:var(--qs-accent-fg);border-color:transparent;font-weight:700;font-size:15px;padding:8px 18px}
 .qs-store .qs-motd-link:hover{color:var(--qs-accent-fg);border-color:transparent;background:color-mix(in srgb,var(--qs-accent) 85%,black)}
-.qs-store .qs-redeem{position:relative;z-index:2;height:0;margin:0}
-.qs-store .qs-redeem button{position:absolute;right:0;top:16px;background:var(--qs-card);font-weight:700;font-size:15px;padding:9px 18px;color:var(--qs-fg)}
+.qs-store .qs-redeem{display:flex;justify-content:flex-end;margin:0 0 12px}
+.qs-store .qs-redeem button{background:var(--qs-card);font-weight:700;font-size:15px;padding:9px 18px;color:var(--qs-fg)}
 .qs-store .qs-redeem button:hover{border-color:var(--qs-accent-2);color:var(--qs-accent-2)}
 .qs-store[data-nav="pills"] .qs-tabs{justify-content:center;flex-wrap:wrap;gap:10px;padding-top:14px}
 .qs-store .qs-tab{background:var(--qs-card);font-weight:700;font-size:16px;padding:11px 22px;color:var(--qs-muted);border-width:2px}
@@ -34,10 +34,11 @@
 .qs-store .qs-card{border:2px solid var(--qs-border);border-radius:22px;box-shadow:0 3px 0 var(--qs-border)}
 .qs-store .qs-card:hover{border-color:color-mix(in srgb,var(--qs-accent) 50%,var(--qs-border));box-shadow:0 18px 36px -22px rgba(0,0,0,.4)}
 .qs-store .qs-card:focus-within{border-color:var(--qs-accent)}
-.qs-store .qs-card-media{margin:10px 10px 0;width:auto;border-radius:14px;aspect-ratio:4/3;--qs-gv-leafa:radial-gradient(closest-side,var(--qs-gv-leaf) 0 92%,transparent 100%);--qs-gv-shelf:linear-gradient(180deg,transparent 78%,color-mix(in srgb,var(--qs-gv-wood2) 70%,var(--qs-fg)) 78%);--qs-gv-dot:radial-gradient(circle closest-side,var(--qs-gv-shine) 0 30%,transparent 34%);--qs-gv-ball:radial-gradient(circle closest-side,var(--qs-gv-c,var(--qs-gv-fruit)) 0 94%,transparent 100%);background-image:var(--qs-gv-dot),var(--qs-gv-dot),var(--qs-gv-dot),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-leafa),repeating-linear-gradient(180deg,var(--qs-gv-wood) 0 13px,var(--qs-gv-wood2) 13px 16px),var(--qs-gv-shelf),radial-gradient(circle at 14% 20%,var(--qs-gv-sun) 0 9%,transparent 9.5%),linear-gradient(180deg,color-mix(in srgb,var(--qs-accent) 10%,var(--qs-card)),color-mix(in srgb,var(--qs-accent) 20%,var(--qs-card)));background-size:6% 8%,6% 8%,6% 8%,19% 25%,19% 25%,19% 25%,19% 25%,10% 7%,58% 32%,auto,auto,auto;background-position:34% 47%,52% 41%,68% 47%,31% 56%,50% 50%,69% 56%,50% 60%,57% 37%,50% 88%,0 0,0 0,0 0;background-repeat:no-repeat}
+/* Card media: sky and shelf behind the picture; the fruit and plant art is drawn on the placeholder only, so pictures always win. */
+.qs-store .qs-card-media{margin:10px 10px 0;width:auto;border-radius:14px;aspect-ratio:4/3;--qs-gv-leafa:radial-gradient(closest-side,var(--qs-gv-leaf) 0 92%,transparent 100%);--qs-gv-shelf:linear-gradient(180deg,transparent 78%,color-mix(in srgb,var(--qs-gv-wood2) 70%,var(--qs-fg)) 78%);--qs-gv-dot:radial-gradient(circle closest-side,var(--qs-gv-shine) 0 30%,transparent 34%);--qs-gv-ball:radial-gradient(circle closest-side,var(--qs-gv-c,var(--qs-gv-fruit)) 0 94%,transparent 100%);background-image:var(--qs-gv-shelf),linear-gradient(180deg,color-mix(in srgb,var(--qs-accent) 10%,var(--qs-card)),color-mix(in srgb,var(--qs-accent) 20%,var(--qs-card)));background-size:auto;background-position:0 0;background-repeat:no-repeat}
+.qs-store .qs-card-media .qs-ph{position:absolute;left:0;top:0;width:100%;height:100%;border:0;border-radius:0;color:transparent;font-size:0;background-image:var(--qs-gv-dot),var(--qs-gv-dot),var(--qs-gv-dot),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-ball),var(--qs-gv-leafa),repeating-linear-gradient(180deg,var(--qs-gv-wood) 0 13px,var(--qs-gv-wood2) 13px 16px);background-size:6% 8%,6% 8%,6% 8%,19% 25%,19% 25%,19% 25%,19% 25%,10% 7%,58% 32%,auto,auto,auto;background-position:34% 47%,52% 41%,68% 47%,31% 56%,50% 50%,69% 56%,50% 60%,57% 37%,50% 88%,0 0,0 0,0 0;background-repeat:no-repeat}
 .qs-store .qs-card:nth-child(3n+2) .qs-card-media{--qs-gv-c:var(--qs-gv-leaf2)}
-.qs-store .qs-card:nth-child(3n) .qs-card-media{background-image:var(--qs-gv-leafa),radial-gradient(closest-side,var(--qs-gv-leaf2) 0 92%,transparent 100%),var(--qs-gv-leafa),linear-gradient(var(--qs-gv-leaf),var(--qs-gv-leaf)),linear-gradient(180deg,color-mix(in srgb,var(--qs-accent-2) 80%,black) 0 30%,var(--qs-accent-2) 30%),linear-gradient(90deg,var(--qs-accent-2),color-mix(in srgb,var(--qs-accent-2) 75%,black)),var(--qs-gv-shelf),radial-gradient(circle at 20% 20%,var(--qs-gv-sun) 0 9%,transparent 9.5%),linear-gradient(180deg,color-mix(in srgb,var(--qs-warning) 9%,var(--qs-card)),color-mix(in srgb,var(--qs-warning) 18%,var(--qs-card)));background-size:20% 15%,18% 13%,14% 22%,2% 22%,34% 9%,26% 24%,auto,auto,auto;background-position:39% 40%,62% 37%,50% 24%,50% 54%,50% 61%,50% 88%,0 0,0 0,0 0}
-.qs-store .qs-card-media .qs-ph{display:none}
+.qs-store .qs-card:nth-child(3n) .qs-card-media .qs-ph{background-image:var(--qs-gv-leafa),radial-gradient(closest-side,var(--qs-gv-leaf2) 0 92%,transparent 100%),var(--qs-gv-leafa),linear-gradient(var(--qs-gv-leaf),var(--qs-gv-leaf)),linear-gradient(180deg,color-mix(in srgb,var(--qs-accent-2) 80%,black) 0 30%,var(--qs-accent-2) 30%),linear-gradient(90deg,var(--qs-accent-2),color-mix(in srgb,var(--qs-accent-2) 75%,black));background-size:20% 15%,18% 13%,14% 22%,2% 22%,34% 9%,26% 24%,auto,auto,auto;background-position:39% 40%,62% 37%,50% 24%,50% 54%,50% 61%,50% 88%,0 0,0 0,0 0}
 .qs-store .qs-price-badge{top:14px;right:14px;padding:7px 16px 7px 24px;border-radius:4px 10px 10px 4px;background:var(--qs-elevated);color:var(--qs-accent-2);border:1px solid var(--qs-border);font-size:17px;transform:rotate(-4deg);box-shadow:0 6px 12px -6px rgba(0,0,0,.4)}
 .qs-store .qs-price-badge::before{content:"";position:absolute;left:9px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--qs-bg);border:1px solid var(--qs-border)}
 .qs-store .qs-card-body{padding:16px 20px 20px}
@@ -64,16 +65,31 @@
 .qs-store .qs-card:hover .qs-price-badge{transform:rotate(3deg) translateY(-2px)}
 .qs-store .qs-tab,.qs-store .qs-ip,.qs-store .qs-redeem button{transition:color .2s,border-color .2s,background-color .2s}
 }
+/* Product page: a shorter awning with a smaller sign, detail panels shaped like the catalog cards. */
+.qs-store[data-page="product"][data-hero="banner"] .qs-header{padding-top:40px;padding-bottom:40px;margin-bottom:44px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-brand{padding:20px 40px 22px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-brand::before{top:-44px;height:36px}
+.qs-store[data-page="product"] .qs-logo{width:60px;height:60px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-title{font-size:clamp(30px,3.6vw,44px);margin-top:10px}
+.qs-store[data-page="product"] .qs-net{margin-top:14px}
+.qs-store .qs-detail-media,.qs-store .qs-detail-body,.qs-store .qs-detail-info{border:2px solid var(--qs-border);border-radius:22px;box-shadow:0 3px 0 var(--qs-border)}
+.qs-store .qs-detail-media{background:linear-gradient(180deg,transparent 88%,color-mix(in srgb,var(--qs-gv-wood2) 70%,var(--qs-fg)) 78%),linear-gradient(180deg,color-mix(in srgb,var(--qs-accent) 10%,var(--qs-card)),color-mix(in srgb,var(--qs-accent) 20%,var(--qs-card)))}
+.qs-store .qs-detail-price{color:var(--qs-accent-2)}
+.qs-store[data-price-badge="true"] .qs-related .qs-card .qs-card-price{display:block;color:var(--qs-accent-2);font-weight:700;font-size:17px}
+@media (min-width:1000px){
+.qs-store .qs-related{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
 @media (max-width:640px){
 .qs-store[data-hero="banner"] .qs-header{padding:52px calc(50vw - 50% + 4px) 40px;margin-bottom:44px}
 .qs-store[data-hero="banner"] .qs-brand{padding:22px 18px 24px}
 .qs-store[data-hero="banner"] .qs-brand::before{top:-63px;height:52px}
 .qs-store[data-hero="banner"] .qs-title{font-size:36px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-header{padding-top:36px;padding-bottom:32px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-brand{padding:16px 16px 18px}
+.qs-store[data-page="product"][data-hero="banner"] .qs-title{font-size:28px}
 .qs-store[data-hero="banner"] .qs-sub{font-size:16px}
 .qs-store .qs-players,.qs-store .qs-ip{font-size:14px}
 .qs-store[data-nav="pills"] .qs-tabs{justify-content:flex-start;flex-wrap:nowrap}
-.qs-store .qs-redeem{height:auto;display:flex;justify-content:flex-end;margin:4px 0 0}
-.qs-store .qs-redeem button{position:static}
 .qs-store .qs-motd{padding:18px}
 }
 @media (prefers-reduced-motion:reduce){

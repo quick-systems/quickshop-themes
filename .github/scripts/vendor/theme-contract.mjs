@@ -70,6 +70,10 @@ export const STORE_CLASSES = [
   "qs-overlay", "qs-modal", "qs-modal-actions", "qs-input",
   "qs-top", "qs-top-grid", "qs-top-card", "qs-head", "qs-rank", "qs-rank-1", "qs-rank-2", "qs-rank-3", "qs-rank-4", "qs-rank-5", "qs-top-name", "qs-top-amt",
   "qs-footer", "qs-footer-brand", "qs-footer-credit", "qs-footer-legal", "qs-footer-legal-link", "qs-buyer-notice",
+  "qs-title-link", "qs-card-link", "qs-crumbs", "qs-section-product", "qs-section-related",
+  "qs-detail", "qs-detail-media", "qs-detail-body", "qs-detail-category", "qs-detail-name", "qs-detail-price",
+  "qs-detail-buy", "qs-detail-actions", "qs-detail-perks", "qs-detail-info", "qs-detail-heading", "qs-detail-desc",
+  "qs-related", "qs-related-title",
 ];
 
 export const RESERVED_CLASSES = ["qs-motd"];
@@ -104,7 +108,8 @@ export const DATA_ATTRIBUTES = {
   "data-btn-shadow": ENUMS.buttonShadow,
   "data-m-cols": ["1", "2"],
   "data-m-header": ENUMS.headerStyle,
-  "data-section": SECTION_IDS,
+  "data-section": [...SECTION_IDS, "product", "related"],
+  "data-page": ["home", "product"],
   "data-tone": MOTD_TONES,
   "data-scheme": ENUMS.colorScheme,
   "data-motion": ENUMS.motionLevel,

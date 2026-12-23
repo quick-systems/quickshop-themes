@@ -3,7 +3,7 @@
   "meta": {
     "name": "Cyberline",
     "author": "xKotelek",
-    "version": "2.1.1",
+    "version": "2.2.0",
     "description": "Ops terminal: a scanline console header with a radar sweep, a file tree of categories and the catalog as dense monospace rows with status lights.",
     "tags": [
       "dark",
@@ -97,7 +97,7 @@
       "style": "outline"
     },
     "productCard": {
-      "variant": "minimal",
+      "variant": "compact",
       "showPriceBadge": false
     },
     "badge": {
