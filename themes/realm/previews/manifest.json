@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "realm",
   "slug": "realm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T21:25:25.906Z",
-  "renderer": null,
-  "sourceHash": "2c2fe823460c50dfe0b219a29e2a72b9c7beeb1fdfc2e0370d6fe92ef7a3fc96",
+  "generatedAt": "2026-12-23T13:41:59.150Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "0693ba0812b34cd73cefe9cc40f281302e7c483c36cb3e6a18886ade818f0ca2",
   "palettes": [
     "default",
     "elven-forest",
@@ -25,8 +25,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 341944,
-      "sha256": "e867fc18cd2d6fa444d9456a8b1526f54dd8553815b8fa521291a6f8c9cded7a"
+      "bytes": 341317,
+      "sha256": "e7c2737821e40a2cb56f72e6d6c2d1fc5ff547d9f5e538efb31dcfe5c5aa6a3d"
     },
     {
       "file": "01.png",
@@ -36,8 +36,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 377700,
-      "sha256": "8dcbb5e1dd26d3a32e64f5bbd67ec0e07b11feeaa873a566343630564fbb18de"
+      "bytes": 380956,
+      "sha256": "fb67f70794dfbc912edd098f721f9ebe976399bf95b387c06908e33770aeab9f"
     },
     {
       "file": "02.png",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 211362,
-      "sha256": "84bd2127cd9267ce45d98139f6819803386fbe3d2dfae979750644f731010bfb"
+      "bytes": 221848,
+      "sha256": "b178ebaa730e205ced6e1771bad4347226f8d7910b1b3954f63884e642301746"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 130359,
-      "sha256": "e8bc170cc95f41b1e2dcd71cd541185cffa078b529951b42968be562781bb03e"
+      "bytes": 112777,
+      "sha256": "9d6dfecc6b0dea631e7d42435d084851422318b4e980af6da521faf6b3d02cd7"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 166772,
-      "sha256": "fbf216a4c8c8c9dc15647957db478083f942de1f2778b4d434912c78bb6a5db7"
+      "bytes": 147907,
+      "sha256": "da2d306d09e2ae2a9531c21a7a45f1db993f2286b457e8c09391d62eac27efe2"
     },
     {
       "file": "05.png",
@@ -80,8 +80,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 466685,
-      "sha256": "fb58e382e79d462942a444868e075dafee8283c94cfc39523bc0e80d2e806da1"
+      "bytes": 470159,
+      "sha256": "a771231384c3dff1ca2283248b0143e32120578c25cb7f8c8c39c6d02efb56f0"
     },
     {
       "file": "palettes/elven-forest.png",
@@ -91,8 +91,8 @@
       "palette": "elven-forest",
       "width": 1440,
       "height": 900,
-      "bytes": 384977,
-      "sha256": "6317350a49b2076469db3d03c61d361dae8e416a5893217054854c559e48cd6a"
+      "bytes": 381706,
+      "sha256": "3cb59e69526d9c64d73f55b2aa7f3471029e1c70fad334a676963d4864e95c4c"
     },
     {
       "file": "palettes/infernal.png",
@@ -102,8 +102,8 @@
       "palette": "infernal",
       "width": 1440,
       "height": 900,
-      "bytes": 358507,
-      "sha256": "eae781589c9f7dbd931c8bd4acdcb5e50d460872cb9b464dd8850fe64c46ecaf"
+      "bytes": 360156,
+      "sha256": "646f41c5137f4a86a9b0e615866e1ba7f8a2c7ab13a78bdc72278a73029a874c"
     },
     {
       "file": "palettes/frost-giants.png",
@@ -113,8 +113,8 @@
       "palette": "frost-giants",
       "width": 1440,
       "height": 900,
-      "bytes": 373313,
-      "sha256": "af971ad3ccd73e15ad02c536ffd03d4f599cabdd3f85034d7aad8cfc844e0e19"
+      "bytes": 372031,
+      "sha256": "bf1402b1be3c106f138b9fb814fa649b458e58fdd295e8c5ce942d6ae7f84f18"
     },
     {
       "file": "palettes/desert-kingdom.png",
@@ -124,8 +124,8 @@
       "palette": "desert-kingdom",
       "width": 1440,
       "height": 900,
-      "bytes": 341744,
-      "sha256": "121364a3f5d956093e6921a57ab42d442fca36ec81b4b00acee89b37df71cd7e"
+      "bytes": 339637,
+      "sha256": "a4a671f36d08bbedf637b213575aa73c8e9cb0a7982faa81a2c1b79669b2db9f"
     }
   ]
 }

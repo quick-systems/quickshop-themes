@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "raster",
   "slug": "raster",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T19:47:03.244Z",
-  "renderer": "quickshop@de4e174",
-  "sourceHash": "6eb66834e24f45b8f7eb84b329701c9b1c18ad2b356087d8e9c9681c81519ad9",
+  "generatedAt": "2026-12-23T13:41:39.216Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "35ffca6523c71d96386b1089bd38eaea43a0f3ed33934800078f6bd78244fb8d",
   "palettes": [
     "default",
     "noir",
@@ -25,8 +25,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 73612,
-      "sha256": "ea4a91ee44078d3f34b46fca419e06c150b73efe0029942c4a2bdec66a238940"
+      "bytes": 65762,
+      "sha256": "b0d3266a67eb2fdfc971a09c2b2fe8610b736d41dbd32a283e8d5a85f41f67b2"
     },
     {
       "file": "01.png",
@@ -36,8 +36,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 92415,
-      "sha256": "1617dc123489cb505e673a2d249dd5431a2e18f980c2741885a1f7791a442279"
+      "bytes": 79709,
+      "sha256": "bc13731c2f404cd4afc368a62194f7e8e6ff731bc5ff24ebe74ba3430c1f1029"
     },
     {
       "file": "02.png",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 66086,
-      "sha256": "ca2d09c15dc7d78263154efb4936cb0cfd6047101f0be15d3028e6959b531aed"
+      "bytes": 115073,
+      "sha256": "47b30ce7dfe7a958197b2bbb9878beab2195a8a789c98b1407f2e1a5a55c3111"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 77816,
-      "sha256": "4b978967f26d0f83f312ac708bfb7e5c8ab9b1bf3d4b4a2123a5ffc88f94cf44"
+      "bytes": 98662,
+      "sha256": "1bf7be1cfd602bd30eca69e2a58bfdfc73afe28e707f452a40e931df2587e8ca"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 105779,
-      "sha256": "d96f60e5027751fcdb587fa26fc29d59066fc840275b4dfc96def5e8089be77e"
+      "bytes": 110881,
+      "sha256": "72fe925f001319c5768fcb76c247f5c1ece050a5f419ee03501ac2dd417d8312"
     },
     {
       "file": "05.png",
@@ -80,8 +80,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 124282,
-      "sha256": "71fea552712be14998f308580dd0c047727a25abe3f78954ecde2d288fbd9b3a"
+      "bytes": 95819,
+      "sha256": "fa2fc50d3e4d8be0d618b03ba5c1c40d1e80195464f93fb588440cd7afac7e42"
     },
     {
       "file": "palettes/noir.png",
@@ -91,8 +91,8 @@
       "palette": "noir",
       "width": 1440,
       "height": 900,
-      "bytes": 90060,
-      "sha256": "1412c4c9a48aa99c290c2ae5c18e3e27e6247a1893d4fafdf33ec46f567eb952"
+      "bytes": 77728,
+      "sha256": "fa1496dddb69f09cfbefef4f82173cba2377b2132949ab9390911dd4d0d08760"
     },
     {
       "file": "palettes/ultramarine.png",
@@ -102,8 +102,8 @@
       "palette": "ultramarine",
       "width": 1440,
       "height": 900,
-      "bytes": 97687,
-      "sha256": "1f36770d7d1fa0fbe739288d6067ec7fc9b0234fc49a7640b1481723c528c0c0"
+      "bytes": 85194,
+      "sha256": "5e55c141d386c72da09841944be6e699ed864fdddc01a6041097a7011e9c5db0"
     },
     {
       "file": "palettes/signal-yellow.png",
@@ -113,8 +113,8 @@
       "palette": "signal-yellow",
       "width": 1440,
       "height": 900,
-      "bytes": 89292,
-      "sha256": "0483eaafb521a95346345ebfe32f901b7edc001ef335c323ae4f54356d222698"
+      "bytes": 76860,
+      "sha256": "b459588a7dc2de5535296bb38a8c152cb2c7c0ac201b0d44c4e5f56d96191ba4"
     },
     {
       "file": "palettes/orange.png",
@@ -124,8 +124,8 @@
       "palette": "orange",
       "width": 1440,
       "height": 900,
-      "bytes": 79241,
-      "sha256": "1b60c6953b17aecbfdf9d3f137919f0f7a5ef162e75ef7f524915a8126ecc36d"
+      "bytes": 66970,
+      "sha256": "3bdd225505328e096017b4a4aa1bdf1f733873cea7b6b66c3619d4d8c882592b"
     }
   ]
 }

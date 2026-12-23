@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "kingdom",
   "slug": "kingdom",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T20:46:58.375Z",
-  "renderer": null,
-  "sourceHash": "8f432a8045e378e24b962461b77aa44d30790c535e8ceb41712091a2688993df",
+  "generatedAt": "2026-12-23T13:39:36.297Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "8f034ad2473ad50991dea64b7a045fa6d9f47039ba9d50d2a3062f8962a78cb9",
   "palettes": [
     "default",
     "crimson-hall",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 123695,
-      "sha256": "58c92b345ba420464c450a4889fafa27b6f095f276b334f07563291f3bf94792"
+      "bytes": 108994,
+      "sha256": "45f15a21f441ccf7b38da02354a9e8dd3de094d1b2cb812b76bdd3ddc1797149"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 166847,
-      "sha256": "4a03510620ec3f2f0003d2fbe65136535bb3b87b6686de9972d68fda7c713d69"
+      "bytes": 149986,
+      "sha256": "2eb2cf981d0fefad575028077115a204a545f4651f26e39361dcb9a04f7f2c99"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 289191,
-      "sha256": "e40385ed4ae7fe0f3d80ccd9c0ae0457c098dcffe015a0610ec9511a647b9c70"
+      "bytes": 374023,
+      "sha256": "2d10769ed6c4a28cad23752fb2439a0e9ec894f742d5cadb54564f48d3f934ed"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 175469,
-      "sha256": "ab1d24aa2e652781925f9d732fcf224f0359f2c0926d31a1f3536647f8b4b324"
+      "bytes": 173211,
+      "sha256": "fffd7be885facd701f055c8ccaf44918f9cb3c0c807666fb98a54204cfb59634"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 131675,
-      "sha256": "106092af951ae3fe0eb1126e90a06c2d1d44995c7744171796d8217be2d99d1c"
+      "bytes": 144142,
+      "sha256": "efe7f23a9bc8b94588721b60cee76771bedacbab40e45900fc339ca8ec78c48a"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 158431,
-      "sha256": "42d6e84075c78c5c9967bb51e8c8f9658a1412dfa44eb799233b371a93e647bc"
+      "bytes": 138422,
+      "sha256": "df2b88991d936d65503e5d234deed3e9938fbac3e1b966e49fddfd01959d81d5"
     },
     {
       "file": "palettes/crimson-hall.png",
@@ -90,8 +90,8 @@
       "palette": "crimson-hall",
       "width": 1440,
       "height": 900,
-      "bytes": 163071,
-      "sha256": "12aa68cd6e3ea52004b4ffb10e72297fab35e95de434e49b2adbdc4f3ca8a91a"
+      "bytes": 147386,
+      "sha256": "f3941d8b176271a88a8e6ffb1076d5868330250bd17cb5be0869c1ce4556e462"
     },
     {
       "file": "palettes/azure-court.png",
@@ -101,8 +101,8 @@
       "palette": "azure-court",
       "width": 1440,
       "height": 900,
-      "bytes": 159765,
-      "sha256": "8d0a2c0657eb6dc287f89d22fa7384af6cfd2dd451f973d7b828229b1e5e7a5b"
+      "bytes": 143521,
+      "sha256": "f1227c0af624b3856301561c85e0049c8dd0305612a7b234da45cac2bb7b7123"
     },
     {
       "file": "palettes/forest-keep.png",
@@ -112,8 +112,8 @@
       "palette": "forest-keep",
       "width": 1440,
       "height": 900,
-      "bytes": 166244,
-      "sha256": "15146b42e0f0b063240537577cbf1bd92905117840b6f3afe9ec472f18f0aac9"
+      "bytes": 150063,
+      "sha256": "153255979e8f7d273f868404b62b523d1aa6503cf11146f1596910f504b87d19"
     }
   ]
 }

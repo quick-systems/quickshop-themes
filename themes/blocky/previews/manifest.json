@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "blocky",
   "slug": "blocky",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-19T15:30:43.012Z",
-  "renderer": "quickshop@3a68f79",
-  "sourceHash": "e791874da39278fdc811bf9966b23c16c499944ed12b34496cdbe1b8e82c452c",
+  "generatedAt": "2026-12-23T13:36:11.908Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "4a891b6a654a91c16d8815e5dd0ebfaf6dcb023f32093b0537ff20c49b4312c7",
   "palettes": [
     "default",
     "inventory",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 79841,
-      "sha256": "516bbc05066966701668ce457819b6570d8bd8186a92503ccc029f1e8d7c4253"
+      "bytes": 70511,
+      "sha256": "091f825fd7c1b73119bb5ddbc7dc60a238143b5bd886abfe2bd9ad69318383f6"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 91233,
-      "sha256": "940b7d452abb7dcd0be3a68aa93f1e223a93aafec70a6ca18d880da9d7156777"
+      "bytes": 91220,
+      "sha256": "40e3761ca60f3b7843fb167efcddc28d0d7ab5ba5fd3ea643dc687dcbd94bbd5"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 68204,
-      "sha256": "13f913164b8d06e1104d99c07581bbad0d24c4dc94ccdd897d58223587ed169f"
+      "bytes": 84689,
+      "sha256": "53b027d89ac35b4fedeeda2466bc259e053ce8d89ab50dd843429bdc404d45b4"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 70930,
-      "sha256": "5d16ea85274fce18c1e82b2f95bc1a08defd058773ad30484b0134262ddcd167"
+      "bytes": 68959,
+      "sha256": "fd5d9854e2325abec1bc98682d6b35e4ad6757fe11626cc7fb205ccfdb5140d1"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 118028,
-      "sha256": "164d73254aedc35c7855dac6def38e335df20820180eb4c4aaa381e44cef38cb"
+      "bytes": 96006,
+      "sha256": "cf43fa34099bcfda789b0f402674e2d569451b9c3d811c9f5f85c5c6274f7803"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 96720,
-      "sha256": "01f4cb1f44cc280ce9adf0f1c620c73a4a915d143ed22ca54ea875db381accc1"
+      "bytes": 96673,
+      "sha256": "b64894be6925c422ce151558d87043dbad4cd8adc729fa06c8ddb41619b5d36b"
     },
     {
       "file": "palettes/inventory.png",
@@ -90,8 +90,8 @@
       "palette": "inventory",
       "width": 1440,
       "height": 900,
-      "bytes": 62921,
-      "sha256": "b77b1cbf146a48822756505e4b50aae6227eb18085384ce0e066f699a84c456a"
+      "bytes": 62900,
+      "sha256": "cfeca8ba077c75e75b4e33d43be5da6f8355e6092dd67925ea6dec7ffe86cf4c"
     },
     {
       "file": "palettes/nether.png",
@@ -101,8 +101,8 @@
       "palette": "nether",
       "width": 1440,
       "height": 900,
-      "bytes": 90783,
-      "sha256": "f274defd469cf7ca3ac461af4a78536cfe387004deeffd15737f8dc2f5890fbc"
+      "bytes": 89943,
+      "sha256": "28eb579574ff88d8319b7a277a6b731239ab21a61b2c5a90091d08a8a0b2967a"
     },
     {
       "file": "palettes/the-end.png",
@@ -112,8 +112,8 @@
       "palette": "the-end",
       "width": 1440,
       "height": 900,
-      "bytes": 90842,
-      "sha256": "0882e9cce921449dbeda7e9d250f08edc9f202252e831b33893c0f29c273aff0"
+      "bytes": 90844,
+      "sha256": "78bda556e84e1c4d18521e5e0ac8871e72df21e2980f31c066bc7ca62c09a531"
     }
   ]
 }

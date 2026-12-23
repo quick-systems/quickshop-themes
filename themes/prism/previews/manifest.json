@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "prism",
   "slug": "prism",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T21:24:50.978Z",
-  "renderer": null,
-  "sourceHash": "bd0bf013565bdd2373b3fcce20095e91e13207c178ccca7f35b5d25dd81e2161",
+  "generatedAt": "2026-12-23T13:41:23.424Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "c587c366182e7f8984faeda19719a86b11d7cf8648182c45bdd2d39ad14b070c",
   "palettes": [
     "default",
     "daylight-crystal",
@@ -26,8 +26,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 340881,
-      "sha256": "1aefed7e690a076784cd3b0e718b1183555890bfa644184aee5eedc1a1b69888"
+      "bytes": 332916,
+      "sha256": "01531f62ddf8738ed7e061af596f09ce5e934254d64323bc19692643741800b3"
     },
     {
       "file": "01.png",
@@ -37,8 +37,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 397144,
-      "sha256": "a34a4ff55cca99d99bc02ff30e638b84fc2d0644386a60400ad07ae6c9595c1e"
+      "bytes": 392264,
+      "sha256": "6fffc168f75f61dfb9ffaa810f284e22fe9434cb0f89bcc655670bcb36a10722"
     },
     {
       "file": "02.png",
@@ -48,8 +48,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 249195,
-      "sha256": "6148b09364270d2ac40a3bdfc173c130f59dee01a837ff7e0f2392257605b5a8"
+      "bytes": 192164,
+      "sha256": "8105e88f99b95e5586d86b225e96d9bc421f92345e713e017c7146c56fa93f55"
     },
     {
       "file": "03.png",
@@ -59,8 +59,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 228491,
-      "sha256": "cd970f33046af47d568c33aac09df1429d3101387af855864a3629b2651939eb"
+      "bytes": 202247,
+      "sha256": "b9239ea273309fde3c69aba0641522e3773fd99916ee56153d8f01fcd2c92a1b"
     },
     {
       "file": "04.png",
@@ -70,8 +70,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 181106,
-      "sha256": "802340a04314ed4950a2b393ec5e4ed3f7fde807df4e8ae91ae9f3b047abaaab"
+      "bytes": 132741,
+      "sha256": "657954a5673908b65d992798b36ea7506a9c68c3d2f3603ddae59a529365404f"
     },
     {
       "file": "05.png",
@@ -81,8 +81,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 513514,
-      "sha256": "3aae4a6e64c1602e279853e2e8898113baf9ea3570b31ca3c27486a530cf9dde"
+      "bytes": 437800,
+      "sha256": "4ab0da95ef0f909ee9eb5c5dc06632734556c918a9b7680893143e2e0424e5f6"
     },
     {
       "file": "palettes/daylight-crystal.png",
@@ -92,8 +92,8 @@
       "palette": "daylight-crystal",
       "width": 1440,
       "height": 900,
-      "bytes": 425458,
-      "sha256": "63b6c42cf87d9ad1c4a53c57b3d5f953d6c31009bd36d461b39b4a23b8ac13a4"
+      "bytes": 391216,
+      "sha256": "0f4f3c8d3dd1793259de994b6bfece02bd85e86fa71d2beefd545cd4bae38328"
     },
     {
       "file": "palettes/rose-quartz.png",
@@ -103,8 +103,8 @@
       "palette": "rose-quartz",
       "width": 1440,
       "height": 900,
-      "bytes": 401515,
-      "sha256": "23b6fe2d42fb7617d947d8810e42c6de84fdd7c3eecb329c06f1717967fb054c"
+      "bytes": 395813,
+      "sha256": "daf99be3b950d3be5408d03f328a8c8056e7409d795f4ad7d74b5940338d8ca6"
     },
     {
       "file": "palettes/emerald.png",
@@ -114,8 +114,8 @@
       "palette": "emerald",
       "width": 1440,
       "height": 900,
-      "bytes": 398838,
-      "sha256": "be14f2625dab6fa310758486d74f246c58b2bfb03ec78fe6cc68683e454a6021"
+      "bytes": 392693,
+      "sha256": "48aac254fb3869b9e75ad5a759e80a72074e86d1c6f675474d0afaa171609955"
     },
     {
       "file": "palettes/aurora-glass.png",
@@ -125,8 +125,8 @@
       "palette": "aurora-glass",
       "width": 1440,
       "height": 900,
-      "bytes": 399756,
-      "sha256": "965954dcf5fde0db78df2dc93713b72ba69fc2ddb09c10c6b9c8e1de3537543e"
+      "bytes": 393571,
+      "sha256": "0f4bb80a31db23edeb92254c5aa21c0f7bc17718344795ecccb8c2960561bf84"
     },
     {
       "file": "palettes/mono.png",
@@ -136,8 +136,8 @@
       "palette": "mono",
       "width": 1440,
       "height": 900,
-      "bytes": 359268,
-      "sha256": "9f7a402c6fb684d71942528e3295f96a0fb9d498ba8f4661bc5b3847c93b0ed8"
+      "bytes": 349995,
+      "sha256": "e48c8282bdf7a0ddd95ccfd6dfceb2223deae05e1cc0e2138e01abb221a0127d"
     }
   ]
 }

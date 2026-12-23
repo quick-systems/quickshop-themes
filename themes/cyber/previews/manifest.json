@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "cyber",
   "slug": "cyber",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "status": "ready",
-  "generatedAt": "2026-12-19T15:30:57.473Z",
-  "renderer": "quickshop@3a68f79",
-  "sourceHash": "106ec8e97139f25aee113dc95b521f3f4499c68f2c44ccf5c6ccf804e9930f07",
+  "generatedAt": "2026-12-23T13:37:17.794Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "6d79ca7347ca591fbecbc510a57c68e19244c34e7674e846723cce48a3d0c2ee",
   "palettes": [
     "default",
     "phosphor",
@@ -24,8 +24,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 188982,
-      "sha256": "631091ca1db9680324a7c7e47cbae4c797a64718a8c1cff1aec8afbae0abeed2"
+      "bytes": 201572,
+      "sha256": "2d2713d0c68f3c62254d11a2a7072092d7f9ce8042f23a9f56db551b085d0f4f"
     },
     {
       "file": "01.png",
@@ -35,8 +35,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 203726,
-      "sha256": "3fd55ce47b0c95f586ebc5dc09b379dafa38b79c4e28ab4fd2b6d1b0891aac98"
+      "bytes": 223285,
+      "sha256": "170433a31bf8517f69d05a4aebf72dac1f57f457637eebf6d6e19bae605f1033"
     },
     {
       "file": "02.png",
@@ -46,8 +46,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 72481,
-      "sha256": "73fcf172f4902bb68d0dd232b19e92961d6dfc2b180a594e7d2650d76c0208ca"
+      "bytes": 166698,
+      "sha256": "c8bf1c335c23ff8a2c33abb951b544932104cad818a0b81b77a8360d1bfa12ad"
     },
     {
       "file": "03.png",
@@ -57,8 +57,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 86026,
-      "sha256": "2ed61c949e165b4e3d0bed2a48e099a8022012a7952d0380a13f13e9de3ea419"
+      "bytes": 145189,
+      "sha256": "78b100da6dae0e84ff9955c345533976aa1700437327c603f42fe256e1b2d79c"
     },
     {
       "file": "04.png",
@@ -68,8 +68,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 116231,
-      "sha256": "92a76e0b1c7f70abe80aaa582e4a40ebebf2dd657a41f984ee7d3247f5f84d12"
+      "bytes": 105463,
+      "sha256": "c354bd91dbc13184526c7b08603d611adb7fc59fb14839c22a3a84d1eadb44b3"
     },
     {
       "file": "05.png",
@@ -79,8 +79,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 234627,
-      "sha256": "e6de23e2594b5c4ca4b2c83665d16e28b1669b008c1a6358de870742c830712b"
+      "bytes": 234655,
+      "sha256": "40001d13caaf6e3769650f81f14ebd50472e1b51d4cf2d59f0b32b98b75c629a"
     },
     {
       "file": "palettes/phosphor.png",
@@ -90,8 +90,8 @@
       "palette": "phosphor",
       "width": 1440,
       "height": 900,
-      "bytes": 199024,
-      "sha256": "4bdc5ef0b27419ca8d9a50842370e1e46677646541d863beaf0508cd5cc5496b"
+      "bytes": 218835,
+      "sha256": "3b06c889a35a29ce9385b8bc26fb7fdd65758fafd6160cf6ed14e4d48140266b"
     },
     {
       "file": "palettes/amber.png",
@@ -101,8 +101,8 @@
       "palette": "amber",
       "width": 1440,
       "height": 900,
-      "bytes": 198883,
-      "sha256": "08c992e48a04df0f35947f8b2345feb12e38a3f633a6092d57f451fd3b64164c"
+      "bytes": 215662,
+      "sha256": "702c52b7c49bea8126690e50a2c484567c286033dfbcd82adbfddec87c9ad9de"
     },
     {
       "file": "palettes/paper-tape.png",
@@ -112,8 +112,8 @@
       "palette": "paper-tape",
       "width": 1440,
       "height": 900,
-      "bytes": 210554,
-      "sha256": "cc92e15fbb4023a36a9c3ce5e00213874139fbc79d361b4e8555152561b74d73"
+      "bytes": 229844,
+      "sha256": "42a6a98b23a4de3464015fe7e55b8dc2cfa75a818d3b249da6f365ab03ae95c6"
     }
   ]
 }

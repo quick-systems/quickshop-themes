@@ -3,11 +3,11 @@
   "rendererVersion": 1,
   "theme": "nebula",
   "slug": "nebula",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "status": "ready",
-  "generatedAt": "2026-12-07T21:25:42.309Z",
-  "renderer": null,
-  "sourceHash": "a6df2f0995df8fddb7144c59e4838963bbfc8da572077d0d8941ab5ba60d3687",
+  "generatedAt": "2026-12-23T13:40:24.989Z",
+  "renderer": "quickshop@90bc4ae",
+  "sourceHash": "60f4191079b65d7f7f1c4c82f002a8097200acf3fedb7d398fcca20a1945c1b9",
   "palettes": [
     "default",
     "pulsar",
@@ -25,8 +25,8 @@
       "palette": "default",
       "width": 1280,
       "height": 800,
-      "bytes": 271815,
-      "sha256": "6439c877e2cf560685b87b872b797a14ce35f88469c37a77413990eaca3aa776"
+      "bytes": 262345,
+      "sha256": "1bf3aa4c861e9c01f5bf4955d62a036229f90116929dde37051ae6f7e6bc920d"
     },
     {
       "file": "01.png",
@@ -36,8 +36,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 311363,
-      "sha256": "e299e67e27997f4bcbcbd072f793a2d10347b94f32e89f1d35ba0e662028e8ec"
+      "bytes": 288472,
+      "sha256": "599e80a39aa2e4752261d9519c99ac141f814c0a212390ad50aabe1fd9fec272"
     },
     {
       "file": "02.png",
@@ -47,8 +47,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 297965,
-      "sha256": "c72763dd961f5c5550210c0e76845a576bd4a910368a17e9ea5778afafcda57e"
+      "bytes": 237303,
+      "sha256": "60fac64a7f0914ad5dc907d3346aa50eb1961cd6d31431fc4ac7783b70fc51ae"
     },
     {
       "file": "03.png",
@@ -58,8 +58,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 256815,
-      "sha256": "b064f697a937270ae7bb9d6592ebc2dc7df0892377360688aa08cde3070cf8c7"
+      "bytes": 206264,
+      "sha256": "571ec5a633b7042f21564bc31bbad35164839b2385421e42c18d3289354801b8"
     },
     {
       "file": "04.png",
@@ -69,8 +69,8 @@
       "palette": "default",
       "width": 1440,
       "height": 900,
-      "bytes": 154439,
-      "sha256": "d9a825c39c2c49a86350089922fbfdc9c16b7e8e567d1791380421bdaf3e618b"
+      "bytes": 129892,
+      "sha256": "b0cd2285e6a18f91283f86187e99ebd640e4c1083c6760763a2ae8583125bac7"
     },
     {
       "file": "05.png",
@@ -80,8 +80,8 @@
       "palette": "default",
       "width": 780,
       "height": 1688,
-      "bytes": 239591,
-      "sha256": "c048ca227b351bb7bdc836de382d89af0e4fb1f4c82873ac3e19759c822a9108"
+      "bytes": 217738,
+      "sha256": "06e0711241b672042f67ed599c14061a0c776983feb2e92cc93f5202e8ea9295"
     },
     {
       "file": "palettes/pulsar.png",
@@ -91,8 +91,8 @@
       "palette": "pulsar",
       "width": 1440,
       "height": 900,
-      "bytes": 315908,
-      "sha256": "24e8af760bca58e8239d6aa630366d7f5a7c12e342dbdd327ab70d11bdd97d79"
+      "bytes": 293091,
+      "sha256": "69301e9cbdc9f5cddc1fff107e94a5dc962288a0f30ee2bf84ec4d00d59e825c"
     },
     {
       "file": "palettes/supernova.png",
@@ -102,8 +102,8 @@
       "palette": "supernova",
       "width": 1440,
       "height": 900,
-      "bytes": 306469,
-      "sha256": "c6e1286360472d81ee9c4be4821f1ec875d510aeefa1b3f7cd73cd8657227380"
+      "bytes": 284420,
+      "sha256": "6db6e53826690fd0ff5340e5e67b216e4225850b1e4c871e9c021d679fa43b94"
     },
     {
       "file": "palettes/event-horizon.png",
@@ -113,8 +113,8 @@
       "palette": "event-horizon",
       "width": 1440,
       "height": 900,
-      "bytes": 255334,
-      "sha256": "dd0bbedd11edebd03684cc608c38d583510eb7f083412cfe0b3a87381f9467cc"
+      "bytes": 235355,
+      "sha256": "bda1040970c4833553b1c707b77aca0adab0260379c326bb0a0a987be838ec22"
     },
     {
       "file": "palettes/observatory.png",
@@ -124,8 +124,8 @@
       "palette": "observatory",
       "width": 1440,
       "height": 900,
-      "bytes": 311289,
-      "sha256": "d104f536065d60467857bb96411b7f30d13f0ee6ed828138f2e3a2527b1237bb"
+      "bytes": 285319,
+      "sha256": "5d8a6c8ff2b426efd9bdcb5f58c82e7a53a1debbae751d4be0bec9d925903e46"
     }
   ]
 }
