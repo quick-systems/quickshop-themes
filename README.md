@@ -51,7 +51,7 @@ themes/
 ```
 
 quickshop syncs this folder at a pinned commit, so a merged theme becomes
-available to every shop after the next sync.
+available to shops after the next sync, once its previews are ready.
 
 ## Add a theme
 
